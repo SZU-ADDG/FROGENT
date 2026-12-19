@@ -1,0 +1,20 @@
+{
+  "case_id": "brd4-bd1-20261214",
+  "execution_mode": "Codex-supervised scientific workflow using FROGENT preparation, identity, docking, interaction and molecular-property adapters, plus live scientific MCP providers",
+  "policy_workers": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "count": 2,
+    "roles": ["primary-literature and independent synthesis review", "medicinal-chemistry hypothesis generation and refinement"],
+    "tokens_and_cost": "not_measured"
+  },
+  "software_changes_during_execution": true,
+  "autonomy_boundary": "This execution does not establish autonomous completion by a frozen standalone FROGENT application or benchmark efficiency superiority.",
+  "scientific_provider_scope": {
+    "FragGen": "Live fragment-conditioned generation from a parent-preserving growth vector",
+    "DirectMultiStep": "Live flash and explorer route proposals followed by graph and stereochemistry review",
+    "ADMET-AI": "Live property predictions with endpoint metadata and physical-range checks",
+    "TrioMol2": "New optional external pocket-generation experiment through the owned-task MCP/control-plane API. It is not reintroduced as a component of the original FROGENT manuscript. Historical tasks and results are excluded from this case."
+  },
+  "measurement_boundary": "Scientific recorder events cover instrumented operations. Main-session shell/UI orchestration and native worker invocations are reported separately when exposed; unexposed usage is not estimated."
+}

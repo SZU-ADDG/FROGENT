@@ -1,0 +1,2609 @@
+{
+  "recorded_at": "2026-12-15T06:55:32.502052+00:00",
+  "routes": [
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(Cl)c1ccc2c(c1)OCCN2",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)N3CCC(F)(F)CC3)ccc21"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "Boc_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)N3CCC(F)(F)CC3)ccc21"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "Boc_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)N3CCC(F)(F)CC3)ccc21",
+          "product_inchikey": "AZZUNQZHWZQLSM-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)O)ccc21",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            },
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "Boc_deprotection_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)O)ccc21",
+          "product_inchikey": "KXUUHJXWGFMPTA-UHFFFAOYSA-N",
+          "precursors": [
+            "COC(=O)c1ccc2c(c1)OCCN2"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "C": 4,
+            "O": 2
+          },
+          "scoped_graph_replays": [
+            {
+              "transform": "methyl_ester_hydrolysis_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 5",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)N3CCC(F)(F)CC3)ccc21"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "Boc_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)N3CCC(F)(F)CC3)ccc21",
+          "product_inchikey": "AZZUNQZHWZQLSM-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)O)ccc21",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            },
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "Boc_deprotection_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+          "product_inchikey": "UZYUIXYFZFFPJU-UHFFFAOYSA-N",
+          "precursors": [
+            "COC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(C)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "methyl_ester_hydrolysis_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+            "Cn1nc2cc(Br)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "Cn1nc2cc(Br)ccn2c1=O",
+          "product_inchikey": "MIUVFGIZCOBBGP-UHFFFAOYSA-N",
+          "precursors": [
+            "CI",
+            "O=c1[nH]nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCOc2cc(C(=O)N3CCC(F)(F)CC3)ccc21"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "Boc_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "compound1",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "precursors": [
+            "Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+          "product_inchikey": "OBACNEBUOXHJFC-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCCl",
+            "O=c1[nH]nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+          "product_inchikey": "OBACNEBUOXHJFC-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCCl",
+            "O=c1[nH]nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1",
+            "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+          "product_inchikey": "HUEBZQZYVNLLCO-UHFFFAOYSA-N",
+          "precursors": [
+            "COC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCN(C)C)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "methyl_ester_hydrolysis_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+          "product_inchikey": "HUEBZQZYVNLLCO-UHFFFAOYSA-N",
+          "precursors": [
+            "COC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCN(C)C)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "methyl_ester_hydrolysis_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+            "CN(C)CCn1nc2cc(Br)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+          "product_inchikey": "OBACNEBUOXHJFC-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCCl",
+            "O=c1[nH]nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+            "CN(C)CCn1nc2cc(Br)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+          "product_inchikey": "OBACNEBUOXHJFC-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCN",
+            "O=c1[nH]nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(c1ccc2c(c1)OCCN2)c1ccc2c(c1)OCCN2",
+            "CN(C)CCn1nc2cc(Br)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "F": 2
+          },
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 2,
+          "product": "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+          "product_inchikey": "OBACNEBUOXHJFC-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCCl",
+            "O=c1[nH]nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 5",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+          "precursors": [
+            "CN(C)CCn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+          "product_inchikey": "UWFSQESVUHRMFO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "BKZMSGXNCVCRPQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "BKZMSGXNCVCRPQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "HKTGHWDSBRQZBL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=c1n(CCO)nc2cc(Br)ccn12",
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "BKZMSGXNCVCRPQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "HKTGHWDSBRQZBL-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2",
+            "O=c1n(CCO)nc2cc(Cl)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "O=c1n(CCO)nc2cc(Cl)ccn12",
+          "product_inchikey": "RWAHNXGTWHZFKW-UHFFFAOYSA-N",
+          "precursors": [
+            "Nc1cc(Cl)ccn1",
+            "O=C(O)CCl"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "C": 1,
+            "N": 1
+          },
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "BKZMSGXNCVCRPQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "HKTGHWDSBRQZBL-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2",
+            "O=c1n(CCO)nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "O=c1n(CCO)nc2cc(Br)ccn12",
+          "product_inchikey": "MKQJZURWIMRTKJ-UHFFFAOYSA-N",
+          "precursors": [
+            "Nc1cc(Br)ccn1",
+            "O=C(O)CCl"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "C": 1,
+            "N": 1
+          },
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 5",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "BKZMSGXNCVCRPQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "HKTGHWDSBRQZBL-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2",
+            "O=c1n(CCO)nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "O=c1n(CCO)nc2cc(Br)ccn12",
+          "product_inchikey": "MKQJZURWIMRTKJ-UHFFFAOYSA-N",
+          "precursors": [
+            "NCCO",
+            "O=C(n1ccnc1)n1ccnc1",
+            "O=C(Cl)C(=O)Cl"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "Br": 1
+          },
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "BKZMSGXNCVCRPQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "FC1(F)CCNCC1",
+          "product_inchikey": "MJOUJKDTBGXKIU-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+          "product_inchikey": "BKZMSGXNCVCRPQ-UHFFFAOYSA-N",
+          "precursors": [
+            "COC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "methyl_ester_hydrolysis_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 5",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "FC1(F)CCNCC1",
+          "product_inchikey": "MJOUJKDTBGXKIU-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCN(Cc2ccccc2)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1",
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "QJIREDNDQNTOJM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1",
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "QJIREDNDQNTOJM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 3,
+          "product": "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "OERIKAXVDLNIBR-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2",
+            "O=c1n(CCCO)nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "O=c1n(CCCO)nc2cc(Br)ccn12",
+          "product_inchikey": "QXUWNKBYCFKKAD-UHFFFAOYSA-N",
+          "precursors": [
+            "Nc1cc(Br)ccn1",
+            "O=C(O)CCCO"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "N": 1
+          },
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1",
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "QJIREDNDQNTOJM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 3,
+          "product": "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "OERIKAXVDLNIBR-UHFFFAOYSA-N",
+          "precursors": [
+            "OCCCBr",
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1cc[nH]c(=O)n1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "C": 2,
+            "N": 1
+          },
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 4,
+          "product": "CCOC(=O)c1ccc2c(c1)OCCN2c1cc[nH]c(=O)n1",
+          "product_inchikey": "BJYSLQHAVDLEHL-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2",
+            "O=c1nc(Cl)cc[nH]1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1",
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "QJIREDNDQNTOJM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 3,
+          "product": "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "OERIKAXVDLNIBR-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2",
+            "O=c1n(CCCO)nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "O=c1n(CCCO)nc2cc(Br)ccn12",
+          "product_inchikey": "QXUWNKBYCFKKAD-UHFFFAOYSA-N",
+          "precursors": [
+            "NCCCO",
+            "O=C(n1ccnc1)n1ccnc1",
+            "O=C(Cl)OC(Cl)(Cl)Cl"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {
+            "Br": 1
+          },
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": true
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+          "product_inchikey": "QJIREDNDQNTOJM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "FC1(F)CCNCC1",
+          "product_inchikey": "MJOUJKDTBGXKIU-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "FC1(F)CCNCC1",
+          "product_inchikey": "MJOUJKDTBGXKIU-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCN(Cc2ccccc2)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "CN"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 2,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "GVHSHPNTGJQBEH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+          "product_inchikey": "CYOYGPYBXKYAKH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "CN"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 2,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "GVHSHPNTGJQBEH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+          "product_inchikey": "CYOYGPYBXKYAKH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O",
+          "product_inchikey": "DSPCOCBUQCVOTM-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2",
+            "CCOC(=O)Cn1nc2cc(Br)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "CNC(=O)Cn1nc2cc(Br)ccn2c1=O",
+            "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "CNC(=O)Cn1nc2cc(Br)ccn2c1=O",
+          "product_inchikey": "KOGCBCZXJLOWQC-UHFFFAOYSA-N",
+          "precursors": [
+            "CNC(=O)CCl",
+            "O=c1[nH]nc2cc(Br)ccn12"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "CN"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 2,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "GVHSHPNTGJQBEH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+          "product_inchikey": "CYOYGPYBXKYAKH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O",
+          "product_inchikey": "DSPCOCBUQCVOTM-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2",
+            "CCOC(=O)Cn1nc2cc(Br)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            },
+            {
+              "transform": "aryl_amine_coupling_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 5,
+          "product": "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2",
+          "product_inchikey": "NFWJXATZISMFLI-UHFFFAOYSA-N",
+          "precursors": [
+            "CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "tert_butyl_ester_deprotection_graph",
+              "exact_product_recovered": false
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 5",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "CN"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 2,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "GVHSHPNTGJQBEH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)CBr",
+            "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1)N1CCC(F)(F)CC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "heterocycle_N_alkylation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 3,
+          "product": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1)N1CCC(F)(F)CC1",
+          "product_inchikey": "GHMFDWYOSBESAT-UHFFFAOYSA-N",
+          "precursors": [
+            "FC1(F)CCNCC1",
+            "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 4,
+          "product": "O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1",
+          "product_inchikey": "DSCZFIDLDWQICE-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 5,
+          "product": "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1",
+          "product_inchikey": "DLDFMUFRUOKHIQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 1",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "CN"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "YQZLWCDFJUGATQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 2",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "O=C(O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "CN"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "YQZLWCDFJUGATQ-UHFFFAOYSA-N",
+          "precursors": [
+            "COC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "methyl_ester_hydrolysis_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": true,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 3",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "CN"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 2,
+          "product": "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "GVHSHPNTGJQBEH-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O",
+            "FC1(F)CCNCC1"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [
+            {
+              "transform": "amide_condensation_graph",
+              "exact_product_recovered": true
+            }
+          ],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": true
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 4",
+      "root_exact_smiles_and_inchikey": true,
+      "all_steps_connected": true,
+      "steps": [
+        {
+          "index": 1,
+          "product": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+          "precursors": [
+            "CNC(=O)CCl",
+            "O=C(O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        },
+        {
+          "index": 2,
+          "product": "O=C(O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+          "product_inchikey": "YQZLWCDFJUGATQ-UHFFFAOYSA-N",
+          "precursors": [
+            "CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O"
+          ],
+          "connected_to_root": true,
+          "heavy_element_deficit_from_listed_inputs": {},
+          "scoped_graph_replays": [],
+          "invalid_enumerated_products": 0,
+          "exact_product_recovered": false
+        }
+      ],
+      "all_steps_recovered_by_scoped_transforms": false,
+      "contains_unlisted_heavy_element_source": false
+    }
+  ],
+  "route_proposals": 45,
+  "exact_root_identities": 45,
+  "step_occurrences": 114,
+  "unique_transformations": 48,
+  "exact_replayed_step_occurrences": 83,
+  "fully_replayed_proposals": 21,
+  "proposals_with_unlisted_element_sources": 8,
+  "templates": {
+    "amide_condensation_graph": "[C:1](=[O:2])-[O;H1].[N;H1,H2;!$(N-C=O):3]>>[C:1](=[O:2])-[N:3]",
+    "tert_butyl_ester_deprotection_graph": "[C:1](=[O:2])-[O:3]-[C]([CH3])([CH3])[CH3]>>[C:1](=[O:2])-[OH:3]",
+    "methyl_ester_hydrolysis_graph": "[C:1](=[O:2])-[O:3]-[CH3]>>[C:1](=[O:2])-[OH:3]",
+    "aryl_amine_coupling_graph": "[c:1]-[Cl,Br,I].[N;H1;R:2]>>[c:1]-[N:2]",
+    "heterocycle_N_alkylation_graph": "[nH:1].[C;X4:2]-[Cl,Br,I]>>[n:1]-[C:2]",
+    "Boc_deprotection_graph": "[N:1]-[C](=[O])-[O]-[C]([CH3])([CH3])[CH3]>>[NH:1]",
+    "benzyl_ether_deprotection_graph": "[O:1]-[CH2]-[c]1[cH][cH][cH][cH][cH]1>>[OH:1]"
+  },
+  "interpretation": "Exact graph replay checks only declared bond transforms. Proposals share steps and advanced intermediates. Missing elemental sources require an unlisted reagent or a corrected precursor; an uncovered transform alone does not establish reaction failure. No catalysts, N/O regioselectivity, yields, purchasability or complete laboratory synthesis is verified.",
+  "expert_decision": "Keep exact amide/coupling/ester transformations as a partial forward route. Do not use unbalanced triazolopyridone construction proposals as a complete synthesis. Published JMC main text explicitly notes limited tractability of the compound1 triazolopyridone motif and directs intermediate synthesis to SI, which was not read here. Prioritize known R-SW209415 as the first functional tool while new scaffold probes await chemical-route verification."
+}

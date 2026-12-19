@@ -1,0 +1,717 @@
+{
+  "method": "Open Targets Platform disease associatedTargets provider ranking",
+  "input_disease": "osteoarthritis",
+  "resolved_disease": {
+    "id": "MONDO_0005178",
+    "name": "osteoarthritis",
+    "exact_name_match": true
+  },
+  "association_count": 6171,
+  "results": [
+    {
+      "rank": 1,
+      "symbol": "GDF5",
+      "name": "growth differentiation factor 5",
+      "ensembl_id": "ENSG00000125965",
+      "association_score": 0.6828515680144813
+    },
+    {
+      "rank": 2,
+      "symbol": "PTGS2",
+      "name": "prostaglandin-endoperoxide synthase 2",
+      "ensembl_id": "ENSG00000073756",
+      "association_score": 0.6347909793907899
+    },
+    {
+      "rank": 3,
+      "symbol": "NGF",
+      "name": "nerve growth factor",
+      "ensembl_id": "ENSG00000134259",
+      "association_score": 0.6259588724216844
+    },
+    {
+      "rank": 4,
+      "symbol": "NR3C1",
+      "name": "nuclear receptor subfamily 3 group C member 1",
+      "ensembl_id": "ENSG00000113580",
+      "association_score": 0.6189007889301288
+    },
+    {
+      "rank": 5,
+      "symbol": "FTO",
+      "name": "FTO alpha-ketoglutarate dependent dioxygenase",
+      "ensembl_id": "ENSG00000140718",
+      "association_score": 0.6167615889475767
+    },
+    {
+      "rank": 6,
+      "symbol": "PTGS1",
+      "name": "prostaglandin-endoperoxide synthase 1",
+      "ensembl_id": "ENSG00000095303",
+      "association_score": 0.6140909190311901
+    },
+    {
+      "rank": 7,
+      "symbol": "TRPV1",
+      "name": "transient receptor potential cation channel subfamily V member 1",
+      "ensembl_id": "ENSG00000196689",
+      "association_score": 0.6075679587048537
+    },
+    {
+      "rank": 8,
+      "symbol": "ACAN",
+      "name": "aggrecan",
+      "ensembl_id": "ENSG00000157766",
+      "association_score": 0.6032441996774625
+    },
+    {
+      "rank": 9,
+      "symbol": "PLOD2",
+      "name": "procollagen-lysine,2-oxoglutarate 5-dioxygenase 2",
+      "ensembl_id": "ENSG00000152952",
+      "association_score": 0.6019761550830213
+    },
+    {
+      "rank": 10,
+      "symbol": "SCN9A",
+      "name": "sodium voltage-gated channel alpha subunit 9",
+      "ensembl_id": "ENSG00000169432",
+      "association_score": 0.5919401260502427
+    },
+    {
+      "rank": 11,
+      "symbol": "SCN10A",
+      "name": "sodium voltage-gated channel alpha subunit 10",
+      "ensembl_id": "ENSG00000185313",
+      "association_score": 0.5906869333828011
+    },
+    {
+      "rank": 12,
+      "symbol": "PTGER3",
+      "name": "prostaglandin E receptor 3",
+      "ensembl_id": "ENSG00000050628",
+      "association_score": 0.5851562993221284
+    },
+    {
+      "rank": 13,
+      "symbol": "OPRM1",
+      "name": "opioid receptor mu 1",
+      "ensembl_id": "ENSG00000112038",
+      "association_score": 0.5819745416185427
+    },
+    {
+      "rank": 14,
+      "symbol": "OPRK1",
+      "name": "opioid receptor kappa 1",
+      "ensembl_id": "ENSG00000082556",
+      "association_score": 0.5813710051593467
+    },
+    {
+      "rank": 15,
+      "symbol": "COLGALT2",
+      "name": "collagen beta(1-O)galactosyltransferase 2",
+      "ensembl_id": "ENSG00000198756",
+      "association_score": 0.580226748889383
+    },
+    {
+      "rank": 16,
+      "symbol": "SOX5",
+      "name": "SRY-box transcription factor 5",
+      "ensembl_id": "ENSG00000134532",
+      "association_score": 0.5788423099152623
+    },
+    {
+      "rank": 17,
+      "symbol": "SLC39A8",
+      "name": "solute carrier family 39 member 8",
+      "ensembl_id": "ENSG00000138821",
+      "association_score": 0.5783946192613948
+    },
+    {
+      "rank": 18,
+      "symbol": "SCN3A",
+      "name": "sodium voltage-gated channel alpha subunit 3",
+      "ensembl_id": "ENSG00000153253",
+      "association_score": 0.5773793845930768
+    },
+    {
+      "rank": 19,
+      "symbol": "SCN1A",
+      "name": "sodium voltage-gated channel alpha subunit 1",
+      "ensembl_id": "ENSG00000144285",
+      "association_score": 0.5771535302374362
+    },
+    {
+      "rank": 20,
+      "symbol": "SCN4A",
+      "name": "sodium voltage-gated channel alpha subunit 4",
+      "ensembl_id": "ENSG00000007314",
+      "association_score": 0.5770582954357097
+    },
+    {
+      "rank": 21,
+      "symbol": "LMX1B",
+      "name": "LIM homeobox transcription factor 1 beta",
+      "ensembl_id": "ENSG00000136944",
+      "association_score": 0.5759140217846687
+    },
+    {
+      "rank": 22,
+      "symbol": "SCN8A",
+      "name": "sodium voltage-gated channel alpha subunit 8",
+      "ensembl_id": "ENSG00000196876",
+      "association_score": 0.5753056309640127
+    },
+    {
+      "rank": 23,
+      "symbol": "SCN11A",
+      "name": "sodium voltage-gated channel alpha subunit 11",
+      "ensembl_id": "ENSG00000168356",
+      "association_score": 0.5753056309640127
+    },
+    {
+      "rank": 24,
+      "symbol": "SCN7A",
+      "name": "sodium voltage-gated channel alpha subunit 7",
+      "ensembl_id": "ENSG00000136546",
+      "association_score": 0.5753056309640127
+    },
+    {
+      "rank": 25,
+      "symbol": "SCN2A",
+      "name": "sodium voltage-gated channel alpha subunit 2",
+      "ensembl_id": "ENSG00000136531",
+      "association_score": 0.5753056309640127
+    },
+    {
+      "rank": 26,
+      "symbol": "SCN5A",
+      "name": "sodium voltage-gated channel alpha subunit 5",
+      "ensembl_id": "ENSG00000183873",
+      "association_score": 0.5753056309640127
+    },
+    {
+      "rank": 27,
+      "symbol": "FAAH",
+      "name": "fatty acid amide hydrolase",
+      "ensembl_id": "ENSG00000117480",
+      "association_score": 0.5751552761729356
+    },
+    {
+      "rank": 28,
+      "symbol": "COL11A1",
+      "name": "collagen type XI alpha 1 chain",
+      "ensembl_id": "ENSG00000060718",
+      "association_score": 0.5748641334851332
+    },
+    {
+      "rank": 29,
+      "symbol": "APOE",
+      "name": "apolipoprotein E",
+      "ensembl_id": "ENSG00000130203",
+      "association_score": 0.5743305689983568
+    },
+    {
+      "rank": 30,
+      "symbol": "TNC",
+      "name": "tenascin C",
+      "ensembl_id": "ENSG00000041982",
+      "association_score": 0.5743099259194955
+    },
+    {
+      "rank": 31,
+      "symbol": "SERPINA1",
+      "name": "serpin family A member 1",
+      "ensembl_id": "ENSG00000197249",
+      "association_score": 0.5655194944092133
+    },
+    {
+      "rank": 32,
+      "symbol": "NFATC1",
+      "name": "nuclear factor of activated T cells 1",
+      "ensembl_id": "ENSG00000131196",
+      "association_score": 0.5620705952453153
+    },
+    {
+      "rank": 33,
+      "symbol": "COL6A2",
+      "name": "collagen type VI alpha 2 chain",
+      "ensembl_id": "ENSG00000142173",
+      "association_score": 0.5619248342439455
+    },
+    {
+      "rank": 34,
+      "symbol": "SMAD3",
+      "name": "SMAD family member 3",
+      "ensembl_id": "ENSG00000166949",
+      "association_score": 0.5609653548800903
+    },
+    {
+      "rank": 35,
+      "symbol": "COL27A1",
+      "name": "collagen type XXVII alpha 1 chain",
+      "ensembl_id": "ENSG00000196739",
+      "association_score": 0.5574046245777672
+    },
+    {
+      "rank": 36,
+      "symbol": "ECRG4",
+      "name": "ECRG4 augurin precursor",
+      "ensembl_id": "ENSG00000119147",
+      "association_score": 0.5564171991626344
+    },
+    {
+      "rank": 37,
+      "symbol": "HHIP",
+      "name": "hedgehog interacting protein",
+      "ensembl_id": "ENSG00000164161",
+      "association_score": 0.5532416805425956
+    },
+    {
+      "rank": 38,
+      "symbol": "ANAPC4",
+      "name": "anaphase promoting complex subunit 4",
+      "ensembl_id": "ENSG00000053900",
+      "association_score": 0.5509728649191712
+    },
+    {
+      "rank": 39,
+      "symbol": "ATP4A",
+      "name": "ATPase H+/K+ transporting subunit alpha",
+      "ensembl_id": "ENSG00000105675",
+      "association_score": 0.5438056697677797
+    },
+    {
+      "rank": 40,
+      "symbol": "ATP4B",
+      "name": "ATPase H+/K+ transporting subunit beta",
+      "ensembl_id": "ENSG00000186009",
+      "association_score": 0.5438056697677797
+    },
+    {
+      "rank": 41,
+      "symbol": "FGF18",
+      "name": "fibroblast growth factor 18",
+      "ensembl_id": "ENSG00000156427",
+      "association_score": 0.5421527586596862
+    },
+    {
+      "rank": 42,
+      "symbol": "RFLNA",
+      "name": "refilin A",
+      "ensembl_id": "ENSG00000178882",
+      "association_score": 0.5400351063132959
+    },
+    {
+      "rank": 43,
+      "symbol": "P3H2",
+      "name": "prolyl 3-hydroxylase 2",
+      "ensembl_id": "ENSG00000090530",
+      "association_score": 0.5310315871691833
+    },
+    {
+      "rank": 44,
+      "symbol": "FURIN",
+      "name": "furin, paired basic amino acid cleaving enzyme",
+      "ensembl_id": "ENSG00000140564",
+      "association_score": 0.5288598407037159
+    },
+    {
+      "rank": 45,
+      "symbol": "WSCD2",
+      "name": "WSC domain sialate O sulfotransferase 2",
+      "ensembl_id": "ENSG00000075035",
+      "association_score": 0.5287453725139285
+    },
+    {
+      "rank": 46,
+      "symbol": "SPAG17",
+      "name": "sperm associated antigen 17",
+      "ensembl_id": "ENSG00000155761",
+      "association_score": 0.5279841064820217
+    },
+    {
+      "rank": 47,
+      "symbol": "JAZF1",
+      "name": "JAZF zinc finger 1",
+      "ensembl_id": "ENSG00000153814",
+      "association_score": 0.527980075353526
+    },
+    {
+      "rank": 48,
+      "symbol": "FES",
+      "name": "FES proto-oncogene, tyrosine kinase",
+      "ensembl_id": "ENSG00000182511",
+      "association_score": 0.5246109994829659
+    },
+    {
+      "rank": 49,
+      "symbol": "TFAP2B",
+      "name": "transcription factor AP-2 beta",
+      "ensembl_id": "ENSG00000008196",
+      "association_score": 0.5240335435871558
+    },
+    {
+      "rank": 50,
+      "symbol": "TMEM129",
+      "name": "transmembrane protein 129, E3 ubiquitin ligase",
+      "ensembl_id": "ENSG00000168936",
+      "association_score": 0.5240284238207334
+    },
+    {
+      "rank": 51,
+      "symbol": "MAP2K6",
+      "name": "mitogen-activated protein kinase kinase 6",
+      "ensembl_id": "ENSG00000108984",
+      "association_score": 0.5199263632374663
+    },
+    {
+      "rank": 52,
+      "symbol": "TNFSF11",
+      "name": "TNF superfamily member 11",
+      "ensembl_id": "ENSG00000120659",
+      "association_score": 0.5190799745579506
+    },
+    {
+      "rank": 53,
+      "symbol": "MDFIC",
+      "name": "MyoD family inhibitor domain containing",
+      "ensembl_id": "ENSG00000135272",
+      "association_score": 0.5172140475583593
+    },
+    {
+      "rank": 54,
+      "symbol": "ADO",
+      "name": "2-aminoethanethiol dioxygenase",
+      "ensembl_id": "ENSG00000181915",
+      "association_score": 0.5164747856058948
+    },
+    {
+      "rank": 55,
+      "symbol": "ZC3H11B",
+      "name": "zinc finger CCCH-type containing 11B",
+      "ensembl_id": "ENSG00000215817",
+      "association_score": 0.5163713620793485
+    },
+    {
+      "rank": 56,
+      "symbol": "FOXP2",
+      "name": "forkhead box P2",
+      "ensembl_id": "ENSG00000128573",
+      "association_score": 0.5153697818853878
+    },
+    {
+      "rank": 57,
+      "symbol": "TEAD1",
+      "name": "TEA domain transcription factor 1",
+      "ensembl_id": "ENSG00000187079",
+      "association_score": 0.5144339733482323
+    },
+    {
+      "rank": 58,
+      "symbol": "TSEN15",
+      "name": "tRNA splicing endonuclease subunit 15",
+      "ensembl_id": "ENSG00000198860",
+      "association_score": 0.5132975797194997
+    },
+    {
+      "rank": 59,
+      "symbol": "SMO",
+      "name": "smoothened, frizzled class receptor",
+      "ensembl_id": "ENSG00000128602",
+      "association_score": 0.5132807877729151
+    },
+    {
+      "rank": 60,
+      "symbol": "GASK1A",
+      "name": "golgi associated kinase 1A",
+      "ensembl_id": "ENSG00000144649",
+      "association_score": 0.5120795991524051
+    },
+    {
+      "rank": 61,
+      "symbol": "LTBP1",
+      "name": "latent transforming growth factor beta binding protein 1",
+      "ensembl_id": "ENSG00000049323",
+      "association_score": 0.5111230843089621
+    },
+    {
+      "rank": 62,
+      "symbol": "TNFRSF11A",
+      "name": "TNF receptor superfamily member 11a",
+      "ensembl_id": "ENSG00000141655",
+      "association_score": 0.5110901618120478
+    },
+    {
+      "rank": 63,
+      "symbol": "CPS1",
+      "name": "carbamoyl-phosphate synthase 1",
+      "ensembl_id": "ENSG00000021826",
+      "association_score": 0.5101447089803051
+    },
+    {
+      "rank": 64,
+      "symbol": "ANKFN1",
+      "name": "ankyrin repeat and fibronectin type III domain containing 1",
+      "ensembl_id": "ENSG00000153930",
+      "association_score": 0.5093337216805686
+    },
+    {
+      "rank": 65,
+      "symbol": "LRIG3",
+      "name": "leucine rich repeats and immunoglobulin like domains 3",
+      "ensembl_id": "ENSG00000139263",
+      "association_score": 0.507754497818731
+    },
+    {
+      "rank": 66,
+      "symbol": "SULF2",
+      "name": "sulfatase 2",
+      "ensembl_id": "ENSG00000196562",
+      "association_score": 0.5072342204080001
+    },
+    {
+      "rank": 67,
+      "symbol": "TACC3",
+      "name": "transforming acidic coiled-coil containing protein 3",
+      "ensembl_id": "ENSG00000013810",
+      "association_score": 0.5063893754079802
+    },
+    {
+      "rank": 68,
+      "symbol": "FBN2",
+      "name": "fibrillin 2",
+      "ensembl_id": "ENSG00000138829",
+      "association_score": 0.5058188777308851
+    },
+    {
+      "rank": 69,
+      "symbol": "PINX1",
+      "name": "PIN2 (TERF1) interacting telomerase inhibitor 1",
+      "ensembl_id": "ENSG00000254093",
+      "association_score": 0.5047612652435756
+    },
+    {
+      "rank": 70,
+      "symbol": "GLIS3",
+      "name": "GLIS family zinc finger 3",
+      "ensembl_id": "ENSG00000107249",
+      "association_score": 0.5042086380759694
+    },
+    {
+      "rank": 71,
+      "symbol": "UQCC1",
+      "name": "ubiquinol-cytochrome c reductase complex assembly factor 1",
+      "ensembl_id": "ENSG00000101019",
+      "association_score": 0.5041648675294281
+    },
+    {
+      "rank": 72,
+      "symbol": "TBX2",
+      "name": "T-box transcription factor 2",
+      "ensembl_id": "ENSG00000121068",
+      "association_score": 0.5039559133674089
+    },
+    {
+      "rank": 73,
+      "symbol": "ALDH1A2",
+      "name": "aldehyde dehydrogenase 1 family member A2",
+      "ensembl_id": "ENSG00000128918",
+      "association_score": 0.5038288992842183
+    },
+    {
+      "rank": 74,
+      "symbol": "PAPPA",
+      "name": "pappalysin 1",
+      "ensembl_id": "ENSG00000182752",
+      "association_score": 0.4994090836024973
+    },
+    {
+      "rank": 75,
+      "symbol": "DPEP1",
+      "name": "dipeptidase 1",
+      "ensembl_id": "ENSG00000015413",
+      "association_score": 0.4972955683422407
+    },
+    {
+      "rank": 76,
+      "symbol": "NACA2",
+      "name": "nascent polypeptide associated complex subunit alpha 2",
+      "ensembl_id": "ENSG00000253506",
+      "association_score": 0.4968587898542035
+    },
+    {
+      "rank": 77,
+      "symbol": "ERG",
+      "name": "ETS transcription factor ERG",
+      "ensembl_id": "ENSG00000157554",
+      "association_score": 0.4938041890253857
+    },
+    {
+      "rank": 78,
+      "symbol": "USP8",
+      "name": "ubiquitin specific peptidase 8",
+      "ensembl_id": "ENSG00000138592",
+      "association_score": 0.49281303554030215
+    },
+    {
+      "rank": 79,
+      "symbol": "CXADR",
+      "name": "CXADR cell adhesion molecule",
+      "ensembl_id": "ENSG00000154639",
+      "association_score": 0.4914544530131421
+    },
+    {
+      "rank": 80,
+      "symbol": "HRH2",
+      "name": "histamine receptor H2",
+      "ensembl_id": "ENSG00000113749",
+      "association_score": 0.4912742879467144
+    },
+    {
+      "rank": 81,
+      "symbol": "RNF144B",
+      "name": "ring finger protein 144B",
+      "ensembl_id": "ENSG00000137393",
+      "association_score": 0.4883992215973554
+    },
+    {
+      "rank": 82,
+      "symbol": "ESR1",
+      "name": "estrogen receptor 1",
+      "ensembl_id": "ENSG00000091831",
+      "association_score": 0.48833622106021357
+    },
+    {
+      "rank": 83,
+      "symbol": "BMP6",
+      "name": "bone morphogenetic protein 6",
+      "ensembl_id": "ENSG00000153162",
+      "association_score": 0.4873530239959416
+    },
+    {
+      "rank": 84,
+      "symbol": "RUNX2",
+      "name": "RUNX family transcription factor 2",
+      "ensembl_id": "ENSG00000124813",
+      "association_score": 0.4856822841814551
+    },
+    {
+      "rank": 85,
+      "symbol": "TCF7L2",
+      "name": "transcription factor 7 like 2",
+      "ensembl_id": "ENSG00000148737",
+      "association_score": 0.4850657975979423
+    },
+    {
+      "rank": 86,
+      "symbol": "PTCH1",
+      "name": "patched 1",
+      "ensembl_id": "ENSG00000185920",
+      "association_score": 0.48488271236499264
+    },
+    {
+      "rank": 87,
+      "symbol": "BMP5",
+      "name": "bone morphogenetic protein 5",
+      "ensembl_id": "ENSG00000112175",
+      "association_score": 0.48438216273818474
+    },
+    {
+      "rank": 88,
+      "symbol": "NEGR1",
+      "name": "neuronal growth regulator 1",
+      "ensembl_id": "ENSG00000172260",
+      "association_score": 0.48427874191285847
+    },
+    {
+      "rank": 89,
+      "symbol": "EFEMP1",
+      "name": "EGF-like fibulin extracellular matrix protein 1",
+      "ensembl_id": "ENSG00000115380",
+      "association_score": 0.4832016438904514
+    },
+    {
+      "rank": 90,
+      "symbol": "BANK1",
+      "name": "B cell scaffold protein with ankyrin repeats 1",
+      "ensembl_id": "ENSG00000153064",
+      "association_score": 0.48240196274542374
+    },
+    {
+      "rank": 91,
+      "symbol": "FGFR3",
+      "name": "fibroblast growth factor receptor 3",
+      "ensembl_id": "ENSG00000068078",
+      "association_score": 0.4823506382349906
+    },
+    {
+      "rank": 92,
+      "symbol": "WFIKKN2",
+      "name": "WAP, follistatin/kazal, immunoglobulin, kunitz and netrin domain containing 2",
+      "ensembl_id": "ENSG00000173714",
+      "association_score": 0.47935112897260884
+    },
+    {
+      "rank": 93,
+      "symbol": "BMAL1",
+      "name": "basic helix-loop-helix ARNT like 1",
+      "ensembl_id": "ENSG00000133794",
+      "association_score": 0.4789493564208351
+    },
+    {
+      "rank": 94,
+      "symbol": "TSKU",
+      "name": "tsukushi, small leucine rich proteoglycan",
+      "ensembl_id": "ENSG00000182704",
+      "association_score": 0.47812439248270383
+    },
+    {
+      "rank": 95,
+      "symbol": "FRZB",
+      "name": "frizzled related protein",
+      "ensembl_id": "ENSG00000162998",
+      "association_score": 0.4778692779965568
+    },
+    {
+      "rank": 96,
+      "symbol": "NT5DC1",
+      "name": "5'-nucleotidase domain containing 1",
+      "ensembl_id": "ENSG00000178425",
+      "association_score": 0.47782539708424554
+    },
+    {
+      "rank": 97,
+      "symbol": "TGFA",
+      "name": "transforming growth factor alpha",
+      "ensembl_id": "ENSG00000163235",
+      "association_score": 0.47768525337406853
+    },
+    {
+      "rank": 98,
+      "symbol": "PLCD1",
+      "name": "phospholipase C delta 1",
+      "ensembl_id": "ENSG00000187091",
+      "association_score": 0.47745086761352873
+    },
+    {
+      "rank": 99,
+      "symbol": "CRADD",
+      "name": "CARD and death domain containing adaptor protein",
+      "ensembl_id": "ENSG00000169372",
+      "association_score": 0.47745033124854397
+    },
+    {
+      "rank": 100,
+      "symbol": "TBX15",
+      "name": "T-box transcription factor 15",
+      "ensembl_id": "ENSG00000092607",
+      "association_score": 0.47478051214419803
+    }
+  ],
+  "provenance": {
+    "provider": "Open Targets Platform",
+    "endpoint": "https://api.platform.opentargets.org/api/v4/graphql"
+  },
+  "interpretation": "Association scores rank aggregated evidence and are not causal confidence."
+}

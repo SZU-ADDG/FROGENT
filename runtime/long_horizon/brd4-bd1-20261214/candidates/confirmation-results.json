@@ -1,0 +1,347 @@
+[
+  {
+    "id": "GSK778",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.529,
+    "core_rmsd_angstrom": 8.548005427085375,
+    "pyrrolidine_n_displacement_angstrom": 5.470673855630397
+  },
+  {
+    "id": "GSK778",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.536,
+    "core_rmsd_angstrom": 8.595295704090422,
+    "pyrrolidine_n_displacement_angstrom": 5.508577142232828
+  },
+  {
+    "id": "GSK778",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.532,
+    "core_rmsd_angstrom": 8.808796137558804,
+    "pyrrolidine_n_displacement_angstrom": 7.5703221620407435
+  },
+  {
+    "id": "gsk778_hydroxymethyl",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.579,
+    "core_rmsd_angstrom": 9.03757160000125,
+    "pyrrolidine_n_displacement_angstrom": 7.145259573040541
+  },
+  {
+    "id": "gsk778_hydroxymethyl",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.813,
+    "core_rmsd_angstrom": 8.56782843298044,
+    "pyrrolidine_n_displacement_angstrom": 7.105302515786109
+  },
+  {
+    "id": "gsk778_hydroxymethyl",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.715,
+    "core_rmsd_angstrom": 8.547037174544391,
+    "pyrrolidine_n_displacement_angstrom": 7.113644195961627
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.808,
+    "core_rmsd_angstrom": 3.1243381039872085,
+    "pyrrolidine_n_displacement_angstrom": 5.450362734933612
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.641,
+    "core_rmsd_angstrom": 3.608132705744364,
+    "pyrrolidine_n_displacement_angstrom": 5.270564849543629
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.789,
+    "core_rmsd_angstrom": 3.1486056819687347,
+    "pyrrolidine_n_displacement_angstrom": 5.307928105317333
+  },
+  {
+    "id": "GSK778",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.901,
+    "core_rmsd_angstrom": 1.9535027530532352,
+    "pyrrolidine_n_displacement_angstrom": 1.3520218467868328,
+    "native_redocking": {
+      "structure": "6SWO",
+      "compound": "GSK778",
+      "seed": 20261221,
+      "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+      "poses": [
+        {
+          "rank": 1,
+          "score": -7.901,
+          "heavy_atom_rmsd_angstrom": 1.678678081164545
+        },
+        {
+          "rank": 2,
+          "score": -6.947,
+          "heavy_atom_rmsd_angstrom": 5.579264961016002
+        },
+        {
+          "rank": 3,
+          "score": -6.919,
+          "heavy_atom_rmsd_angstrom": 5.366212479311659
+        },
+        {
+          "rank": 4,
+          "score": -6.893,
+          "heavy_atom_rmsd_angstrom": 6.727357295869222
+        },
+        {
+          "rank": 5,
+          "score": -6.866,
+          "heavy_atom_rmsd_angstrom": 7.011619245923234
+        },
+        {
+          "rank": 6,
+          "score": -6.74,
+          "heavy_atom_rmsd_angstrom": 6.451839130682466
+        },
+        {
+          "rank": 7,
+          "score": -6.656,
+          "heavy_atom_rmsd_angstrom": 4.7311246176924
+        },
+        {
+          "rank": 8,
+          "score": -6.47,
+          "heavy_atom_rmsd_angstrom": 7.298946248201689
+        },
+        {
+          "rank": 9,
+          "score": -6.454,
+          "heavy_atom_rmsd_angstrom": 7.263009150307019
+        }
+      ],
+      "top1_pass_2A": true,
+      "any_pass_2A": true
+    }
+  },
+  {
+    "id": "GSK778",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.085,
+    "core_rmsd_angstrom": 0.8852246857507697,
+    "pyrrolidine_n_displacement_angstrom": 1.388661121795423,
+    "native_redocking": {
+      "structure": "6SWO",
+      "compound": "GSK778",
+      "seed": 20261222,
+      "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+      "poses": [
+        {
+          "rank": 1,
+          "score": -8.085,
+          "heavy_atom_rmsd_angstrom": 1.0845465736887705
+        },
+        {
+          "rank": 2,
+          "score": -7.058,
+          "heavy_atom_rmsd_angstrom": 2.9323186722037895
+        },
+        {
+          "rank": 3,
+          "score": -6.958,
+          "heavy_atom_rmsd_angstrom": 6.712982965647832
+        },
+        {
+          "rank": 4,
+          "score": -6.944,
+          "heavy_atom_rmsd_angstrom": 5.537790687685252
+        },
+        {
+          "rank": 5,
+          "score": -6.918,
+          "heavy_atom_rmsd_angstrom": 6.99949975729326
+        },
+        {
+          "rank": 6,
+          "score": -6.912,
+          "heavy_atom_rmsd_angstrom": 5.393906401077162
+        },
+        {
+          "rank": 7,
+          "score": -6.823,
+          "heavy_atom_rmsd_angstrom": 6.397146133719048
+        },
+        {
+          "rank": 8,
+          "score": -6.711,
+          "heavy_atom_rmsd_angstrom": 7.273971361089094
+        },
+        {
+          "rank": 9,
+          "score": -6.702,
+          "heavy_atom_rmsd_angstrom": 4.775401857107073
+        }
+      ],
+      "top1_pass_2A": true,
+      "any_pass_2A": true
+    }
+  },
+  {
+    "id": "GSK778",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.328,
+    "core_rmsd_angstrom": 0.9619333226667365,
+    "pyrrolidine_n_displacement_angstrom": 0.3800895649614633,
+    "native_redocking": {
+      "structure": "6SWO",
+      "compound": "GSK778",
+      "seed": 20261223,
+      "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+      "poses": [
+        {
+          "rank": 1,
+          "score": -8.328,
+          "heavy_atom_rmsd_angstrom": 1.071550119419298
+        },
+        {
+          "rank": 2,
+          "score": -7.148,
+          "heavy_atom_rmsd_angstrom": 5.5996813649221275
+        },
+        {
+          "rank": 3,
+          "score": -7.017,
+          "heavy_atom_rmsd_angstrom": 2.814593951204689
+        },
+        {
+          "rank": 4,
+          "score": -6.82,
+          "heavy_atom_rmsd_angstrom": 6.53617436518479
+        },
+        {
+          "rank": 5,
+          "score": -6.792,
+          "heavy_atom_rmsd_angstrom": 7.1578845490868375
+        },
+        {
+          "rank": 6,
+          "score": -6.778,
+          "heavy_atom_rmsd_angstrom": 7.334522189752467
+        },
+        {
+          "rank": 7,
+          "score": -6.744,
+          "heavy_atom_rmsd_angstrom": 7.38111469886286
+        },
+        {
+          "rank": 8,
+          "score": -6.64,
+          "heavy_atom_rmsd_angstrom": 7.419330150193948
+        },
+        {
+          "rank": 9,
+          "score": -6.594,
+          "heavy_atom_rmsd_angstrom": 6.908360189501452
+        }
+      ],
+      "top1_pass_2A": true,
+      "any_pass_2A": true
+    }
+  },
+  {
+    "id": "gsk778_hydroxymethyl",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.238,
+    "core_rmsd_angstrom": 1.9466187495379903,
+    "pyrrolidine_n_displacement_angstrom": 0.5593916993544407
+  },
+  {
+    "id": "gsk778_hydroxymethyl",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.913,
+    "core_rmsd_angstrom": 0.9338841470253813,
+    "pyrrolidine_n_displacement_angstrom": 0.4857389748499148
+  },
+  {
+    "id": "gsk778_hydroxymethyl",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.95,
+    "core_rmsd_angstrom": 0.920924531639628,
+    "pyrrolidine_n_displacement_angstrom": 0.48127510624420755
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.073,
+    "core_rmsd_angstrom": 0.9552198067021136,
+    "pyrrolidine_n_displacement_angstrom": 0.39673802785575624
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.626,
+    "core_rmsd_angstrom": 0.8981106487334711,
+    "pyrrolidine_n_displacement_angstrom": 0.47857739091233226
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.461,
+    "core_rmsd_angstrom": 1.877027081456234,
+    "pyrrolidine_n_displacement_angstrom": 0.4971738210633942
+  }
+]

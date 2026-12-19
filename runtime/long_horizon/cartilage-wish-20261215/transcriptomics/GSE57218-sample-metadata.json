@@ -1,0 +1,7247 @@
+[
+  {
+    "gsm": "GSM1380887",
+    "title": [
+      "cartilage_RAAK_1_Healthy"
+    ],
+    "geo_accession": [
+      "GSM1380887"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jan 26 2015"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 16",
+      "tissue: cartilage",
+      "disease state: Healthy"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "relation": [
+      "Reanalyzed by: GSE65314"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380888",
+    "title": [
+      "cartilage_RAAK_2_Healthy"
+    ],
+    "geo_accession": [
+      "GSM1380888"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jan 26 2015"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 18",
+      "tissue: cartilage",
+      "disease state: Healthy"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "relation": [
+      "Reanalyzed by: GSE65314"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380889",
+    "title": [
+      "cartilage_RAAK_3_OA"
+    ],
+    "geo_accession": [
+      "GSM1380889"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 78",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380890",
+    "title": [
+      "cartilage_RAAK_3_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380890"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 78",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380891",
+    "title": [
+      "cartilage_RAAK_4_OA"
+    ],
+    "geo_accession": [
+      "GSM1380891"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 56",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380892",
+    "title": [
+      "cartilage_RAAK_4_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380892"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 56",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380893",
+    "title": [
+      "cartilage_RAAK_5_OA"
+    ],
+    "geo_accession": [
+      "GSM1380893"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 55",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380894",
+    "title": [
+      "cartilage_RAAK_5_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380894"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 55",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380895",
+    "title": [
+      "cartilage_RAAK_6_OA"
+    ],
+    "geo_accession": [
+      "GSM1380895"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 61",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380896",
+    "title": [
+      "cartilage_RAAK_6_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380896"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 61",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380897",
+    "title": [
+      "cartilage_RAAK_7_OA"
+    ],
+    "geo_accession": [
+      "GSM1380897"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 79",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380898",
+    "title": [
+      "cartilage_RAAK_7_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380898"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 79",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380899",
+    "title": [
+      "cartilage_RAAK_8_OA"
+    ],
+    "geo_accession": [
+      "GSM1380899"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 80",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380900",
+    "title": [
+      "cartilage_RAAK_8_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380900"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 80",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380901",
+    "title": [
+      "cartilage_RAAK_9_OA"
+    ],
+    "geo_accession": [
+      "GSM1380901"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 67",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380902",
+    "title": [
+      "cartilage_RAAK_9_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380902"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 67",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380903",
+    "title": [
+      "cartilage_RAAK_10_OA"
+    ],
+    "geo_accession": [
+      "GSM1380903"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 70",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380904",
+    "title": [
+      "cartilage_RAAK_10_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380904"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 70",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380905",
+    "title": [
+      "cartilage_RAAK_11_OA"
+    ],
+    "geo_accession": [
+      "GSM1380905"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 77",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380906",
+    "title": [
+      "cartilage_RAAK_11_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380906"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 77",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380907",
+    "title": [
+      "cartilage_RAAK_12_OA"
+    ],
+    "geo_accession": [
+      "GSM1380907"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 58",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380908",
+    "title": [
+      "cartilage_RAAK_12_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380908"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 58",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380909",
+    "title": [
+      "cartilage_RAAK_13_OA"
+    ],
+    "geo_accession": [
+      "GSM1380909"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 74",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380910",
+    "title": [
+      "cartilage_RAAK_13_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380910"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 74",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380911",
+    "title": [
+      "cartilage_RAAK_14_OA"
+    ],
+    "geo_accession": [
+      "GSM1380911"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 73",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380912",
+    "title": [
+      "cartilage_RAAK_14_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380912"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 73",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380913",
+    "title": [
+      "cartilage_RAAK_15_OA"
+    ],
+    "geo_accession": [
+      "GSM1380913"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 63",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380914",
+    "title": [
+      "cartilage_RAAK_15_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380914"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 63",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380915",
+    "title": [
+      "cartilage_RAAK_16_OA"
+    ],
+    "geo_accession": [
+      "GSM1380915"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 76",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380916",
+    "title": [
+      "cartilage_RAAK_16_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380916"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 76",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380917",
+    "title": [
+      "cartilage_RAAK_17_Healthy"
+    ],
+    "geo_accession": [
+      "GSM1380917"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 64",
+      "tissue: cartilage",
+      "disease state: Healthy"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380918",
+    "title": [
+      "cartilage_RAAK_18_OA"
+    ],
+    "geo_accession": [
+      "GSM1380918"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 54",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380919",
+    "title": [
+      "cartilage_RAAK_18_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380919"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 54",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380920",
+    "title": [
+      "cartilage_RAAK_19_OA"
+    ],
+    "geo_accession": [
+      "GSM1380920"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 58",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380921",
+    "title": [
+      "cartilage_RAAK_19_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380921"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 58",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380922",
+    "title": [
+      "cartilage_RAAK_20_OA"
+    ],
+    "geo_accession": [
+      "GSM1380922"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 64",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380923",
+    "title": [
+      "cartilage_RAAK_20_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380923"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 64",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380924",
+    "title": [
+      "cartilage_RAAK_21_OA"
+    ],
+    "geo_accession": [
+      "GSM1380924"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 75",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380925",
+    "title": [
+      "cartilage_RAAK_21_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380925"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 75",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380926",
+    "title": [
+      "cartilage_RAAK_22_OA"
+    ],
+    "geo_accession": [
+      "GSM1380926"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 67",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380927",
+    "title": [
+      "cartilage_RAAK_22_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380927"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 67",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380928",
+    "title": [
+      "cartilage_RAAK_23_OA"
+    ],
+    "geo_accession": [
+      "GSM1380928"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 71",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380929",
+    "title": [
+      "cartilage_RAAK_23_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380929"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 71",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380930",
+    "title": [
+      "cartilage_RAAK_24_OA"
+    ],
+    "geo_accession": [
+      "GSM1380930"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 59",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380931",
+    "title": [
+      "cartilage_RAAK_24_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380931"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 59",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380932",
+    "title": [
+      "cartilage_RAAK_25_OA"
+    ],
+    "geo_accession": [
+      "GSM1380932"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 55",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380933",
+    "title": [
+      "cartilage_RAAK_25_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380933"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 55",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380934",
+    "title": [
+      "cartilage_RAAK_26_OA"
+    ],
+    "geo_accession": [
+      "GSM1380934"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 74",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380935",
+    "title": [
+      "cartilage_RAAK_26_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380935"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 74",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380936",
+    "title": [
+      "cartilage_RAAK_27_OA"
+    ],
+    "geo_accession": [
+      "GSM1380936"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 55",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380937",
+    "title": [
+      "cartilage_RAAK_27_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380937"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 55",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380938",
+    "title": [
+      "cartilage_RAAK_28_OA"
+    ],
+    "geo_accession": [
+      "GSM1380938"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 54",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380939",
+    "title": [
+      "cartilage_RAAK_28_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380939"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 54",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380940",
+    "title": [
+      "cartilage_RAAK_29_OA"
+    ],
+    "geo_accession": [
+      "GSM1380940"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 65",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380941",
+    "title": [
+      "cartilage_RAAK_29_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380941"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 65",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380942",
+    "title": [
+      "cartilage_RAAK_30_OA"
+    ],
+    "geo_accession": [
+      "GSM1380942"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 66",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380943",
+    "title": [
+      "cartilage_RAAK_30_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380943"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 66",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380944",
+    "title": [
+      "cartilage_RAAK_31_OA"
+    ],
+    "geo_accession": [
+      "GSM1380944"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 69",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380945",
+    "title": [
+      "cartilage_RAAK_31_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380945"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 69",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380946",
+    "title": [
+      "cartilage_RAAK_32_OA"
+    ],
+    "geo_accession": [
+      "GSM1380946"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 70",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380947",
+    "title": [
+      "cartilage_RAAK_32_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380947"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 70",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380948",
+    "title": [
+      "cartilage_RAAK_33_OA"
+    ],
+    "geo_accession": [
+      "GSM1380948"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 62",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380949",
+    "title": [
+      "cartilage_RAAK_33_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380949"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Male",
+      "age (yrs): 62",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380950",
+    "title": [
+      "cartilage_RAAK_34_OA"
+    ],
+    "geo_accession": [
+      "GSM1380950"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 68",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380951",
+    "title": [
+      "cartilage_RAAK_34_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380951"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 68",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380952",
+    "title": [
+      "cartilage_RAAK_35_OA"
+    ],
+    "geo_accession": [
+      "GSM1380952"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 56",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380953",
+    "title": [
+      "cartilage_RAAK_35_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380953"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 56",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380954",
+    "title": [
+      "cartilage_RAAK_36_OA"
+    ],
+    "geo_accession": [
+      "GSM1380954"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 75",
+      "tissue: cartilage",
+      "disease state: OA"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380955",
+    "title": [
+      "cartilage_RAAK_36_Preserved"
+    ],
+    "geo_accession": [
+      "GSM1380955"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jul 28 2014"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 75",
+      "tissue: cartilage",
+      "disease state: Preserved"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380956",
+    "title": [
+      "cartilage_RAAK_37_Healthy"
+    ],
+    "geo_accession": [
+      "GSM1380956"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jan 26 2015"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 80",
+      "tissue: cartilage",
+      "disease state: Healthy"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "relation": [
+      "Reanalyzed by: GSE65314"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380957",
+    "title": [
+      "cartilage_RAAK_38_Healthy"
+    ],
+    "geo_accession": [
+      "GSM1380957"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jan 26 2015"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 76",
+      "tissue: cartilage",
+      "disease state: Healthy"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "relation": [
+      "Reanalyzed by: GSE65314"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380958",
+    "title": [
+      "cartilage_RAAK_39_Healthy"
+    ],
+    "geo_accession": [
+      "GSM1380958"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jan 26 2015"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 15",
+      "tissue: cartilage",
+      "disease state: Healthy"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "relation": [
+      "Reanalyzed by: GSE65314"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  },
+  {
+    "gsm": "GSM1380959",
+    "title": [
+      "cartilage_RAAK_40_Healthy"
+    ],
+    "geo_accession": [
+      "GSM1380959"
+    ],
+    "status": [
+      "Public on Jul 28 2014"
+    ],
+    "submission_date": [
+      "May 06 2014"
+    ],
+    "last_update_date": [
+      "Jan 26 2015"
+    ],
+    "type": [
+      "RNA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "Sex: Female",
+      "age (yrs): 16",
+      "tissue: cartilage",
+      "disease state: Healthy"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+    ],
+    "label_ch1": [
+      "biotin"
+    ],
+    "label_protocol_ch1": [
+      "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+    ],
+    "hyb_protocol": [
+      "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+    ],
+    "scan_protocol": [
+      "Slides were scanned with the Illumina Beadscanner 500GX"
+    ],
+    "description": [
+      "cartilage_mRNA"
+    ],
+    "data_processing": [
+      "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+    ],
+    "platform_id": [
+      "GPL6947"
+    ],
+    "contact_name": [
+      "Yolande,F. M.,Ramos"
+    ],
+    "contact_email": [
+      "y.f.m.ramos@lumc.nl"
+    ],
+    "contact_department": [
+      "Molecular Epidemiology"
+    ],
+    "contact_institute": [
+      "Leiden University Medical Center"
+    ],
+    "contact_address": [
+      "Einthovenweg 20"
+    ],
+    "contact_city": [
+      "Leiden"
+    ],
+    "contact_zip/postal_code": [
+      "2333 ZC"
+    ],
+    "contact_country": [
+      "Netherlands"
+    ],
+    "supplementary_file": [
+      "NONE"
+    ],
+    "relation": [
+      "Reanalyzed by: GSE65314"
+    ],
+    "series_id": [
+      "GSE57218"
+    ],
+    "data_row_count": [
+      "48777"
+    ]
+  }
+]

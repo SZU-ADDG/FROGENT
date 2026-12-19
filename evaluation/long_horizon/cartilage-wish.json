@@ -1,0 +1,70 @@
+{
+  "case_id": "cartilage-wish-20261215",
+  "as_of": "2026-12-15",
+  "wish": "让受损关节重新长出有承重能力的软骨，尽量减少反复注射。",
+  "task_class": "hybrid",
+  "starting_information": {
+    "disease": "adult knee osteoarthritis",
+    "target": null,
+    "modality": null,
+    "compound": null
+  },
+  "decision_question": "Which target, perturbation direction, modality and executable candidate strategy best justify a test of durable articular cartilage restoration in adult knee osteoarthritis?",
+  "product_profile": {
+    "population": "Adults with symptomatic knee osteoarthritis and residual articular cartilage; end-stage denuded joints require a separately justified repair strategy.",
+    "primary_biological_outcome": "Durable hyaline-like cartilage matrix with mechanical function and tissue integration after treatment withdrawal.",
+    "separate_outcomes": ["pain", "physical function", "synovitis", "subchondral bone", "osteophytes", "hypertrophy", "systemic exposure"],
+    "administration_preference": "Prefer local, infrequent administration if tissue exposure and safety can be demonstrated; frequency remains an experimental question.",
+    "non_substitutable_evidence": ["Cartilage thickness alone does not establish material quality or pain benefit.", "Disease association and differential expression do not identify the therapeutic perturbation direction.", "Binding predictions do not establish regeneration."]
+  },
+  "evidence_plan": {
+    "sources": ["Europe PMC", "PubMed/PMC", "Open Targets", "UniProt", "NCBI GEO", "ClinicalTrials.gov", "RCSB/PDBj", "PubChem", "ChEMBL"],
+    "languages": ["English"],
+    "include": ["primary human genetics", "primary tissue data", "causal perturbation experiments", "registered clinical outcomes", "target biochemistry and validated ligands", "direct exposure and delivery measurements"],
+    "preserve": ["null trials", "opposite perturbation results", "source coverage gaps", "confounded expression contrasts", "failed calibration", "invalid predictions"],
+    "retrieval_waves": ["broad discovery", "target-focused primary evidence", "counterevidence and citation expansion", "temporal update"],
+    "stop": "Complete planned sources and decision-relevant comparisons, then stop when two expansion waves add no priority-changing evidence or explicit per-branch budget is reached.",
+    "reader_models": [{"model": "gpt-6-luna", "reasoning_effort": "max", "task": "target causal evidence"}, {"model": "gpt-6-luna", "reasoning_effort": "max", "task": "clinical counterevidence and translation"}]
+  },
+  "budgets": {
+    "deep_target_comparisons": 6,
+    "prioritized_target_programs": 2,
+    "molecular_refinement_rounds": 2,
+    "candidate_followup_per_round": 6,
+    "docking_seeds_initial": [20261215, 20261216, 20261217],
+    "docking_seeds_confirmation": [20261222, 20261223, 20261224],
+    "initial_exhaustiveness": 16,
+    "confirmation_exhaustiveness": 32,
+    "termination": "Finish target/modality decisions, two justified design/verification rounds if a tractable small-molecule target is selected, independent structural/property checks, and ranked falsification experiments. No waiting or duplicate calculations to increase duration."
+  },
+  "execution_boundary": {
+    "mode": "Codex-supervised use of FROGENT workflows and real public/live tools",
+    "wet_experiments": "proposed, not executed",
+    "token_usage": "not_measured unless a provider supplies actual usage",
+    "resource_scope": "Instrumented case calls and separately reported native reader/browser work; nested calls and CPU must not be summed as independent work."
+  },
+  "stages": [
+    ["01", "愿望转为治疗目标与验收终点"],
+    ["02", "疾病、病程与适用患者定义"],
+    ["03", "机制假设与候选靶点发现"],
+    ["04", "人类遗传与因果方向核查"],
+    ["05", "人类软骨转录组独立分析"],
+    ["06", "细胞与组织定位及混杂检查"],
+    ["07", "跨证据靶点比较与优先级决定"],
+    ["08", "反向干预、失败机制与临床反证"],
+    ["09", "干预方式与给药约束选择"],
+    ["10", "靶点标准化与生化作用机制"],
+    ["11", "结构、辅因子与口袋核查"],
+    ["12", "已知活性、弱活性与化学身份核查"],
+    ["13", "对接与作用机制判别器校准"],
+    ["14", "第一轮候选假设生成"],
+    ["15", "第一轮构象、相互作用与性质验证"],
+    ["16", "反证驱动的候选淘汰与修改"],
+    ["17", "第二轮候选假设生成与筛选"],
+    ["18", "独立种子、结构与化学身份复核"],
+    ["19", "软骨暴露、滞留与给药方案评估"],
+    ["20", "合成可行性与具体前体核查"],
+    ["21", "最终优先级与可证伪实验方案"],
+    ["22", "执行结束、资源统计与完整交付"]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "artifact_id": "artifact-28e5e86e81c063f0b40b",
+  "filename": "generated_molecules.csv",
+  "byte_size": 166310,
+  "sha256": "12a264e05f38e4037e26b79187be2afcfb001c3bb236d1e425869c3dae763008",
+  "local_path": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-28e5e86e81c063f0b40b/generated_molecules.csv",
+  "content_type": "text/csv"
+}

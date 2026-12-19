@@ -1,0 +1,20 @@
+{
+  "observed_at_utc": "2026-12-14T14:23:06.103128+00:00",
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "measurement": "One owned main-process snapshot; CPU is process cumulative and RSS is current. Child totals, peak memory and integrated task GPU/CPU remain unmeasured.",
+  "columns": [
+    "pid",
+    "elapsed",
+    "cumulative_cpu",
+    "rss_KiB",
+    "arguments"
+  ],
+  "raw_ps": " 379449    04:12:13 06:40:29 1570968 /var/lib/docker/my_workspace/doomx/TrioWorkspace/runtime/envs/triomol2/releases/65b78575f4dc5c339211dcaf6db508df31e6892531d6b8d42b8fa1f495185797/bin/python /var/lib/docker/my_workspace/doomx/TrioWorkspace/engines/triomol2/releases/6506b48cbeaec2626804813bc4ddef1e80c1d716eef5e8a155c82ee3434e234d/app/scripts/run_triomol2_mcts.py --config /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/internal/runtime-config.yaml --memory_dir /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/work/target-memory --num_molecules 10 --output_dir /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/outputs --seed 20261214\n",
+  "path_log_stat_columns": [
+    "bytes",
+    "modified_epoch_seconds",
+    "path"
+  ],
+  "path_log_stat": "2413,1797257851,/work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/outputs/template-path-log.csv\n",
+  "progress_scope": "Path-log growth indicates activity; its rows are not a completed-search counter."
+}

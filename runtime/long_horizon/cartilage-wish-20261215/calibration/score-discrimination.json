@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "id": "compound1",
+      "scores": [
+        -13.183,
+        -12.835,
+        -13.521
+      ],
+      "mean": -13.179666666666668,
+      "sd": 0.3430121475011247
+    },
+    {
+      "id": "Dodda12",
+      "scores": [
+        -12.091,
+        -12.031,
+        -12.638
+      ],
+      "mean": -12.253333333333332,
+      "sd": 0.33447919716079993
+    },
+    {
+      "id": "Dodda13",
+      "scores": [
+        -12.225,
+        -12.431,
+        -11.77
+      ],
+      "mean": -12.142000000000001,
+      "sd": 0.3382262556337102
+    },
+    {
+      "id": "SW222746",
+      "scores": [
+        -12.666,
+        -13.328,
+        -12.94
+      ],
+      "mean": -12.978,
+      "sd": 0.3326319287140062
+    },
+    {
+      "id": "ML148",
+      "scores": [
+        -11.365,
+        -11.421,
+        -11.221
+      ],
+      "mean": -11.335666666666668,
+      "sd": 0.10317622465148295
+    }
+  ],
+  "matched_pair_expected_order_recovered": true,
+  "interpretation": "A single matched pair is an ordinal check, not a calibrated potency discriminator. Vina scores are restricted to pose plausibility and never converted into measured affinity, efficacy or regenerative benefit.",
+  "redocking_all_top1_pass_2A": true
+}

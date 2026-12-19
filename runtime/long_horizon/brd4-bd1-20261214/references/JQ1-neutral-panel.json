@@ -1,0 +1,80 @@
+[
+  {
+    "id": "JQ1_positive_S_neutral",
+    "smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC(=O)OC(C)(C)C)c1nnc(C)n1-2",
+    "inchikey": "DNVXATUJJDPFDM-KRWDZBQOSA-N",
+    "source": "PubChem CID 46907787 neutral (+)-JQ1; the R control is explicitly derived by inversion of its sole center",
+    "properties": {
+      "input_smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC(=O)OC(C)(C)C)c1nnc(C)n1-2",
+      "canonical_smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC(=O)OC(C)(C)C)c1nnc(C)n1-2",
+      "molecular_weight": 456.9990000000003,
+      "exact_mass": 456.13867472000004,
+      "clogp": 5.531360000000006,
+      "tpsa": 69.37,
+      "hydrogen_bond_donors": 0,
+      "hydrogen_bond_acceptors": 6,
+      "rotatable_bonds": 3,
+      "fraction_csp3": 0.391304347826087,
+      "aromatic_rings": 3,
+      "aliphatic_rings": 1,
+      "qed": 0.48554391296514915,
+      "lipinski_violations": [
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        16,
+        "S"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.12173913043478261,
+    "formal_charge": 0,
+    "heavy_atoms": 31,
+    "synthetic_accessibility_score": 3.333059987191441,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "reference_role": "Published active (+) enantiomer"
+  },
+  {
+    "id": "JQ1_negative_R_neutral",
+    "smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@H](CC(=O)OC(C)(C)C)c1nnc(C)n1-2",
+    "inchikey": "DNVXATUJJDPFDM-QGZVFWFLSA-N",
+    "source": "PubChem CID 46907787 neutral (+)-JQ1; the R control is explicitly derived by inversion of its sole center",
+    "properties": {
+      "input_smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@H](CC(=O)OC(C)(C)C)c1nnc(C)n1-2",
+      "canonical_smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@H](CC(=O)OC(C)(C)C)c1nnc(C)n1-2",
+      "molecular_weight": 456.9990000000003,
+      "exact_mass": 456.13867472000004,
+      "clogp": 5.531360000000006,
+      "tpsa": 69.37,
+      "hydrogen_bond_donors": 0,
+      "hydrogen_bond_acceptors": 6,
+      "rotatable_bonds": 3,
+      "fraction_csp3": 0.391304347826087,
+      "aromatic_rings": 3,
+      "aliphatic_rings": 1,
+      "qed": 0.48554391296514915,
+      "lipinski_violations": [
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        16,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.12173913043478261,
+    "formal_charge": 0,
+    "heavy_atoms": 31,
+    "synthetic_accessibility_score": 3.333059987191441,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "reference_role": "Published weak/inactive (-) enantiomer; exact graph derived here"
+  }
+]

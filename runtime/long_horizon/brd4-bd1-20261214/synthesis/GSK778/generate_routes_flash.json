@@ -1,0 +1,22 @@
+{
+  "provider": "retrosynthesis",
+  "tool": "generate_routes_flash",
+  "arguments": {
+    "target": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+    "starting_material": null
+  },
+  "recorded_at": "2026-12-14T10:33:22.178402+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"routes 1\": \"`[\\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'\\\", \\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(O)cc3c2n1[C@H](C)c1ccccc1.Cc1ccc(S(=O)(=O)OC[C@H]2CCN(C(=O)OC(C)(C)C)C2)cc1'\\\"]`\",\n  \"routes 2\": \"`[\\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'\\\", \\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(O)cc3c2n1[C@H](C)c1ccccc1.Cc1noc(C)c1B(O)O'\\\"]`\",\n  \"routes 3\": \"`[\\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'\\\", \\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(O)cc3c2n1[C@H](C)c1ccccc1.Cc1noc(C)c1-c1cc2ncc(Cl)c(N[C@H](C)c3ccccc3)c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1'\\\"]`\",\n  \"routes 4\": \"`[\\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'\\\", \\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(O)cc3c2n1[C@H](C)c1ccccc1.Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1'\\\"]`\",\n  \"routes 5\": \"`[\\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'\\\", \\\"'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c2n1[C@H](C)c1ccccc1'->'COCC(=O)Nc1cnc2cc(-c3c(C)noc3C)c(OC[C@H]3CCN(C(=O)OC(C)(C)C)C3)cc2c1N[C@H](C)c1ccccc1.COCC(=O)Cl'\\\"]`\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

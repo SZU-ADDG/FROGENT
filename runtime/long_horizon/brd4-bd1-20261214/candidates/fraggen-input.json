@@ -1,0 +1,8 @@
+{
+  "recorded_at": "2026-12-14T10:29:40.263066+00:00",
+  "fragments": [
+    "*c1ccc([C@@H](C)n2c(COC)nc3cnc4cc(-c5c(C)noc5C)c(OC[C@H]5CCNC5)cc4c32)cc1"
+  ],
+  "rationale": "Explore the para phenyl growth vector while retaining the GSK778 anchor, pyrrolidine motif, and both stereocenters. Screen added mass, chemical identity, and pocket placement before advancing.",
+  "scope": "Fragment-conditioned generation; no pocket coordinates supplied to this provider."
+}

@@ -77,7 +77,9 @@ def audit() -> dict[str, int]:
     runtime_paths = [path for path in tracked if path.startswith("runtime/")]
     unexpected_runtime = [
         path for path in runtime_paths
-        if path != "runtime/README.md" and not path.startswith("runtime/evaluation/")
+        if path != "runtime/README.md"
+        and not path.startswith("runtime/evaluation/")
+        and not path.startswith("runtime/long_horizon/")
     ]
     if unexpected_runtime:
         raise ValueError(f"unexpected tracked runtime payload: {unexpected_runtime!r}")

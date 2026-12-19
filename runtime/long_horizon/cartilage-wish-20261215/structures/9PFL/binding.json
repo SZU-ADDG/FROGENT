@@ -1,0 +1,124 @@
+{
+  "specification": {
+    "ligand": "LIG",
+    "original_ccd": "A1CH2",
+    "compound": "compound1",
+    "uniprot": "P15428"
+  },
+  "target": {
+    "kind": "pdb",
+    "identifier": "9PFL",
+    "chains": [
+      "A"
+    ],
+    "structure_artifact": {
+      "id": "9PFL-HPGD-chain-A",
+      "name": "9PFL-chain-A.pdb",
+      "media_type": "chemical/x-pdb",
+      "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFL/9PFL-chain-A.pdb"
+    },
+    "provider": "rcsb-pdb",
+    "provider_version": "official-mmcif",
+    "requested_value": "9PFL",
+    "metadata_url": "https://www.rcsb.org/structure/9PFL",
+    "coordinate_url": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/cofactor-dev/9pfl.cif.gz"
+  },
+  "pocket": {
+    "pocket_id": "9PFL-HPGD",
+    "target_identifier": "9PFL",
+    "chain": "A",
+    "numbering_scheme": "pdb_auth",
+    "source_kind": "reference_ligand",
+    "residues": [],
+    "artifact": {
+      "id": "rcsb-pocket-9PFL-HPGD",
+      "name": "9PFL-HPGD.json",
+      "media_type": "application/json",
+      "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/pockets/9PFL/pockets/9PFL-HPGD.json"
+    },
+    "provider": "rcsb-pdb-pocket",
+    "provider_version": "pdb-auth-v1",
+    "target_artifact_id": "9PFL-HPGD-chain-A",
+    "reference_ligand": "LIG:A:301",
+    "box": {
+      "center": [
+        12.563,
+        -13.406,
+        -3.39
+      ],
+      "size": [
+        23.676,
+        18.124,
+        23.602
+      ],
+      "units": "angstrom",
+      "method": "verified_reference_ligand_bounding_box",
+      "margin": 6.0
+    }
+  },
+  "reference_ligand": "LIG:A:301",
+  "native_sdf": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFL/native.sdf",
+  "smiles": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+  "inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+  "cofactor_sdf": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFL/NAD-native.sdf",
+  "cofactor_identity": "NAD:A:302",
+  "cofactor_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](CO[P@@](=O)([O-])O[P@@](=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+  "cofactor_inchikey": "BAWFJGJZGIEFAR-NNYOXOHSSA-N",
+  "cofactor_formal_charge": 0,
+  "source": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/cofactor-dev/9pfl.cif.gz",
+  "resolution_angstrom": "1.650",
+  "protein_domain_mappings": [
+    {
+      "align_id": "1",
+      "ref_id": "1",
+      "pdbx_PDB_id_code": "9PFL",
+      "pdbx_strand_id": "A",
+      "seq_align_beg": "1",
+      "pdbx_seq_align_beg_ins_code": null,
+      "seq_align_end": "255",
+      "pdbx_seq_align_end_ins_code": null,
+      "pdbx_db_accession": "P15428",
+      "db_align_beg": "2",
+      "pdbx_db_align_beg_ins_code": null,
+      "db_align_end": "256",
+      "pdbx_db_align_end_ins_code": null,
+      "pdbx_auth_seq_align_beg": "2",
+      "pdbx_auth_seq_align_end": "256"
+    },
+    {
+      "align_id": "2",
+      "ref_id": "1",
+      "pdbx_PDB_id_code": "9PFL",
+      "pdbx_strand_id": "B",
+      "seq_align_beg": "1",
+      "pdbx_seq_align_beg_ins_code": null,
+      "seq_align_end": "255",
+      "pdbx_seq_align_end_ins_code": null,
+      "pdbx_db_accession": "P15428",
+      "db_align_beg": "2",
+      "pdbx_db_align_beg_ins_code": null,
+      "db_align_end": "256",
+      "pdbx_db_align_end_ins_code": null,
+      "pdbx_auth_seq_align_beg": "2",
+      "pdbx_auth_seq_align_end": "256"
+    }
+  ],
+  "other_chain_minimum_distance_angstrom": 8.490006654885496,
+  "removed_alternate_atoms": 46,
+  "removable_components": [
+    "NAD:A:302",
+    "IOD:A:303",
+    "IOD:A:304",
+    "IOD:A:305",
+    "IOD:A:306",
+    "EDO:A:307",
+    "GOL:A:308",
+    "EDO:A:309",
+    "GOL:A:310",
+    "EDO:A:311"
+  ],
+  "normalization": null,
+  "water_policy": "Remove crystallographic waters in docking; retain source and evaluate paper water-mediated contacts separately.",
+  "redox_scope": "Deposited component is NAD; author methods report NADH incubation. This discrepancy limits electrostatic/redox interpretation and will be preserved.",
+  "prepared_at": "2026-12-15T05:32:34.850781+00:00"
+}

@@ -1,0 +1,5 @@
+{
+  "target-expression": "Bars show estimated differences with 95% intervals. Panel A: age, sex and platform-adjusted OLS with HC3 intervals, selected-gene analysis and limited age overlap. Panel B: paired t intervals on depositor VST/RSN units, mixed/unknown joint sites. Different scales must not be pooled. No HPGD disease-overexpression replication is established.",
+  "native-redocking": "Bars are mean with sample SD across three random seeds, not biological uncertainty. RMSD is symmetry-aware in the deposited receptor frame without fitting ligand coordinates. Both structures retain exact native NAD.",
+  "exposure-scenarios": "Declared sensitivity simulations, not measured drug or patient PK. Equal total dose within each geometry; D=0.36mm2/h, binding retardation=10 and synovial clearance half-life=2h. No between-species dose equivalence, efficacy threshold or clinical injection interval is inferred. The complete parameter grid contains 72 scenarios."
+}

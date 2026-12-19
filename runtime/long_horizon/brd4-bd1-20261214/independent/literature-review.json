@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0",
+  "case_id": "brd4-bd1-20261214",
+  "review_role": "isolated primary-literature reader",
+  "created_at_utc": "2026-12-14T10:11:42Z",
+  "execution_context": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "provenance": "Inherited from the case brief; no separate model invocation was launched."
+  },
+  "scope_status": "Bounded reader evidence delivered. The parent computational case remains in progress and is not complete.",
+  "case_context": {
+    "objective": "Prioritize experimentally testable BRD4 BD1 inhibitor designs while evaluating BD2 cross-reactivity, chemical quality, and synthetic feasibility.",
+    "primary_structure": "6SWN, BRD4 BD1 with GSK778",
+    "parent_computational_comparison": "6SWN BRD4 BD1 versus 6SWP BRD2 BD2; interpret only as a cross-protein stress test, as directed by the parent task.",
+    "parent_supplied_native_ligand_identities": [
+      {
+        "compound": "GSK778",
+        "inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-N",
+        "provenance": "Supplied by parent task; not independently re-derived by this reader."
+      },
+      {
+        "compound": "GSK046",
+        "inchikey": "FRBRZGLUFOZRGD-JVPBZIDWSA-N",
+        "provenance": "Supplied by parent task; not independently re-derived by this reader."
+      }
+    ]
+  },
+  "source_text_files": {
+    "format_note": "These files are source-linked evidence notes and short extracts, not full verbatim article reproductions.",
+    "files": [
+      "gilan-2020-science-source-notes.txt",
+      "modukuri-2022-pnas-source-notes.txt",
+      "watson-2020-gsk789-abstract-notes.txt"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "gilan2020",
+      "title": "Selective targeting of BD1 and BD2 of the BET proteins in cancer and immunoinflammation",
+      "authors": "Omer Gilan et al.",
+      "journal": "Science",
+      "citation": "2020;368(6489):387-394",
+      "doi": "10.1126/science.aaz8455",
+      "pmid": "32193360",
+      "pmcid": "PMC7610820",
+      "primary_links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7610820/",
+        "https://doi.org/10.1126/science.aaz8455",
+        "https://www.researchgate.net/publication/340045775_Selective_targeting_of_BD1_and_BD2_of_the_BET_proteins_in_cancer_and_immunoinflammation"
+      ],
+      "full_text_access": "The official PMC page returned a reCAPTCHA interstitial. A 22-page author-manuscript PDF and its text layer were accessible from the author-content ResearchGate page. The abstract, domain-selectivity design, structural rationale, biological results, discussion, data-availability statement, and references were read from the returned text. Later method/supplement pages were not fully captured because subsequent page-range opens failed intermittently.",
+      "source_text_file": "gilan-2020-science-source-notes.txt",
+      "structures_reported": [
+        {"pdb": "6SWN", "complex": "BRD4 BD1 with GSK778"},
+        {"pdb": "6SWO", "complex": "BRD2 BD2 with GSK778"},
+        {"pdb": "6SWP", "complex": "BRD2 BD2 with GSK046"},
+        {"pdb": "6SWQ", "complex": "BRD4 BD1 with GSK046"}
+      ]
+    },
+    {
+      "source_id": "modukuri2022",
+      "title": "Discovery of potent BET bromodomain 1 stereoselective inhibitors using DNA-encoded chemical library selections",
+      "authors": "Ram K. Modukuri et al.",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "citation": "2022;119(22):e2122506119",
+      "doi": "10.1073/pnas.2122506119",
+      "pmid": "35622893",
+      "pmcid": "PMC9295786",
+      "primary_links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295786/",
+        "https://doi.org/10.1073/pnas.2122506119",
+        "https://pubmed.ncbi.nlm.nih.gov/35622893/"
+      ],
+      "full_text_access": "PMC full-text HTML and the PNAS PDF were opened. The abstract, literature comparison, affinity-selection design, selected results, AlphaScreen assay context, synthesis route, early SAR, and crystallographic summary were available. Later section/page retrieval was intermittently unavailable; claims below are limited to text returned from those sections.",
+      "license": "The article states CC BY 4.0.",
+      "source_text_file": "modukuri-2022-pnas-source-notes.txt"
+    },
+    {
+      "source_id": "watson2020",
+      "title": "GSK789: A Selective Inhibitor of the First Bromodomains (BD1) of the Bromo and Extra Terminal Domain (BET) Proteins",
+      "authors": "Robert J. Watson et al.",
+      "journal": "Journal of Medicinal Chemistry",
+      "citation": "2020;63(17):9045-9069",
+      "doi": "10.1021/acs.jmedchem.0c00614",
+      "pmid": "32691589",
+      "primary_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/32691589/",
+        "https://doi.org/10.1021/acs.jmedchem.0c00614"
+      ],
+      "full_text_access": "The specifically identified PubMed abstract was accessible. The ACS article/full-text route returned an internal access error. No exact potency value is taken from the abstract; comparative numerical values below are explicitly attributed to the full-text PNAS article's literature discussion.",
+      "source_text_file": "watson-2020-gsk789-abstract-notes.txt"
+    },
+    {
+      "source_id": "menard2014_user_supplied_unretrieved",
+      "title": "Primary synthesis/SAR source associated by the parent with BRD4 BD1 structure 4WIV and UMB32",
+      "doi": "10.1021/jm501120z",
+      "pmid": "25314271",
+      "primary_links": [
+        "https://doi.org/10.1021/jm501120z",
+        "https://pubmed.ncbi.nlm.nih.gov/25314271/"
+      ],
+      "full_text_access": "Not retrieved in this bounded pass. The exact article title, UMB32 identity, and 4WIV association were provided by the parent; no synthesis/SAR claim from this paper is used.",
+      "use_in_evidence": false
+    }
+  ],
+  "measured_domain_potencies_and_selectivity": [
+    {
+      "compound": "GSK778 / iBET-BD1",
+      "target": "BRD4 BD1",
+      "assay": "TR-FRET",
+      "readout": "IC50",
+      "value": "41 nM",
+      "selectivity_comparator": "BRD4 BD2",
+      "selectivity_ratio": "143-fold for BRD4 BD1 over BRD4 BD2",
+      "evidence_source": "modukuri2022 full-text literature discussion, citing the Gilan study; the original Gilan paper reports the domain panel and confirms strong selectivity by SPR.",
+      "qualification": "The value and ratio are not a newly calculated result. Do not merge with the SPR result below."
+    },
+    {
+      "compound": "GSK778 / iBET-BD1",
+      "target": "BRD4 BD1",
+      "assay": "SPR",
+      "readout": "Kd",
+      "value": "19 nM",
+      "selectivity_comparator": "BRD4 BD2",
+      "selectivity_ratio": "131-fold for BRD4 BD1 over BRD4 BD2",
+      "evidence_source": "modukuri2022 full-text literature discussion, citing the Gilan study; Gilan's main text independently states at least 130-fold BRD4 BD1 selectivity by SPR."
+    },
+    {
+      "compound": "GSK046 / iBET-BD2",
+      "target": "BRD4 BD2 preference over BRD4 BD1",
+      "assay": "SPR",
+      "readout": "selectivity ratio",
+      "value": ">300-fold",
+      "evidence_source": "Gilan2020 full-text main text.",
+      "qualification": "An absolute BRD4 BD2 affinity was not transcribed from the accessible text; no absolute potency is inferred from the ratio. Gilan reports a TR-FRET panel across the BET bromodomains."
+    },
+    {
+      "compound": "GSK789",
+      "target": "BET BD1 domains across BRD2, BRD3, BRD4, and BRDT",
+      "assay": "BROMOscan",
+      "readout": "Kd and selectivity range",
+      "value": "Kd 16-20 nM on BET BD1 domains; 1,000-6,000-fold selectivity over BET BD2 domains",
+      "evidence_source": "modukuri2022 full-text literature discussion, citing Watson2020.",
+      "qualification": "This is the PNAS article's reported literature comparison, not a value re-extracted from the inaccessible ACS full text."
+    },
+    {
+      "compound": "GSK789",
+      "target": "TAF1 BD2 and TAF1L BD2",
+      "assay": "BROMOscan",
+      "readout": "Kd",
+      "value": "TAF1 BD2 50 nM; TAF1L BD2 398 nM",
+      "evidence_source": "modukuri2022 full-text literature discussion, citing Watson2020.",
+      "qualification": "These are off-family binding values reported in the PNAS text; they limit claims of bromodomain-wide selectivity."
+    },
+    {
+      "compound": "CDD-787 (R enantiomer)",
+      "target": "BRDT BD1",
+      "assay": "AlphaScreen competition using biotinylated JQ1",
+      "readout": "IC50",
+      "value": "2.1 nM",
+      "selectivity_comparator": "BRDT BD2",
+      "selectivity_ratio": "approximately 5,000-fold",
+      "evidence_source": "modukuri2022 full-text abstract and results."
+    },
+    {
+      "compound": "CDD-786 (S enantiomer)",
+      "target": "BRDT BD1",
+      "assay": "AlphaScreen competition using biotinylated JQ1",
+      "readout": "IC50",
+      "value": "96.6 nM",
+      "selectivity_comparator": "BRDT BD2",
+      "selectivity_ratio": "65-fold",
+      "evidence_source": "modukuri2022 full-text results."
+    },
+    {
+      "compound": "CDD-724 (racemate)",
+      "target": "BRDT BD1",
+      "assay": "AlphaScreen competition using biotinylated JQ1",
+      "readout": "IC50",
+      "value": "5.7 nM",
+      "selectivity_comparator": "BRDT BD2",
+      "selectivity_ratio": "2,246-fold",
+      "evidence_source": "modukuri2022 full-text results."
+    },
+    {
+      "compound": "CDD-956",
+      "target": "BRDT BD1; BRD4 BD1",
+      "assay": "AlphaScreen competition",
+      "readout": "IC50",
+      "value": "2.1 nM at BRDT BD1; 4.4 nM at BRD4 BD1",
+      "selectivity_comparator": "BET BD2 domains by BROMOscan/bromoKdELECT",
+      "selectivity_ratio": ">5,000-fold for BRD3, BRD4, and BRDT; 42-fold for BRD2",
+      "evidence_source": "modukuri2022 full-text abstract and results.",
+      "qualification": "The unusually lower BRD2 BD1-over-BD2 ratio shows that pan-BET BD1 selectivity is not uniform across BET paralogs."
+    },
+    {
+      "compound": "+-JQ1",
+      "target": "BRDT BD1 versus BRDT BD2",
+      "assay": "AlphaScreen competition",
+      "readout": "selectivity ratio",
+      "value": "approximately 2-fold BD1 preference",
+      "evidence_source": "modukuri2022 full-text results; pan-BET comparator."
+    }
+  ],
+  "assay_and_biological_context": [
+    "Gilan et al. measured binding to individual BET bromodomains by TR-FRET and assessed BRD4 BD1/BD2 selectivity orthogonally by SPR; cellular selectivity was checked with orthogonal cell assays.",
+    "In the Gilan study, BD1 inhibition reproduced much of pan-BET inhibition in cancer models. BD2 inhibition had weaker effects on established cancer programs but inhibited stimulus-induced transcription and showed immunomodulatory efficacy.",
+    "Modukuri et al. used parallel BRDT BD1/BD2 DNA-encoded library selection, followed by off-DNA synthesis, AlphaScreen competition, BROMOscan, NanoBRET, and a 1.82 A BRDT BD1 co-crystal for the CDD series.",
+    "The PNAS paper's biology supports BD1 as a useful anticancer design direction while preserving BD2 as a biologically active and potentially therapeutically useful domain."
+  ],
+  "binding_interactions_reported": [
+    {
+      "ligand": "GSK778 / iBET-BD1",
+      "domain_context": "BET BD1 versus BET BD2",
+      "reported_contacts": "The appended pyrrolidine is stabilized by a water-mediated network involving BRD4 BD1 Asp144 and Asp145. Asp144 is constrained by a hydrogen bond to Lys141. In the BRD2 BD2 comparison structure, the homologous positions are His433 and Pro430, which disrupt the BD1 water-network environment.",
+      "source": "Gilan2020, structural discussion and PDB 6SWN/6SWO."
+    },
+    {
+      "ligand": "GSK046 / iBET-BD2",
+      "domain_context": "BRD2 BD2 versus BRD4 BD1",
+      "reported_contacts": "In BRD2 BD2, the benzyl group and cyclohexylamide pack against Pro430 and His433. The corresponding BRD4 BD1 Lys141/Asp144 side chains do not make significant contacts with this ligand.",
+      "source": "Gilan2020, structural discussion and PDB 6SWP/6SWQ."
+    },
+    {
+      "ligand": "CDD-956",
+      "domain_context": "BRDT BD1",
+      "reported_contacts": "The 1.82 A co-crystal highlights BD1-specific contacts with the alpha-Z and alpha-C helices. The paper attributes substantial activity differences among CDD stereoisomers to stereochemistry-dependent fit; its structural discussion also describes a steric concern involving the S-series methyl-amide orientation near Trp50.",
+      "source": "Modukuri2022, full-text abstract and results."
+    }
+  ],
+  "reported_sar_and_synthesis": [
+    {
+      "series": "GSK778",
+      "observation": "Structure-guided addition of a pyrrolidine substituent to an I-BET151-related template supplies the BD1-selective interaction pattern; the main text ties selectivity to the Asp144/Asp145 water network and Lys141 environment.",
+      "source": "Gilan2020. Detailed synthetic steps were not extracted from the inaccessible supplementary methods."
+    },
+    {
+      "series": "GSK789",
+      "observation": "The PNAS article describes GSK789 as derived from a naphthyridone ATAD2 inhibitor series.",
+      "source": "Modukuri2022 full-text literature discussion, citing Watson2020."
+    },
+    {
+      "series": "CDD-724/786/787/956",
+      "observation": "The R CDD-787 was about 50-fold more potent on BRDT BD1 than the S CDD-786. Removing the 3,5-dimethyl substituents from the R-series phenyl ring produced CDD-956 and preserved/improved potency; the analogous deletion reduced potency in the S isomer and racemate. CDD-956 also improved human liver microsome stability over CDD-787.",
+      "reported_synthesis": "The paper describes sequential HATU-mediated amide couplings from substituted piperidine propanoic acids, Boc deprotection, coupling with substituted 2-(2-oxo-1,2-dihydroquinolin-6-yl)acetic acids, Fmoc deprotection, and final coupling to substituted picolinic acids.",
+      "source": "Modukuri2022 full text."
+    }
+  ],
+  "contrary_evidence_and_scope": [
+    "BD2-selective inhibition is not an inert negative control: Gilan et al. found inhibition of IFN-gamma- and PMA-induced gene expression, cytokine programs, and inflammatory disease models, even where baseline transcription and cancer-cell proliferation were less affected.",
+    "The GSK789 selectivity values in the PNAS literature discussion coexist with reported TAF1 BD2 binding (Kd 50 nM) and TAF1L BD2 binding (Kd 398 nM); BET-family selectivity does not imply selectivity across the full bromodomain family.",
+    "CDD-956's BD1-over-BD2 selectivity differs sharply by BET paralog: greater than 5,000-fold for BRD3/BRD4/BRDT versus 42-fold for BRD2.",
+    "The parent's 6SWN BRD4 BD1 versus 6SWP BRD2 BD2 docking comparison changes both protein paralog and domain. It is suitable only for the parent-designated cross-protein stress test and cannot establish BRD4 BD1-versus-BD2 selectivity."
+  ],
+  "vina_calibration_and_analogue_prioritization": {
+    "decision": "Treat docking-score contrast as a coarse triage signal. Do not convert a Vina score difference into an experimental selectivity ratio.",
+    "reference_anchor_assays": [
+      "GSK778: BRD4 BD1 IC50 41 nM and 143-fold preference by TR-FRET; BRD4 BD1 Kd 19 nM and 131-fold preference by SPR.",
+      "GSK046: greater than 300-fold BRD4 BD2 preference by SPR; the absolute potency is not supplied here.",
+      "JQ1: approximately twofold BRDT BD1 preference in the PNAS AlphaScreen comparison, serving as a weakly selective/pan-BET reference."
+    ],
+    "cross_protein_stress_test": [
+      "Use the parent-selected GSK778-bound BRD4 BD1 structure 6SWN and GSK046-bound BRD2 BD2 structure 6SWP only to test whether the preparation/scoring workflow recovers the expected ligand-pocket compatibility direction.",
+      "Keep conclusions explicitly at the cross-protein stress-test level; do not name the result BRD4 domain selectivity.",
+      "Check cognate pose recovery and the discriminating interactions against the reported structures: GSK778's BD1 acidic/water network and GSK046's BD2 Pro/His hydrophobic packing. A score-only rank with an implausible pose fails this check."
+    ],
+    "analogue_prioritization": [
+      "Preserve the conserved acetyl-lysine-pocket anchor while testing substituents that can engage the BD1 Asp144/Asp145/Lys141 environment; give more weight to a chemically plausible directional or water-mediated interaction than to nonspecific hydrophobic filling.",
+      "Compare protonation/tautomer and pose alternatives with the same preparation and search settings across the parent-defined receptors; require the selectivity direction to persist across the executing seeds before using it to prioritize analogues.",
+      "Promote a predicted BD1 preference only when the pose explains the differential contacts and the known reference controls reproduce their expected qualitative ordering. Treat numerical fold-selectivity as unmeasured until SPR/TR-FRET or an equivalent matched biochemical panel is run."
+    ],
+    "decisive_experimental_checks": [
+      "Run matched BRD4 BD1 and BRD4 BD2 binding curves for shortlisted compounds by TR-FRET and confirm finalists with SPR; use the same construct and fitting convention for both domains.",
+      "Include GSK778, GSK046, and JQ1 as positive BD1-selective, BD2-selective, and pan-BET anchors, respectively; report raw curves and assay-specific ratios.",
+      "For each design, test whether disrupting the proposed BD1 contact (for example, matched Asp-side-chain perturbation where construct integrity permits) removes the predicted advantage without globally abolishing binding."
+    ]
+  },
+  "retrieval_failures": [
+    {
+      "source_or_route": "PMC full-text page for PMC7610820",
+      "observed_result": "The web open returned a reCAPTCHA interstitial. The author-manuscript PDF route via ResearchGate search result succeeded."
+    },
+    {
+      "source_or_route": "ACS full text for Watson2020 GSK789",
+      "observed_result": "The ACS article route returned an internal access error. PubMed's specifically identified abstract was accessible."
+    },
+    {
+      "source_or_route": "Targeted page-range opens for Gilan2020 and Modukuri2022; targeted web searches for structural details and 4WIV",
+      "observed_result": "Several calls returned 'connection failed: error sending request'. No identical request was retried in a loop."
+    },
+    {
+      "source_or_route": "Browser open of the ResearchGate author PDF",
+      "observed_result": "ERR_CONNECTION_CLOSED."
+    },
+    {
+      "source_or_route": "4WIV / DOI 10.1021/jm501120z / PMID 25314271",
+      "observed_result": "The parent supplied the identifiers and UMB32 association. Web search and PubMed open attempts failed with connection errors; this paper contributes no verified synthesis/SAR claim in this file."
+    },
+    {
+      "source_or_route": "Direct EBI/PubChem requests and curl; RCSB data endpoint",
+      "observed_result": "The parent reported TLS EOF for EBI/PubChem and success for the PDBJ mirror download. This reader did not make those direct calls or retrieve the structure file; parent handles the mmCIF/auth-chain mapping."
+    }
+  ],
+  "tool_invocations": {
+    "timestamp_note": "UTC values are the clock readings observed immediately before the associated web calls, not server-side completion timestamps. Calls without a returned clock reading are marked null.",
+    "literature_calls": [
+      {
+        "timestamp_utc": "2026-12-14T09:56:27Z",
+        "tool": "web__run",
+        "method": "search_query",
+        "queries": [
+          "Selective targeting of BD1 and BD2 of the BET proteins in cancer and immunoinflammation GSK778 GSK046 GSK789",
+          "PMID 32193360 PMC7610820 GSK778 GSK046",
+          "PMC9295786 BRD4 BD1 BD2 selective inhibitors primary study",
+          "GSK789 BD2 selective BET inhibitor primary paper GSK046"
+        ],
+        "outcome": "Located primary records for Gilan2020, Modukuri2022, and Watson2020; search results also surfaced secondary pages that were not used for numeric evidence."
+      },
+      {
+        "timestamp_utc": "2026-12-14T09:56:46Z",
+        "tool": "web__run",
+        "method": "open",
+        "targets": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7610820/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295786/",
+          "https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.0c00614",
+          "https://pubs.acs.org/doi/10.1021/acs.jmedchem.0c00796"
+        ],
+        "outcome": "Gilan PMC page returned a reCAPTCHA; Modukuri PMC full text opened; the two ACS routes returned internal errors."
+      },
+      {
+        "timestamp_utc": "2026-12-14T09:57:03Z",
+        "tool": "web__run",
+        "method": "search_query",
+        "queries": [
+          "Selective targeting of BD1 and BD2 GSK778 GSK046 Science Gilan full text",
+          "GSK778 GSK046 PMID 32193360",
+          "GSK789 A Selective Inhibitor full text PDF",
+          "Optimization of a Novel Weak BET Bromodomain Fragment Ligand GSK046 full text"
+        ],
+        "outcome": "Found the author-content ResearchGate full-text page for Gilan2020, the ACS record for Watson2020, and an accessible ACS PDF for a different GSK620 BD2-optimization paper."
+      },
+      {
+        "timestamp_utc": "2026-12-14T09:57:25Z",
+        "tool": "web__run",
+        "method": "open",
+        "targets": [
+          "ResearchGate Gilan2020 full-text page",
+          "ACS Watson2020 full-text route",
+          "PMC9295786 PDF",
+          "ACS DOI 10.1021/acs.jmedchem.0c00796 PDF"
+        ],
+        "outcome": "Gilan author manuscript page and PNAS PDF opened; ACS Watson2020 full text failed; the GSK620 BD2 optimization PDF opened but was not treated as the GSK046 discovery paper."
+      },
+      {
+        "timestamp_utc": "2026-12-14T09:57:58Z",
+        "tool": "web__run",
+        "method": "click",
+        "targets": [
+          "ResearchGate Gilan2020 link 9: Download full-text PDF",
+          "ResearchGate Gilan2020 link 10: Read full text"
+        ],
+        "outcome": "Returned a 22-page author-manuscript PDF text layer and the full-text HTML page."
+      },
+      {
+        "timestamp_utc": "2026-12-14T09:58:22Z",
+        "tool": "web__run",
+        "method": "find",
+        "patterns": ["41 nM", "143-fold", "MCP-1", "Methods", "Table S1", "Supplementary Materials"],
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": "2026-12-14T09:59:17Z",
+        "tool": "web__run",
+        "method": "open",
+        "targets": ["Gilan PDF lines 286, 365, 455, 530; Modukuri PMC lines 286, 350, 430"],
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": "2026-12-14T09:59:56Z",
+        "tool": "web__run",
+        "method": "open",
+        "target": "Gilan2020 author-manuscript PDF around line 286",
+        "outcome": "Returned main-text results/discussion and reference text through the reported-data section; later page-range retrieval remained intermittent."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:00:24Z",
+        "tool": "web__run",
+        "method": "search_query",
+        "queries": [
+          "PubMed PMID 32691589 GSK789 abstract BRD4 BD1 IC50",
+          "GSK789 BRD4 BD1 IC50 TR-FRET",
+          "GSK778 GSK046 41 nM BRD4 BD1 49 nM",
+          "PMC7610820 supplementary Table S1 GSK778"
+        ],
+        "outcome": "Returned the specifically identified Watson2020 PubMed abstract, Gilan PMC indexed text including structures/data availability, and PNAS evidence for the GSK789 literature comparison."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:00:56Z",
+        "tool": "web__run",
+        "method": "open",
+        "targets": ["Modukuri PMC around line 285", "Gilan PDF around line 480"],
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:01:31Z",
+        "tool": "web__run",
+        "method": "open",
+        "target": "Modukuri PMC around line 285",
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:02:53Z",
+        "tool": "web__run",
+        "method": "screenshot",
+        "targets": ["Gilan PDF page index 12", "Gilan PDF page index 13"],
+        "outcome": "No screenshot content was returned; figure pixels were not used as evidence."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:04:07Z",
+        "tool": "web__run",
+        "method": "search_query",
+        "queries": [
+          "PMC9295786 CDD-956 alpha Z alpha C helix residues BRDT-BD1",
+          "PMC9295786 CDD-956 human liver microsome stability AlphaScreen BRD4-BD1",
+          "GSK789 16 to 20 nM 6000 BROMOscan primary paper",
+          "GSK046 300-fold BRD4 BD2 SPR Gilan GSK778"
+        ],
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:04:49Z",
+        "tool": "web__run",
+        "method": "open",
+        "target": "Gilan2020 author-manuscript PDF around line 481",
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:06:57Z",
+        "tool": "web__run",
+        "method": "search_query",
+        "queries": [
+          "DOI 10.1021/jm501120z 4WIV UMB32",
+          "PMID 25314271 4WIV BRD4 UMB32 SAR synthesis",
+          "J Med Chem 2014 10.1021/jm501120z UMB32 full text abstract"
+        ],
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:07:33Z",
+        "tool": "web__run",
+        "method": "open",
+        "target": "https://pubmed.ncbi.nlm.nih.gov/25314271/",
+        "outcome": "Connection failed before results returned."
+      },
+      {
+        "timestamp_utc": null,
+        "tool": "mcp__cua_repl.js",
+        "method": "createBrowserTab",
+        "target": "ResearchGate Gilan2020 author-manuscript PDF",
+        "outcome": "Browser returned ERR_CONNECTION_CLOSED. The tab remained on an internal error page; no CAPTCHA was solved."
+      }
+    ],
+    "local_context_reads": [
+      {"tool": "exec_command", "command": "cat AGENTS.md", "timestamp_utc": null},
+      {"tool": "exec_command", "command": "cat /Users/dongxu/.codex/skills/ai-talk-doomx/SKILL.md", "timestamp_utc": null},
+      {"tool": "exec_command", "command": "cat evaluation/long_horizon/brd4-bd1.json", "timestamp_utc": null},
+      {"tool": "exec_command", "command": "rg -n \"FROGENT|BRD4|long_horizon|literature\" /Users/dongxu/.codex/memories/MEMORY.md", "timestamp_utc": null},
+      {"tool": "exec_command", "command": "rg -n \"BRD4|GSK778|GSK046|GSK789|BD1|BD2\" /Users/dongxu/.codex/memories/MEMORY.md", "timestamp_utc": null}
+    ],
+    "not_called_by_this_reader": [
+      "Python requests",
+      "system curl",
+      "EBI API",
+      "PubChem API",
+      "RCSB/PDBj data endpoint"
+    ]
+  }
+}

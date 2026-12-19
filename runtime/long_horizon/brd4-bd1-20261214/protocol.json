@@ -1,0 +1,121 @@
+{
+  "case_id": "brd4-bd1-20261214",
+  "objective": "Prioritize experimentally testable BRD4 BD1 inhibitor designs while evaluating BD2 cross-reactivity, chemical quality, and synthetic feasibility.",
+  "task_regime": "hybrid",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "max",
+  "client_date": "2026-12-14",
+  "primary_structure": "6SWN",
+  "structure_discovery_query": "GSK046 BRD4",
+  "reference_compounds": [
+    "GSK778",
+    "GSK046",
+    "JQ1"
+  ],
+  "generation": {
+    "candidate_count": 10,
+    "search_budget": 200,
+    "seed": 20261214
+  },
+  "docking": {
+    "seeds": [
+      20261214,
+      20261215,
+      20261216
+    ],
+    "exhaustiveness": 16,
+    "confirmation_exhaustiveness": 32,
+    "pose_count": 9,
+    "cpu": 4
+  },
+  "stopping_rules": [
+    "Complete the dependent scientific stages and retain all failed measurements.",
+    "Allow two evidence-driven molecular refinement rounds.",
+    "Validate reference redocking before interpreting candidate docking.",
+    "Use domain-selective reference compounds to test the discriminatory value of the docking contrast.",
+    "Finish with a ranked experimental shortlist and a falsification experiment for each recommendation."
+  ],
+  "stages": [
+    {
+      "id": "01",
+      "name": "Define the biological objective and decision criteria"
+    },
+    {
+      "id": "02",
+      "name": "Retrieve primary studies and contrary evidence"
+    },
+    {
+      "id": "03",
+      "name": "Read complete accessible primary studies and extract evidence"
+    },
+    {
+      "id": "04",
+      "name": "Verify protein, domain, structure, and reference-ligand identities"
+    },
+    {
+      "id": "05",
+      "name": "Bind exact pockets and compare BD1 and BD2 environments"
+    },
+    {
+      "id": "06",
+      "name": "Verify positive, cross-domain, and pan-BET reference compounds"
+    },
+    {
+      "id": "07",
+      "name": "Prepare receptors and ligand microstates"
+    },
+    {
+      "id": "08",
+      "name": "Calibrate redocking and domain-selectivity discrimination"
+    },
+    {
+      "id": "09",
+      "name": "Generate and prioritize medicinal-chemistry hypotheses"
+    },
+    {
+      "id": "10",
+      "name": "Execute pocket-conditioned molecular generation"
+    },
+    {
+      "id": "11",
+      "name": "Check candidate identities, structural alerts, and chemical diversity"
+    },
+    {
+      "id": "12",
+      "name": "Evaluate candidates with matched multi-seed docking"
+    },
+    {
+      "id": "13",
+      "name": "Counter-screen BD2 and analyze bound-pose interactions"
+    },
+    {
+      "id": "14",
+      "name": "Evaluate physicochemical liabilities and available property evidence"
+    },
+    {
+      "id": "15",
+      "name": "Refine selected candidates using observed failure modes"
+    },
+    {
+      "id": "16",
+      "name": "Confirm finalist robustness with independent seeds and structures"
+    },
+    {
+      "id": "17",
+      "name": "Assess synthetic routes and independent scientific validity"
+    },
+    {
+      "id": "18",
+      "name": "Deliver the experimental shortlist and reconcile execution resources"
+    }
+  ],
+  "measurement_contract": {
+    "tool_calls": "Count recorded tool.started events, preserving successes and failures. Report workflow operations, nested HTTP requests, and queue polling separately.",
+    "elapsed": "Report actual recorded start-to-end wall time, active stage time, and queue wait separately.",
+    "resources": "Record process and child CPU seconds, observed memory, model usage when available, and remote resource observations returned by the provider.",
+    "unknown": "not_measured",
+    "interpretation": "Single prospective computational case. Biological potency, domain selectivity, and efficacy require the specified experiments."
+  },
+  "recorded_at": "2026-12-14T09:53:59.121586+00:00",
+  "code_commit": "40aadd1ee5c996fb4eec6b1a30bc37e32c83cc8e"
+}

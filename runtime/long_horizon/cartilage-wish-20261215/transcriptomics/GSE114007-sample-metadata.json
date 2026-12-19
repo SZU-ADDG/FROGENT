@@ -1,0 +1,4258 @@
+[
+  {
+    "gsm": "GSM3130531",
+    "title": [
+      "Normal_Cart_2_2"
+    ],
+    "geo_accession": [
+      "GSM3130531"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 35",
+      "Sex: F",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059613",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035718"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130532",
+    "title": [
+      "Normal_Cart_3_3"
+    ],
+    "geo_accession": [
+      "GSM3130532"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 57",
+      "Sex: F",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059612",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035719"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130533",
+    "title": [
+      "Normal_Cart_4_4"
+    ],
+    "geo_accession": [
+      "GSM3130533"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 26",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059611",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035720"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130534",
+    "title": [
+      "Normal_Cart_5_5"
+    ],
+    "geo_accession": [
+      "GSM3130534"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 18",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059610",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035721"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130535",
+    "title": [
+      "Normal_Cart_6_6"
+    ],
+    "geo_accession": [
+      "GSM3130535"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 28",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059609",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035722"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130536",
+    "title": [
+      "Normal_Cart_7_3"
+    ],
+    "geo_accession": [
+      "GSM3130536"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 20",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059608",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035723"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130537",
+    "title": [
+      "Normal_Cart_9_7"
+    ],
+    "geo_accession": [
+      "GSM3130537"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 34",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059607",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035724"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130538",
+    "title": [
+      "Normal_Cart_10_8"
+    ],
+    "geo_accession": [
+      "GSM3130538"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 44",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059606",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035725"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130539",
+    "title": [
+      "OA_Cart_1_7"
+    ],
+    "geo_accession": [
+      "GSM3130539"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 75",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059605",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035726"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130540",
+    "title": [
+      "OA_Cart_2_8"
+    ],
+    "geo_accession": [
+      "GSM3130540"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 71",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059604",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035727"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130541",
+    "title": [
+      "OA_Cart_3_9"
+    ],
+    "geo_accession": [
+      "GSM3130541"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 82",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059603",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035728"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130542",
+    "title": [
+      "OA_Cart_4_10"
+    ],
+    "geo_accession": [
+      "GSM3130542"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 62",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059602",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035729"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130543",
+    "title": [
+      "OA_Cart_5_5"
+    ],
+    "geo_accession": [
+      "GSM3130543"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 69",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059601",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035730"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130544",
+    "title": [
+      "OA_Cart_6_1"
+    ],
+    "geo_accession": [
+      "GSM3130544"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 70",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059600",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035731"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130545",
+    "title": [
+      "OA_Cart_7_2"
+    ],
+    "geo_accession": [
+      "GSM3130545"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 68",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059599",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035732"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130546",
+    "title": [
+      "OA_Cart_8_5"
+    ],
+    "geo_accession": [
+      "GSM3130546"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 66",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059598",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035733"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130547",
+    "title": [
+      "OA_Cart_9_6"
+    ],
+    "geo_accession": [
+      "GSM3130547"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 66",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059597",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035734"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130548",
+    "title": [
+      "OA_Cart_10_9"
+    ],
+    "geo_accession": [
+      "GSM3130548"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 68",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL11154"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 2000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059596",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035735"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130549",
+    "title": [
+      "normal_01"
+    ],
+    "geo_accession": [
+      "GSM3130549"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 61",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059595",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035736"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130550",
+    "title": [
+      "normal_02"
+    ],
+    "geo_accession": [
+      "GSM3130550"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 31",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059594",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035737"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130551",
+    "title": [
+      "normal_03"
+    ],
+    "geo_accession": [
+      "GSM3130551"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 39",
+      "Sex: F",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059593",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035738"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130552",
+    "title": [
+      "normal_04"
+    ],
+    "geo_accession": [
+      "GSM3130552"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 52",
+      "Sex: F",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059620",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035739"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130553",
+    "title": [
+      "normal_05"
+    ],
+    "geo_accession": [
+      "GSM3130553"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 34",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059619",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035740"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130554",
+    "title": [
+      "normal_06"
+    ],
+    "geo_accession": [
+      "GSM3130554"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 27",
+      "Sex: F",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059618",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035741"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130555",
+    "title": [
+      "normal_07"
+    ],
+    "geo_accession": [
+      "GSM3130555"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 33",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059617",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035742"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130556",
+    "title": [
+      "normal_08"
+    ],
+    "geo_accession": [
+      "GSM3130556"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 56",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059616",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035743"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130557",
+    "title": [
+      "normal_09"
+    ],
+    "geo_accession": [
+      "GSM3130557"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 18",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059615",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035744"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130558",
+    "title": [
+      "normal_10"
+    ],
+    "geo_accession": [
+      "GSM3130558"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 46",
+      "Sex: M",
+      "oa grade: 1"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059614",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035745"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130559",
+    "title": [
+      "OA_01"
+    ],
+    "geo_accession": [
+      "GSM3130559"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 52",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059592",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035746"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130560",
+    "title": [
+      "OA_02"
+    ],
+    "geo_accession": [
+      "GSM3130560"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 57",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059591",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035747"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130561",
+    "title": [
+      "OA_03"
+    ],
+    "geo_accession": [
+      "GSM3130561"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 67",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059628",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035748"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130562",
+    "title": [
+      "OA_04"
+    ],
+    "geo_accession": [
+      "GSM3130562"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 60",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059627",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035749"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130563",
+    "title": [
+      "OA_05"
+    ],
+    "geo_accession": [
+      "GSM3130563"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 51",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059626",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035750"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130564",
+    "title": [
+      "OA_06"
+    ],
+    "geo_accession": [
+      "GSM3130564"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 67",
+      "Sex: M",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059625",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035751"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130565",
+    "title": [
+      "OA_07"
+    ],
+    "geo_accession": [
+      "GSM3130565"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 62",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059624",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035752"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130566",
+    "title": [
+      "OA_08"
+    ],
+    "geo_accession": [
+      "GSM3130566"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 69",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059623",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035753"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130567",
+    "title": [
+      "OA_09"
+    ],
+    "geo_accession": [
+      "GSM3130567"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 71",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059622",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035754"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM3130568",
+    "title": [
+      "OA_10"
+    ],
+    "geo_accession": [
+      "GSM3130568"
+    ],
+    "status": [
+      "Public on May 04 2018"
+    ],
+    "submission_date": [
+      "May 03 2018"
+    ],
+    "last_update_date": [
+      "May 04 2018"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Knee articular cartilage"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "age: 71",
+      "Sex: F",
+      "oa grade: 4"
+    ],
+    "molecule_ch1": [
+      "total RNA"
+    ],
+    "extract_protocol_ch1": [
+      "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+      "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+    ],
+    "description": [
+      "normalized_counts.xlsx",
+      "raw_counts.xlsx"
+    ],
+    "data_processing": [
+      "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+      "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+      "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+      "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+    ],
+    "platform_id": [
+      "GPL18573"
+    ],
+    "contact_name": [
+      "Padma,,Natarajan"
+    ],
+    "contact_email": [
+      "ccbb@scripps.edu"
+    ],
+    "contact_department": [
+      "CCBB"
+    ],
+    "contact_institute": [
+      "The Scripps Research Institute"
+    ],
+    "contact_address": [
+      "10550 N.Torrey Pines Road"
+    ],
+    "contact_city": [
+      "La Jolla"
+    ],
+    "contact_state": [
+      "CA"
+    ],
+    "contact_zip/postal_code": [
+      "92037"
+    ],
+    "contact_country": [
+      "USA"
+    ],
+    "instrument_model": [
+      "NextSeq 500"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059621",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035755"
+    ],
+    "supplementary_file_1": [
+      "NONE"
+    ],
+    "series_id": [
+      "GSE114007"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  }
+]

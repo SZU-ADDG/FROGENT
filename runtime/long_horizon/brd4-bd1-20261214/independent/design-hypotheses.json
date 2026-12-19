@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "case_id": "brd4-bd1-20261214",
+  "worker_role": "independent medicinal-chemistry hypothesis worker",
+  "target": "BRD4 BD1; retain BD1-selective water-network hypothesis",
+  "parent": {
+    "name": "GSK778",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+    "inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-N",
+    "literature_reference": "The parent independent/literature-review.json reports GSK778 BRD4 BD1 IC50 41 nM and 143-fold preference by TR-FRET; Kd 19 nM and 131-fold preference by SPR. These are literature values, not measurements from this worker."
+  },
+  "structure_and_screening_context": {
+    "site_specific_motif": "Keep the pyrrolidine substituent and its stereochemistry intact in lead candidates. The literature review reports a water-mediated interaction network to BRD4 BD1 Asp144/Asp145, with Asp144 constrained by Lys141; the corresponding BRD2 BD2 environment is His433/Pro430.",
+    "conserved_anchor": "Retain the dimethylisoxazole and imidazoquinoline core; the parent docking summary reports a PLIP Asn140 hydrogen bond.",
+    "parent_docking_summary": "Parent-reported: GSK778 native top-1 pose RMSD 1.00-1.08 A across 3 seeds. Raw Vina failed to recover GSK046 pose/ranking and the domain direction. This worker did not rerun docking; Vina score alone is not used to rank these designs.",
+    "design_scope": "Four single-edit structures only. The first three retain the pyrrolidine N and linker unchanged. N-acetyl is included only as a mechanistic counterexample/control because it alters the water-network group. No experimental activity is claimed."
+  },
+  "ranking_basis": "Screening priority balances retention of the reported binding motif, size of the testable property change, and uncertainty. N-acetyl is ranked last as a control, not as a lead recommendation.",
+  "ranked_hypotheses": [
+    {
+      "rank": 1,
+      "id": "gsk778_hydroxymethyl",
+      "role": "property hypothesis",
+      "parent": "GSK778",
+      "atom_level_edit": "Remove the terminal methyl carbon from the core Ar-CH2-O-CH3 substituent, giving Ar-CH2-OH. One substituent edit; pyrrolidine site, anchor, core, and both stereocentres remain unchanged.",
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+      "expected_benefit": "Tests whether a smaller, less lipophilic core substituent improves aqueous handling while retaining the BD1 water-network motif. RDKit neutral-form estimates versus GSK778: MW -14.027, Crippen cLogP -0.654, TPSA +11.00 A2, HBD +1.",
+      "failure_mode": "The extra donor and polar surface may reduce permeability; the benzylic alcohol may undergo oxidation or conjugation; binding may depend on the methoxy substituent.",
+      "synthetic_feasibility": "Moderate. Proposal: introduce an Ar-CH2OH-bearing core building block; assess late-stage O-demethylation only for compatibility. No established route is asserted.",
+      "falsifying_assay": "Matched BRD4 BD1/BD2 binding curves plus kinetic solubility at pH 6.5 and 7.4. Reject the property hypothesis if solubility does not improve or BD1 binding/selectivity falls outside the project's prespecified margin. Check microsomal metabolite formation if the compound advances."
+    },
+    {
+      "rank": 2,
+      "id": "gsk778_para_fluoro",
+      "role": "metabolic-soft-spot hypothesis",
+      "parent": "GSK778",
+      "atom_level_edit": "Replace the para phenyl C-H of the 1-phenylethyl group with C-F. One H-to-F substitution; pyrrolidine site, anchor, core, and both stereocentres remain unchanged.",
+      "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(F)cc1",
+      "expected_benefit": "Tests whether blocking para aromatic oxidation improves metabolic stability while keeping the phenylethyl geometry. RDKit neutral-form estimates versus GSK778: MW +17.990, Crippen cLogP +0.139, TPSA unchanged. Benefit depends on para oxidation being a relevant clearance route.",
+      "failure_mode": "The para position may not be metabolized; fluorination may not improve clearance and can alter hydrophobic contacts. Added mass is not offset by a predicted polarity gain.",
+      "synthetic_feasibility": "Moderate to high. Proposal: use a 1-(4-fluorophenyl)ethyl precursor in assembly and control the existing stereocentre. No established route is asserted.",
+      "falsifying_assay": "Matched BRD4 BD1/BD2 binding curves and human liver microsome stability with metabolite identification. Reject if aromatic oxidation/clearance is unchanged or binding/selectivity is materially worse."
+    },
+    {
+      "rank": 3,
+      "id": "gsk778_para_aza",
+      "role": "lipophilicity and solubility hypothesis",
+      "parent": "GSK778",
+      "atom_level_edit": "Replace the para phenyl C-H of the 1-phenylethyl group with ring nitrogen, giving the 4-pyridyl analogue. One aromatic C-to-N substitution; pyrrolidine site, anchor, core, and both stereocentres remain unchanged.",
+      "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccncc1",
+      "expected_benefit": "Tests a para aza scan to reduce hydrophobic character and increase polarity without changing the stereocentre. RDKit neutral-form estimates versus GSK778: MW +0.988, Crippen cLogP -0.605, TPSA +12.89 A2, HBA +1.",
+      "failure_mode": "The additional ring acceptor and polarity may reduce permeability or disrupt hydrophobic binding; pyridine protonation and solubility must be measured rather than inferred from neutral-form descriptors.",
+      "synthetic_feasibility": "Moderate. Proposal: use a 1-(pyridin-4-yl)ethyl precursor in assembly and control the existing stereocentre. No established route is asserted.",
+      "falsifying_assay": "Matched BRD4 BD1/BD2 binding curves, measured pKa/logD, and kinetic solubility. Reject if the polarity change fails to improve solubility or erodes BD1 binding/selectivity beyond the project's prespecified margin."
+    },
+    {
+      "rank": 4,
+      "id": "gsk778_n_acetyl_control",
+      "role": "mechanistic counterexample/control; not a lead recommendation",
+      "parent": "GSK778",
+      "atom_level_edit": "Replace pyrrolidine N-H with N-C(=O)CH3. This changes the basic secondary amine and its water-network chemistry; retain the imidazoquinoline core, dimethylisoxazole, and both carbon stereocentres.",
+      "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)C)C4)cc3c2n1[C@H](C)c1ccccc1",
+      "expected_benefit": "Diagnostic only: tests whether neutralizing/acylating the pyrrolidine nitrogen disrupts the reported Asp144/Asp145 water-network contribution. Do not treat it as a confidently superior selectivity candidate. RDKit neutral-form estimates versus GSK778: MW +42.037, Crippen cLogP +0.259, TPSA +8.28 A2, HBD -1.",
+      "failure_mode": "The edit is expected to perturb the site-specific motif and may sharply weaken BD1 binding or selectivity; increased size and polarity may also worsen exposure properties.",
+      "synthetic_feasibility": "High to moderate. Proposal: selective acylation of the parent side-chain secondary amine, followed by site-identity and product-stability confirmation. No established route is asserted.",
+      "falsifying_assay": "Run matched BRD4 BD1/BD2 binding curves with GSK778 controls. Retained affinity and selectivity would weaken the hypothesis that the free pyrrolidine nitrogen is required for the BD1 water-network effect; loss of binding/selectivity supports dependence but does not make this a lead."
+    }
+  ],
+  "validation_loop": {
+    "round_0": "Run GSK778 and the four structures side by side after identity, purity, and soluble-concentration checks. Use matched BRD4 BD1 and BD2 TR-FRET curves; confirm advancing compounds by SPR. Include GSK778 as the within-batch reference.",
+    "structure_gate": "Use the parent-reported Asn140 anchor and Asp144/Asp145-Lys141 water-network geometry as pose plausibility checks. Because the raw Vina calibration failed the GSK046 pose/ranking and domain-direction checks, do not promote a design from score alone.",
+    "property_gate": "Measure only the nominated property for each surviving candidate: solubility/metabolites for hydroxymethyl, microsomal clearance/metabolites for para-fluoro, pKa/logD/solubility for para-aza, and BD1/BD2 binding response for the N-acetyl control.",
+    "next_round_rule": "Advance a lead hypothesis only when measured BRD4 BD1 binding remains within the project's prespecified margin, BD1/BD2 selectivity is retained, and the nominated property changes in the predicted direction. Preserve negative results and route the next design from the failed hypothesis. No assay or docking result is claimed by this worker."
+  },
+  "rdkit_validation": {
+    "status": "validated",
+    "python": "/Users/dongxu/miniconda3/bin/python3.13",
+    "rdkit_version": "2026.03.3",
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "TMPDIR": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/independent"
+    },
+    "checks": "Parsed and sanitized parent and all four isomeric SMILES; confirmed parent InChIKey; calculated formula, MW, Crippen cLogP, TPSA, HBD/HBA and InChIKeys; confirmed exactly two assigned stereocentres with parent CIP labels S and R; checked PAINS A/B/C and Brenk catalogs (no hits). Descriptors are neutral-form calculations, not experimental pKa, logD, solubility, or activity.",
+    "candidate_results": {
+      "gsk778_hydroxymethyl": {"inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-N", "formula": "C29H31N5O3", "mw": 497.599, "clogp": 4.946, "tpsa": 98.23, "hbd": 2, "hba": 7, "cip_centres": ["S", "R"], "alerts": []},
+      "gsk778_para_fluoro": {"inchikey": "UTUXPCYLODZBBG-QUCCMNQESA-N", "formula": "C30H32FN5O3", "mw": 529.616, "clogp": 5.739, "tpsa": 87.23, "hbd": 1, "hba": 7, "cip_centres": ["S", "R"], "alerts": []},
+      "gsk778_para_aza": {"inchikey": "LOTJGXVFNLATBA-QUCCMNQESA-N", "formula": "C29H32N6O3", "mw": 512.614, "clogp": 4.995, "tpsa": 100.12, "hbd": 1, "hba": 8, "cip_centres": ["S", "R"], "alerts": []},
+      "gsk778_n_acetyl_control": {"inchikey": "SRLCJQCXVOARLX-OFNKIYASSA-N", "formula": "C32H35N5O4", "mw": 553.663, "clogp": 5.859, "tpsa": 95.51, "hbd": 0, "hba": 7, "cip_centres": ["S", "R"], "alerts": []}
+    }
+  },
+  "run_record": {
+    "started_at_utc": "2026-12-14T10:12:56Z",
+    "completed_at_utc": "2026-12-14T10:28:49Z",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "tools_invoked": [
+      {"tool": "RDKit", "version": "2026.03.3", "purpose": "SMILES sanitization, stereochemistry, identity, descriptors, and PAINS/Brenk alerts"},
+      {"tool": "apply_patch", "purpose": "Write this JSON file only"}
+    ],
+    "token_count": null,
+    "token_count_status": "not exposed; no count estimated"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "provider": "retrosynthesis",
+  "tool": "generate_routes_explorer",
+  "arguments": {
+    "target": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+    "starting_material": null
+  },
+  "recorded_at": "2026-12-15T06:49:43.446783+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 10,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"routes 1\": \"`[\\\"'O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1'->'FC1(F)CCNCC1.O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\", \\\"'O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\"]`\",\n  \"routes 2\": \"`[\\\"'O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1'->'FC1(F)CCNCC1.O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\", \\\"'O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\", \\\"'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2.O=c1n(CCCO)nc2cc(Br)ccn12'\\\", \\\"'O=c1n(CCCO)nc2cc(Br)ccn12'->'Nc1cc(Br)ccn1.O=C(O)CCCO'\\\"]`\",\n  \"routes 3\": \"`[\\\"'O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1'->'FC1(F)CCNCC1.O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\", \\\"'O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\", \\\"'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'->'OCCCBr.CCOC(=O)c1ccc2c(c1)OCCN2c1cc[nH]c(=O)n1'\\\", \\\"'CCOC(=O)c1ccc2c(c1)OCCN2c1cc[nH]c(=O)n1'->'CCOC(=O)c1ccc2c(c1)OCCN2.O=c1nc(Cl)cc[nH]1'\\\"]`\",\n  \"routes 4\": \"`[\\\"'O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1'->'FC1(F)CCNCC1.O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\", \\\"'O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'\\\", \\\"'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2.O=c1n(CCCO)nc2cc(Br)ccn12'\\\", \\\"'O=c1n(CCCO)nc2cc(Br)ccn12'->'NCCCO.O=C(n1ccnc1)n1ccnc1.O=C(Cl)OC(Cl)(Cl)Cl'\\\"]`\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

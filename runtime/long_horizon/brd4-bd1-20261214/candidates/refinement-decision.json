@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-14T10:37:30.663199+00:00",
+  "evidence": [
+    "properties/admet-summary.json",
+    "candidates/round-0-screen.json",
+    "independent/refinement-hypotheses.json"
+  ],
+  "executed": [
+    "r1_hydroxymethyl_para_aza",
+    "r1_hydroxymethyl_beta_gem_difluoropyrrolidine"
+  ],
+  "unexecuted": [
+    "r1_hydroxymethyl_alpha_gem_difluoropyrrolidine"
+  ],
+  "reason": "Combine the two separate solubility hypotheses without assuming additivity; test beta-gem-difluorination as a pKa-modulation hypothesis while retaining the side-chain N-H. Beta fluorination has direct medicinal-chemistry precedent; the initially suggested alpha design remains an unexecuted proposal.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6071825/",
+  "source_coverage": "Primary article main text and results fully read; related PDE9 series supports a hypothesis and also documents potency/efflux tradeoffs. No numeric pKa is transferred to BRD4 designs."
+}

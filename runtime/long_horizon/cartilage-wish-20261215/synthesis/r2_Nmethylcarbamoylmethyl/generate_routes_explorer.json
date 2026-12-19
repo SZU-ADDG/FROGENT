@@ -1,0 +1,22 @@
+{
+  "provider": "retrosynthesis",
+  "tool": "generate_routes_explorer",
+  "arguments": {
+    "target": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "starting_material": null
+  },
+  "recorded_at": "2026-12-15T06:49:40.474086+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 8,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"routes 1\": \"`[\\\"'CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O.CN'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O.FC1(F)CCNCC1'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O'\\\"]`\",\n  \"routes 2\": \"`[\\\"'CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O.CN'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O.FC1(F)CCNCC1'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O'->'CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2.CCOC(=O)Cn1nc2cc(Br)ccn2c1=O'\\\"]`\",\n  \"routes 3\": \"`[\\\"'CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CNC(=O)Cn1nc2cc(Br)ccn2c1=O.O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1'\\\", \\\"'CNC(=O)Cn1nc2cc(Br)ccn2c1=O'->'CNC(=O)CCl.O=c1[nH]nc2cc(Br)ccn12'\\\"]`\",\n  \"routes 4\": \"`[\\\"'CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O.CN'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O.FC1(F)CCNCC1'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)OC(C)(C)C)ccc43)ccn2c1=O'->'CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2.CCOC(=O)Cn1nc2cc(Br)ccn2c1=O'\\\", \\\"'CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2'->'CC(C)(C)OC(=O)c1ccc2c(c1)OCCN2'\\\"]`\",\n  \"routes 5\": \"`[\\\"'CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O.CN'\\\", \\\"'CCOC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'CCOC(=O)CBr.O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1)N1CCC(F)(F)CC1'\\\", \\\"'O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1)N1CCC(F)(F)CC1'->'FC1(F)CCNCC1.O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1'\\\", \\\"'O=C(O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1'\\\", \\\"'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1'->'CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1'\\\"]`\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

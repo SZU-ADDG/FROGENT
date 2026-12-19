@@ -1,0 +1,1730 @@
+[
+  {
+    "record": "42881169",
+    "title": "15-PGDH inhibition in osteoarthritis: PGE&lt;sub&gt;2&lt;/sub&gt; skeletal interoception, cartilage regeneration and compartment-managed disease modification.",
+    "pmid": "42881169",
+    "doi": "10.1038/s41413-026-00589-3",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43176735",
+    "title": "15-PGDH as a Therapeutic Target in Musculoskeletal Aging: Small-Molecule Inhibition in Sarcopenia and Osteoarthritis.",
+    "pmid": "43176735",
+    "doi": "10.3390/molecules31234302",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42716128",
+    "title": "Addressing translational barriers in intra-articular drug delivery for cartilage regeneration.",
+    "pmid": "42716128",
+    "doi": "10.1016/j.jconrel.2026.115338",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42006958",
+    "title": "Joint-scale transport considerations for translating 15-hydroxy prostaglandin dehydrogenase inhibition to cartilage regeneration.",
+    "pmid": "42006958",
+    "doi": "10.1016/j.ocarto.2026.100794",
+    "decision": "selected_for_focused_primary_review",
+    "reason": "Linked to a focused source record; reading coverage remains source-specific.",
+    "working_memory_admission": true
+  },
+  {
+    "record": "41308124",
+    "title": "Inhibition of 15-hydroxy prostaglandin dehydrogenase promotes cartilage regeneration.",
+    "pmid": "41308124",
+    "doi": "10.1126/science.adx6649",
+    "decision": "selected_for_focused_primary_review",
+    "reason": "Linked to a focused source record; reading coverage remains source-specific.",
+    "working_memory_admission": true
+  },
+  {
+    "record": "10.64898/2026.08.04.742809",
+    "title": "Bioorthogonal Tethering of FGF18 to Annealed Microgel Scaffolds Enhances Cartilage Repair",
+    "pmid": null,
+    "doi": "10.64898/2026.08.04.742809",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41957871",
+    "title": "Beyond disease treatment and prevention: From geroscience and molecular hallmarks to gerotherapeutics and precision geromedicine.",
+    "pmid": "41957871",
+    "doi": "10.1097/jcma.0000000000001374",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42942299",
+    "title": "Beyond Cartilage Grafting in Rhinoplasty: Biopharmaceutical and Biomaterial Strategies for Nasal Cartilage Regeneration.",
+    "pmid": "42942299",
+    "doi": "10.3390/life16101713",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43027318",
+    "title": "Induced Pluripotent Stem Cells as a Promising Path Toward Zone-Specific Meniscus Regeneration.",
+    "pmid": "43027318",
+    "doi": "10.3390/cells15211961",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "PMC13672317",
+    "title": "15-PGDH inhibition in osteoarthritis: PGE2 skeletal interoception, cartilage regeneration and compartment-managed disease modification",
+    "pmid": null,
+    "doi": null,
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43081369",
+    "title": "Peptide Therapeutics for Osteoarthritis: Osteoimmune Mechanisms, Clinical Evidence, and Priorities for Translation.",
+    "pmid": "43081369",
+    "doi": "10.3390/jfmk11040469",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43069929",
+    "title": "Electrospun Nanofibers for Osteoarthritis Therapy: Bridging Materials Design and Therapeutic Applications.",
+    "pmid": "43069929",
+    "doi": "10.2147/ijn.s659544",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43048464",
+    "title": "Advances in injectable liposome-microspheres platforms for osteoarthritis therapy: from sustained delivery to multifunctional disease modification.",
+    "pmid": "43048464",
+    "doi": "10.3389/fbioe.2026.1978904",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41981216",
+    "title": "The Versatile Role of GDF5 in Chondrogenic Progenitor Cell-mediated Cartilage Regeneration via a Hyaluronic Acid-fibrin IPN Hydrogel Platform.",
+    "pmid": "41981216",
+    "doi": "10.1007/s11095-026-04079-3",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42734879",
+    "title": "Advances in drug delivery systems for Osteoarthritis therapy: exosomes, microparticles, nanoparticles, and hydrogels.",
+    "pmid": "42734879",
+    "doi": "10.1186/s11671-026-04925-8",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42346664",
+    "title": "Human BMP4 mRNA Encapsulated in Lipid Nanoparticle for Bone and Articular Cartilage Repair in Aged Mice.",
+    "pmid": "42346664",
+    "doi": "10.3390/jfb17060273",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42944070",
+    "title": "Gene Therapy for Osteoarthritis: Viral and Non-Viral Delivery Strategies.",
+    "pmid": "42944070",
+    "doi": "10.3390/v18101151",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43169979",
+    "title": "Mechanical cues from ECM and external loading synergistically regulate cartilage organoid functional maturation.",
+    "pmid": "43169979",
+    "doi": "10.1016/j.mtbio.2026.103902",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42654066",
+    "title": "Injectable Hydrogels for the Treatment of Temporomandibular Joint Osteoarthritis: From Tissue-Engineering Scaffolds to Joint Lubricants and Mechanical Buffers.",
+    "pmid": "42654066",
+    "doi": "10.3390/pharmaceutics18080949",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42793195",
+    "title": "Omics Studies in Osteoarthritis: A Review of Molecular Mechanisms and Candidate Molecules.",
+    "pmid": "42793195",
+    "doi": "10.3390/biom16091363",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42828070",
+    "title": "Engineered Extracellular Vesicles for Cartilage Regeneration: Bridging Biological Complexity to Clinical Precision.",
+    "pmid": "42828070",
+    "doi": "10.18502/ajmb.v18i3.22236",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42939711",
+    "title": "Overcoming Intra-Articular Delivery Barriers in Cartilage Regeneration: Emerging Controlled-Release Strategies.",
+    "pmid": "42939711",
+    "doi": "10.3390/biom16101457",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.20944/preprints202602.1402.v1",
+    "title": "Protein Encoding Chemical Modified mRNAs for Musculoskeletal Tissue Regeneration and Repair",
+    "pmid": null,
+    "doi": "10.20944/preprints202602.1402.v1",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42046738",
+    "title": "Nanotherapeutic Strategies for Osteoarthritis: Targeting Aging, Metabolism and Inflammation.",
+    "pmid": "42046738",
+    "doi": "10.2147/ijn.s584027",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42965107",
+    "title": "Nanoparticle delivery systems for gene therapy of degenerative musculoskeletal diseases.",
+    "pmid": "42965107",
+    "doi": "10.1016/j.jot.2026.101241",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42794637",
+    "title": "MSC-EVs in Cartilage Regeneration and Immunomodulation: Mechanisms and Therapeutic Prospects for Osteoarthritis, Rheumatoid Arthritis and Intervertebral Disc Degeneration.",
+    "pmid": "42794637",
+    "doi": "10.3390/ijms27188208",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42477802",
+    "title": "Extracellular vesicles in osteoarthritis: pathological mechanisms, regenerative therapies and clinical translation.",
+    "pmid": "42477802",
+    "doi": "10.1186/s13287-026-05194-z",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43130574",
+    "title": "Overcoming Fibrotic Repair in Articular Cartilage Regeneration: Multidimensional Bioengineering to Restore Hyaline Cartilage.",
+    "pmid": "43130574",
+    "doi": "10.1002/advs.79088",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42694831",
+    "title": "Biologic and regenerative strategies for osteoarthritis: advances in MSC, exosome, and PRP based therapies.",
+    "pmid": "42694831",
+    "doi": "10.3389/fphar.2026.1897284",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "AGR:IND609301472",
+    "title": "Peptide-based smart nanosystem for spatiotemporal regulation of bone immunity and cartilage repair to alleviate osteoarthritis",
+    "pmid": null,
+    "doi": null,
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42756019",
+    "title": "Mammalian cell-derived extracellular vesicles remodel the immune-repair microenvironment in osteoarthritis: from pathological signal transmission to regenerative therapy.",
+    "pmid": "42756019",
+    "doi": "10.3389/fimmu.2026.1936617",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41502980",
+    "title": "Bioinspired scaffold recapitulating chondrogenic ontogeny and microenvironment for functional cartilage regeneration.",
+    "pmid": "41502980",
+    "doi": "10.1016/j.bioactmat.2025.11.041",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43176217",
+    "title": "Osteoarthritis and Incident All-Cause Dementia: A Systematic Review and Meta-Analysis of Observational Studies.",
+    "pmid": "43176217",
+    "doi": "10.3390/ijms272310781",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41323462",
+    "title": "Fibroblast growth factor 18 stimulates chondrocyte proliferation by modulating FOXN2 to mitigate post-traumatic osteoarthritis in a mouse model.",
+    "pmid": "41323462",
+    "doi": "10.3389/fbioe.2025.1615124",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41832306",
+    "title": "FGF family in health and disease.",
+    "pmid": "41832306",
+    "doi": "10.1186/s43556-026-00429-0",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41982056",
+    "title": "Recapitulating Endochondral Ossification for Bone Repair: From Development to Engineering Strategy.",
+    "pmid": "41982056",
+    "doi": "10.1002/adhm.71155",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "PMC13845138",
+    "title": "Injectable Biomaterial-Enabled Osteoarthritis Therapy: From Prevention of Cartilage Degeneration to Restoration of Cartilage Defects",
+    "pmid": null,
+    "doi": null,
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41953562",
+    "title": "Mechanism driven adaptation of smart hydrogels to the osteoarthritis pathological microenvironment.",
+    "pmid": "41953562",
+    "doi": "10.3389/fbioe.2026.1751293",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40704013",
+    "title": "Dual-functional ROS-responsive hydrogel alleviates temporomandibular joint osteoarthritis by enhancing cartilage repair and mitigating inflammation.",
+    "pmid": "40704013",
+    "doi": "10.1016/j.mtbio.2025.102103",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42042273",
+    "title": "Protein-Encoding Chemically Modified mRNAs for Musculoskeletal Tissue Regeneration and Repair.",
+    "pmid": "42042273",
+    "doi": "10.3390/jfb17040167",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.21203/rs.3.rs-10422413/v1",
+    "title": "Phenotype-resolved cis-eQTL Mendelian Randomization and Colocalization Prioritize MAPK3 and UQCC1 in Two Selected Osteoarthritis Candidate Regions",
+    "pmid": null,
+    "doi": "10.21203/rs.3.rs-10422413/v1",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42381324",
+    "title": "Cross-Tissue Transcriptome-Wide Association Study Prioritizes Candidate Genes and Compound-Associated Signatures for Osteoarthritis.",
+    "pmid": "42381324",
+    "doi": "10.2174/0113816128481898260605051256",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42373672",
+    "title": "Transcriptome analysis in osteoarthritis primary tissues identifies high-confidence effector genes.",
+    "pmid": "42373672",
+    "doi": "10.1038/s41467-026-74993-y",
+    "decision": "selected_for_focused_primary_review",
+    "reason": "Linked to a focused source record; reading coverage remains source-specific.",
+    "working_memory_admission": true
+  },
+  {
+    "record": "43040136",
+    "title": "Multi-omics Mendelian randomization and cartilage transcriptomics prioritize genetic loci and candidate genes for osteoarthritis.",
+    "pmid": "43040136",
+    "doi": "10.1007/s13353-026-01134-y",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.64898/2026.11.23.768666",
+    "title": "Functional interrogation of osteoarthritis-associated regulatory variants and effector genes",
+    "pmid": null,
+    "doi": "10.64898/2026.11.23.768666",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42855042",
+    "title": "Genome-wide association studies of osteoarthritis: from genetic discovery to precision medicine.",
+    "pmid": "42855042",
+    "doi": "10.1016/j.jgg.2026.10.005",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43089453",
+    "title": "GWAS-by-Subtraction Reveals Obesity-Related and Obesity-Independent Genetic Pathways in Osteoarthritis.",
+    "pmid": "43089453",
+    "doi": "10.3390/genes17111457",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41820402",
+    "title": "Genetic alternative splicing regulation mapping of cartilage and synovium reveals tissue-specific mechanisms of joint-related traits.",
+    "pmid": "41820402",
+    "doi": "10.1038/s41467-026-70419-x",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42772042",
+    "title": "Proteome-wide Mendelian randomization and transcriptome analysis of a novel osteoarthritis blood-targeting USP8, single-cell model and experimental validation.",
+    "pmid": "42772042",
+    "doi": "10.1016/j.intimp.2026.117453",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42653046",
+    "title": "Integrative GWAS Catalog Analysis of Proxy-Trait Intersection in Sarcopenia-Related Musculoskeletal Aging with Multi-Criteria Evidence Integration.",
+    "pmid": "42653046",
+    "doi": "10.3390/life16081357",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42722059",
+    "title": "Osteoarthritis year in review 2026: Genetics, genomics and epigenetics.",
+    "pmid": "42722059",
+    "doi": "10.1016/j.joca.2026.09.004",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42309052",
+    "title": "Translating genome-wide association studies at multiple scales: Drug target prioritization, cellular architectures, and organ imaging.",
+    "pmid": "42309052",
+    "doi": "10.1016/j.xgen.2026.101282",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43089401",
+    "title": "Single-Cell Transcriptomics Integrated with Targeted cis-Mendelian Randomization Identifies Candidate Targets for Osteoarthritis.",
+    "pmid": "43089401",
+    "doi": "10.3390/genes17111406",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42650071",
+    "title": "Shared Genetic Architecture Between Epigenetic Aging and Musculoskeletal Diseases.",
+    "pmid": "42650071",
+    "doi": "10.3390/genes17080878",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.64898/2026.09.05.26362301",
+    "title": "Phenotypic illusion but genetic decoupling between osteoarthritis and Parkinson’s disease",
+    "pmid": null,
+    "doi": "10.64898/2026.09.05.26362301",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "PMC13672858",
+    "title": "Cross-trait genetic architecture of intracerebral hemorrhage highlights convergent vascular, hematologic and lipid pathways",
+    "pmid": null,
+    "doi": null,
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42621800",
+    "title": "Genetic and Population Analyses Implicate Thyroid-Related Regulation of RNF144B in Chondrocalcinosis.",
+    "pmid": "42621800",
+    "doi": "10.1002/art.70302",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43121280",
+    "title": "Spatial genetic mapping links hip osteoarthritis liability to a fibroinflammatory synovial context and prioritizes &lt;i&gt;SMAD3&lt;/i&gt;.",
+    "pmid": "43121280",
+    "doi": "10.3389/fimmu.2026.1982208",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42519341",
+    "title": "Integrated post-GWAS, single-cell, and functional analyses prioritize &lt;i&gt;TCTN2&lt;/i&gt; at an osteoarthritis locus associated with innate immunity-related cartilage remodeling.",
+    "pmid": "42519341",
+    "doi": "10.3389/fimmu.2026.1883412",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42625847",
+    "title": "Positive association and shared genetic structure between cardiovascular diseases and osteoarthritis: Insights from cross-sectional study and genome-wide pleiotropic analysis.",
+    "pmid": "42625847",
+    "doi": "10.1177/1759720x261479977",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42317216",
+    "title": "Translating Osteoarthritis Genetic Risk Into Biomarkers: Opportunities, Pitfalls, and Implementation Considerations.",
+    "pmid": "42317216",
+    "doi": "10.1155/humu/3061956",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42792836",
+    "title": "Integrative Proteome-Wide Mendelian Randomization and Multi-Omics Analysis Identify ADM and CFH as Candidate Genes for Osteoarthritis.",
+    "pmid": "42792836",
+    "doi": "10.3390/biomedicines14092096",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42861094",
+    "title": "DNAJB12 mediates the causal effect of obesity on knee osteoarthritis: A mendelian randomization study.",
+    "pmid": "42861094",
+    "doi": "10.1016/j.ocarto.2026.100877",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.64898/2026.08.12.26360256",
+    "title": "TRIDENT: a framework for robust multi-trait GWAS identifies 66 novel multi-trait osteoarthritis signals",
+    "pmid": null,
+    "doi": "10.64898/2026.08.12.26360256",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42128200",
+    "title": "Genetics of osteoarthritis: Insights from GWAS to therapeutic opportunities.",
+    "pmid": "42128200",
+    "doi": "10.1016/j.joca.2026.05.004",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41748390",
+    "title": "The epigenomic landscape of primary tissues in osteoarthritis.",
+    "pmid": "41748390",
+    "doi": "10.1016/j.ard.2026.01.020",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42520998",
+    "title": "Single-cell expression quantitative trait loci-based Mendelian randomization identifies MAN1A2 in naive CD4&lt;sup&gt;+&lt;/sup&gt; T cells as a candidate therapeutic target for osteoarthritis.",
+    "pmid": "42520998",
+    "doi": "10.1016/j.exger.2026.113251",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42940141",
+    "title": "Serum Sphingomyelin and Osteoarthritis Risk: Evidence from Mendelian Randomization, Genetic Colocalization, and a Rat Model.",
+    "pmid": "42940141",
+    "doi": "10.3390/biomedicines14102335",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42439352",
+    "title": "Proteome-Wide Mendelian Randomization Identifies Novel Plasma Protein Targets in Osteoarthritis.",
+    "pmid": "42439352",
+    "doi": "10.2174/0109298673436657260615102240",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41699659",
+    "title": "Integrative genomics establishes GNL3 as a pleiotropic hub and causal gene for osteoarthritis.",
+    "pmid": "41699659",
+    "doi": "10.1186/s40246-026-00920-3",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42470017",
+    "title": "Exploring the cognitive effects of arthritis: A Mendelian randomization study and cross-sectional analysis of NHANES data.",
+    "pmid": "42470017",
+    "doi": "10.1097/md.0000000000049805",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42701886",
+    "title": "Revealing the Shared Genetic Architecture of Metabolic Dysfunction-Associated Steatotic Liver Disease-Related Traits Through Genomic Structural Equation Modeling.",
+    "pmid": "42701886",
+    "doi": "10.1002/gepi.70055",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42554607",
+    "title": "Systematic Multi-Level Analyses Decode the Arthritis-Neurodegeneration Axis With In Vivo Validation.",
+    "pmid": "42554607",
+    "doi": "10.1002/advs.76930",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42635964",
+    "title": "Recent advances in understanding molecular and clinical heterogeneity in osteoarthritis: one disease or several?",
+    "pmid": "42635964",
+    "doi": "10.1016/j.ostima.2026.100467",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41519968",
+    "title": "Knowledge-graph embeddings for osteoarthritis candidate prediction.",
+    "pmid": "41519968",
+    "doi": "10.1038/s41746-025-02290-x",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43075816",
+    "title": "Shared and Unique Genetic Architecture of Osteoarthritis-Related Shoulder Arthroplasty as a Measure of End-Stage Glenohumeral Osteoarthritis.",
+    "pmid": "43075816",
+    "doi": "10.1002/jor.70329",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43074785",
+    "title": "Integrative plasma proteomic and Mendelian randomization analyses prioritize an SH2B3-centered immunogenetic signal in coronary heart disease.",
+    "pmid": "43074785",
+    "doi": "10.3389/fimmu.2026.1949795",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.64898/2026.07.14.26358022",
+    "title": "Proteogenomic mapping of multimorbidity identifies C1R linking coronary artery disease and dementia",
+    "pmid": null,
+    "doi": "10.64898/2026.07.14.26358022",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42331779",
+    "title": "Immune cell-specific genetic architecture of Alzheimer's disease revealed by multi-omics analysis for therapeutic target discovery and prioritization.",
+    "pmid": "42331779",
+    "doi": "10.1038/s41398-026-04199-9",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43073266",
+    "title": "Genetic and multi-omic insights into inflammation and metabolism in a French Polynesian cohort.",
+    "pmid": "43073266",
+    "doi": "10.1038/s41467-026-78816-y",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40002768",
+    "title": "Advances and Challenges in the Pursuit of Disease-Modifying Osteoarthritis Drugs: A Review of 2010-2024 Clinical Trials.",
+    "pmid": "40002768",
+    "doi": "10.3390/biomedicines13020355",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42753488",
+    "title": "Efficacy and safety of intra-articular disease-modifying osteoarthritis drugs (DMOADs) for knee osteoarthritis: a Bayesian network meta-analysis of randomised controlled trials.",
+    "pmid": "42753488",
+    "doi": "10.1016/j.knee.2026.104642",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40580372",
+    "title": "Emerging concepts and challenges in the development of disease-modifying osteoarthritis drugs - a more refined perspective.",
+    "pmid": "40580372",
+    "doi": "10.1007/s12272-025-01551-3",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42894572",
+    "title": "Non-Surgical Therapies for Knee Osteoarthritis: Current Evidence and Emerging Strategies.",
+    "pmid": "42894572",
+    "doi": "10.1007/s43465-026-01885-0",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43017434",
+    "title": "The translational paradox of ADAMTS-5 in osteoarthritis: mechanistic centrality but limited clinical efficacy.",
+    "pmid": "43017434",
+    "doi": "10.3389/fmed.2026.1877932",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42866276",
+    "title": "Knee osteoarthritis management across the joint-preservation continuum: current evidence and future directions.",
+    "pmid": "42866276",
+    "doi": "10.3389/fsurg.2026.1924870",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43116205",
+    "title": "Post hoc analysis in osteoarthritis imaging research: Scientific value, interpretive limits, and transparent reporting.",
+    "pmid": "43116205",
+    "doi": "10.1016/j.ocarto.2026.100899",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41488611",
+    "title": "The role of radiography and MRI as screening tools and outcome measures in clinical trials of knee osteoarthritis: a perspective on the current status and outlook.",
+    "pmid": "41488611",
+    "doi": "10.1177/1759720x251411062",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41299885",
+    "title": "Osteoarthritis and Chondrocytes: On the Road from Mechanisms to Treatment.",
+    "pmid": "41299885",
+    "doi": "10.1177/00220345251385964",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42092979",
+    "title": "Therapeutic subtypes of knee osteoarthritis: differential treatment effects among predicted endotypes in past clinical trials.",
+    "pmid": "42092979",
+    "doi": "10.1186/s13075-026-03825-7",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42278268",
+    "title": "Current State of Orthobiologics in Treatment of Knee Osteoarthritis-Future Directions.",
+    "pmid": "42278268",
+    "doi": "10.3390/ijms27114738",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42850371",
+    "title": "Assessing the translational value of animal models in developing pain-targeting therapies for clinical osteoarthritis.",
+    "pmid": "42850371",
+    "doi": "10.1038/s43856-026-01926-7",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43179165",
+    "title": "The Placebo Dimension in Orthobiologics: What We Are Missing, What We Are Attributing Incorrectly, and How to Harness Contextual Healing Ethically.",
+    "pmid": "43179165",
+    "doi": "10.1177/19476035261514741",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42402776",
+    "title": "Efficacy and safety of lorecivivint for the treatment of knee osteoarthritis: A systematic review and meta-analysis of randomized controlled trials.",
+    "pmid": "42402776",
+    "doi": "10.1177/10225536261466342",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42619579",
+    "title": "Repurposing Denosumab for Knee Osteoarthritis: A Real-World Signal That Now Needs a Trial.",
+    "pmid": "42619579",
+    "doi": "10.1111/1756-185x.70828",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42416050",
+    "title": "Inflammaging and osteoarthritis - therapeutic opportunities.",
+    "pmid": "42416050",
+    "doi": "10.3389/fimmu.2026.1850495",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43105587",
+    "title": "Effects of MRI-based eligibility criteria on clinical trial recruitment and sensitivity to cartilage thickness change in advanced knee osteoarthritis.",
+    "pmid": "43105587",
+    "doi": "10.1016/j.ocarto.2026.100894",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43101910",
+    "title": "Cellular Senescence as a Therapeutic Target in Osteoarthritis: Insights From Preclinical Gene Therapy Studies.",
+    "pmid": "43101910",
+    "doi": "10.1111/acel.70871",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41490987",
+    "title": "Recent Advances in Therapeutic Approaches for Knee Osteoarthritis: a Narrative Review.",
+    "pmid": "41490987",
+    "doi": "10.4062/biomolther.2025.203",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40826764",
+    "title": "Targeted therapy for knee osteoarthritis: From basic to clinics.",
+    "pmid": "40826764",
+    "doi": "10.1097/md.0000000000043686",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42517861",
+    "title": "Senotherapeutics for Knee Osteoarthritis.",
+    "pmid": "42517861",
+    "doi": "10.1002/med.70082",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43075254",
+    "title": "The Mechanical Regulatory Window of Cartilage Metabolism in Knee Osteoarthritis: From Mechanosensation to Parameter-Based Intervention Design.",
+    "pmid": "43075254",
+    "doi": "10.2147/jir.s644812",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "37197024",
+    "title": "Latest insights in disease-modifying osteoarthritis drugs development.",
+    "pmid": "37197024",
+    "doi": "10.1177/1759720x231169839",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42206288",
+    "title": "Osteoarthritis and rheumatoid arthritis: A comparative review of pathophysiology, diagnosis and evolving management.",
+    "pmid": "42206288",
+    "doi": "10.1016/j.jtumed.2026.04.010",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "39737142",
+    "title": "Slow acting medications for progressive and painful knee osteoarthritis. How do we assess the benefit to risk of these potentially novel therapies?",
+    "pmid": "39737142",
+    "doi": "10.1016/j.ocarto.2024.100546",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "38989236",
+    "title": "A brief review of current treatment options for osteoarthritis including disease-modifying osteoarthritis drugs (DMOADs) and novel therapeutics.",
+    "pmid": "38989236",
+    "doi": "10.1097/ms9.0000000000002214",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "35619876",
+    "title": "Repurposed and investigational disease-modifying drugs in osteoarthritis (DMOADs).",
+    "pmid": "35619876",
+    "doi": "10.1177/1759720x221090297",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43155798",
+    "title": "Early development of LRX712, preclinical chondroanabolic findings and results from a randomized first-in-human study.",
+    "pmid": "43155798",
+    "doi": "10.1186/s13075-026-03900-z",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43024169",
+    "title": "Osteoarthritis: epidemiology, risk factors, molecular pathogenesis, therapeutic progress, and future perspectives.",
+    "pmid": "43024169",
+    "doi": "10.1186/s43556-026-00658-3",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42652080",
+    "title": "The Osteoimmunologic Basis of Biologic and Bioengineered Therapies in Osteoarthritis.",
+    "pmid": "42652080",
+    "doi": "10.3390/biomedicines14081697",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41409165",
+    "title": "Impact of Symptomatic Slow-Acting Drugs on Inflammatory Pathways in Osteoarthritis: Therapeutic Advances and Future Challenges.",
+    "pmid": "41409165",
+    "doi": "10.1021/acsptsci.5c00521",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42749381",
+    "title": "Sex differences in cartilage anatomy, imaging &amp; treatment response.",
+    "pmid": "42749381",
+    "doi": "10.1016/j.ostima.2026.100395",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42875857",
+    "title": "Mitochondrial Quality Control in Degenerative Musculoskeletal Diseases: Signaling Networks and Therapeutic Landscapes.",
+    "pmid": "42875857",
+    "doi": "10.1002/advs.78309",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42686175",
+    "title": "Intervention Strategies for Preventing Knee Osteoarthritis: A Systematic Review.",
+    "pmid": "42686175",
+    "doi": "10.2519/josptopen.2026.0155",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "39495154",
+    "title": "Impact of structural severity on outcomes in knee osteoarthritis: an analysis of data from phase 2 and phase 3 lorecivivint clinical trials.",
+    "pmid": "39495154",
+    "doi": "10.1093/rheumatology/keae610",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "36902773",
+    "title": "Recent Advances in Small Molecule Inhibitors for the Treatment of Osteoarthritis.",
+    "pmid": "36902773",
+    "doi": "10.3390/jcm12051986",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42238299",
+    "title": "Deconstructing the \"types\" of osteoarthritis.",
+    "pmid": "42238299",
+    "doi": "10.1016/j.ostima.2024.100257",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40395677",
+    "title": "Glenohumeral Osteoarthritis: Disease Burden, Current Understanding, and Gaps in Knowledge and Treatment.",
+    "pmid": "40395677",
+    "doi": "10.1177/23259671251339428",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40144957",
+    "title": "Efficacy of intra-articular injections for the treatment of osteoarthritis: A narrative review.",
+    "pmid": "40144957",
+    "doi": "10.1016/j.ocarto.2025.100596",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41740648",
+    "title": "Evaluating the utility of prognostic enrichment in clinical trials: Applications to clinical trial design in osteoarthritis.",
+    "pmid": "41740648",
+    "doi": "10.1016/j.joca.2026.02.005",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42748895",
+    "title": "Targeting prostaglandin catabolism via topical nanotherapy rescues vision in ischemic optic neuropathy.",
+    "pmid": "42748895",
+    "doi": "10.1016/j.neurot.2026.e01065",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42419638",
+    "title": "Targeting 15-PGDH/15-oxoETE to mitigate inflammation and senescence in asthma.",
+    "pmid": "42419638",
+    "doi": "10.1016/j.bbadis.2026.168359",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43017731",
+    "title": "Reactivating young muscle regenerative pathways in ageing through inhibition of the 'gerozyme' 15-hydroxyprostaglandin dehydrogenase.",
+    "pmid": "43017731",
+    "doi": "10.1098/rstb.2026.0156",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42398271",
+    "title": "Inhibiting 15-PGDH restores redox homeostasis and confers neuroprotection in Parkinson's disease.",
+    "pmid": "42398271",
+    "doi": "10.1016/j.redox.2026.104285",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.21203/rs.3.rs-10719902/v1",
+    "title": "Docking and Molecular Dynamics of the Natural Diterpenoid Dihydrotanshinone I in Human 15-PGDH Across Three Inhibitor-Bound Receptor Structures",
+    "pmid": null,
+    "doi": "10.21203/rs.3.rs-10719902/v1",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40708835",
+    "title": "Mechanism of 15-hydroxyprostaglandin dehydrogenase protein inhibiting cervical cancer cell proliferation through downregulation of the notch1 signaling pathway.",
+    "pmid": "40708835",
+    "doi": "10.25259/cytojournal_57_2025",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42894262",
+    "title": "Evaluating Machine Learning Affinity Prediction Methods on Novel Lead Optimization Data: A 15-PGDH Case Study.",
+    "pmid": "42894262",
+    "doi": "10.1002/cmdc.70531",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40608981",
+    "title": "15-PGDH inhibition enhances hematopoietic regeneration during aging.",
+    "pmid": "40608981",
+    "doi": "10.1093/stmcls/sxaf047",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42228536",
+    "title": "15-PGDH inhibition promotes muscle repair and strength recovery during GLP-1 receptor agonist-induced weight loss.",
+    "pmid": "42228536",
+    "doi": "10.1073/pnas.2606533123",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "39952309",
+    "title": "Inhibition of 15-PGDH by SW033291 ameliorates age-related heart failure in mice.",
+    "pmid": "39952309",
+    "doi": "10.1016/j.exger.2025.112710",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42275500",
+    "title": "Placental nicotinamide adenine dinucleotide modulates the timing of labor.",
+    "pmid": "42275500",
+    "doi": "10.1126/science.adz1624",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40643509",
+    "title": "INHIBITION OF THE PROSTAGLANDIN-DEGRADING ENZYME 15-PGDH AMELIORATES MASH-ASSOCIATED APOPTOSIS AND FIBROSIS IN MICE.",
+    "pmid": "40643509",
+    "doi": "10.3390/cells14130987",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42497132",
+    "title": "Long noncoding RNA Gpr137b-ps mediates 15-PGDH-induced angiogenesis in brain microvasculature following tMCAO in mice.",
+    "pmid": "42497132",
+    "doi": "10.1371/journal.pone.0349591",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40397680",
+    "title": "Inhibiting 15-PGDH blocks blood-brain barrier deterioration and protects mice from Alzheimer's disease and traumatic brain injury.",
+    "pmid": "40397680",
+    "doi": "10.1073/pnas.2417224122",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42654074",
+    "title": "Artificial Intelligence- and Machine Learning-Assisted Structure-Based Virtual Screening of Compounds That Target 15PGDH.",
+    "pmid": "42654074",
+    "doi": "10.3390/pharmaceutics18080957",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "38904907",
+    "title": "Biocomputational screening of natural compounds targeting 15-hydroxyprostaglandin dehydrogenase to improve skeletal muscle during aging.",
+    "pmid": "38904907",
+    "doi": "10.1007/s11030-024-10825-9",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42528719",
+    "title": "The dual pathological roles and targeted therapy of PGE&lt;sub&gt;2&lt;/sub&gt;: from receptor signaling networks to disease microenvironment modulation.",
+    "pmid": "42528719",
+    "doi": "10.3389/fphar.2026.1810417",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41673410",
+    "title": "PGE2 Regulates Periodontal Ligament Repair after Tooth Replantation.",
+    "pmid": "41673410",
+    "doi": "10.1177/00220345251407594",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42676423",
+    "title": "Spatial-Bioenergetic-Immune Axis in Type 2 Diabetes Mellitus-Associated Sarcopenia: A Review from Pathogenesis to Targeted Reconstruction.",
+    "pmid": "42676423",
+    "doi": "10.2147/jir.s627857",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "39330516",
+    "title": "Investigating the Mechanisms of 15-PGDH Inhibitor SW033291 in Improving Type 2 Diabetes Mellitus: Insights from Metabolomics and Transcriptomics.",
+    "pmid": "39330516",
+    "doi": "10.3390/metabo14090509",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.64898/2026.02.26.708119",
+    "title": "15-PGDH Inhibition Overcomes Muscle Regenerative Deficit Seen With GLP1-Receptor Agonist–Induced Weight Loss",
+    "pmid": null,
+    "doi": "10.64898/2026.02.26.708119",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40568827",
+    "title": "Discovery of &lt;b&gt;HW201877&lt;/b&gt;: A Highly Potent and Orally Bioavailable Inhibitor of 15-Prostaglandin Dehydrogenase to Potentiate Tissue Repair and Regeneration.",
+    "pmid": "40568827",
+    "doi": "10.1021/acs.jmedchem.5c01361",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "37934242",
+    "title": "Inhibition of Prostaglandin-Degrading Enzyme 15-PGDH Mitigates Acute Murine Lung Allograft Rejection.",
+    "pmid": "37934242",
+    "doi": "10.1007/s00408-023-00651-5",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43097690",
+    "title": "Structural and energetic determinants of 15-PGDH small-molecule inhibition.",
+    "pmid": "43097690",
+    "doi": "10.1080/07391102.2026.2767035",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "38188604",
+    "title": "Inhibition of 15-hydroxyprostaglandin dehydrogenase protects neurons from ferroptosis in ischemic stroke.",
+    "pmid": "38188604",
+    "doi": "10.1002/mco2.452",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41515419",
+    "title": "15-Hydroxyprostaglandin Dehydrogenase Inhibitor Restores Endothelial Function Under Dihydrotestosterone-Induced Stress in Human Dermal Microvascular Endothelial Cells.",
+    "pmid": "41515419",
+    "doi": "10.3390/molecules31010123",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43027797",
+    "title": "Cancer-Associated Fibroblasts and Prostaglandin E&lt;sub&gt;2&lt;/sub&gt; Signaling in Gastric Cancer: Immunometabolic Mechanisms and Implications for Immunotherapy Resistance.",
+    "pmid": "43027797",
+    "doi": "10.3390/ijms27219544",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42375082",
+    "title": "Chronic Inflammation and Cancer Therapy: Molecular Mechanisms and Clinical Advances in Resolution Pharmacology.",
+    "pmid": "42375082",
+    "doi": "10.4062/biomolther.2026.018",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40864846",
+    "title": "Knowledge and Structure-Based Drug Design of 15-PGDH Inhibitors.",
+    "pmid": "40864846",
+    "doi": "10.1021/acs.jmedchem.5c01231",
+    "decision": "selected_for_focused_primary_review",
+    "reason": "Linked to a focused source record; reading coverage remains source-specific.",
+    "working_memory_admission": true
+  },
+  {
+    "record": "39217773",
+    "title": "Inhibition of 15-prostaglandin dehydrogenase attenuates acetaminophen-induced liver injury via suppression of apoptosis in liver endothelial cells.",
+    "pmid": "39217773",
+    "doi": "10.1016/j.plefa.2024.102640",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40479501",
+    "title": "PGE2 Ameliorates Aging-Aggravated Rotator Cuff Muscle Atrophy.",
+    "pmid": "40479501",
+    "doi": "10.2106/jbjs.24.00866",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "37285764",
+    "title": "15-Hydroxyprostaglandin dehydrogenase inhibitor SW033291 ameliorates hepatic abnormal lipid metabolism, ER stress, and inflammation through PGE<sub>2</sub>/EP4 in T2DM mice.",
+    "pmid": "37285764",
+    "doi": "10.1016/j.bioorg.2023.106646",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40587805",
+    "title": "15-PGDH inhibition preserves blood-brain barrier integrity and cognition.",
+    "pmid": "40587805",
+    "doi": "10.1073/pnas.2511399122",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41584512",
+    "title": "Prostaglandin E&lt;sub&gt;2&lt;/sub&gt; (PGE&lt;sub&gt;2&lt;/sub&gt;) in tissue regeneration: Its role and therapeutic strategies.",
+    "pmid": "41584512",
+    "doi": "10.17179/excli2025-9025",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "36982197",
+    "title": "The Enzyme 15-Hydroxyprostaglandin Dehydrogenase Inhibits a Shift to the Mesenchymal Pattern of Trophoblasts and Decidual Stromal Cells Accompanied by Prostaglandin Transporter in Preeclampsia.",
+    "pmid": "36982197",
+    "doi": "10.3390/ijms24065111",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42979426",
+    "title": "Functional peptide therapeutics for veterinary osteoarthritis: mechanisms, delivery systems, and translational priorities.",
+    "pmid": "42979426",
+    "doi": "10.3389/fvets.2026.1974160",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42714824",
+    "title": "Selective EP4 Receptor Antagonism for Osteoarthritis Pain: Emerging Evidence and Future Directions for KF-0210.",
+    "pmid": "42714824",
+    "doi": "10.1007/s40122-026-00888-x",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42985373",
+    "title": "Neural crosstalk between subchondral bone and synovium in osteoarthritis.",
+    "pmid": "42985373",
+    "doi": "10.3389/fmed.2026.1971392",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42942239",
+    "title": "Plant-Derived Polyphenols in Osteoarthritis: Mechanisms, Delivery Systems, and Therapeutic Synergy.",
+    "pmid": "42942239",
+    "doi": "10.3390/life16101653",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42978558",
+    "title": "Decanoic acid reduces extracellular prostaglandin accumulation, inhibits MRP4 transport, and enhances low-dose dexamethasone effects in IL-1β-stimulated human osteoarthritis synoviocytes.",
+    "pmid": "42978558",
+    "doi": "10.3389/fmed.2026.1876378",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42797014",
+    "title": "CHL Attenuates MIA-Induced Osteoarthritis by Regulating Inflammatory, Catabolic, and Anabolic Pathways Associated with Cartilage and Subchondral Bone Degeneration.",
+    "pmid": "42797014",
+    "doi": "10.3390/nu18183031",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42621662",
+    "title": "MicroRNAs as Key Regulators of Degeneration and Inflammation in Osteoarthritis: A Narrative Review.",
+    "pmid": "42621662",
+    "doi": "10.4103/sjmms.sjmms_1064_25",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42666486",
+    "title": "Stromal Vascular Fraction Gel for Osteoarthritis: Mechanisms and Therapeutic Benefits.",
+    "pmid": "42666486",
+    "doi": "10.1155/sci/8316087",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42278272",
+    "title": "Intra-Articular Cyclo(His-Pro) Attenuates Monosodium Iodoacetate-Induced Osteoarthritis by Suppressing COX-2/PGE&lt;sub&gt;2&lt;/sub&gt; Signaling and Cartilage Catabolism in Rats.",
+    "pmid": "42278272",
+    "doi": "10.3390/ijms27114742",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43149887",
+    "title": "Epigenetic Regulation of Inflammation in Osteoarthritis: Mechanisms, Network Crosstalk, and Therapeutic Implications.",
+    "pmid": "43149887",
+    "doi": "10.1007/s10753-026-02606-3",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42634759",
+    "title": "The Translational Biology of Temporomandibular Disorder Pain: Mechanisms, Biomarkers, and Therapeutic Perspectives.",
+    "pmid": "42634759",
+    "doi": "10.2147/jpr.s623281",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42387109",
+    "title": "Cryogel-based therapeutic platforms for disease modification in osteoarthritis.",
+    "pmid": "42387109",
+    "doi": "10.1038/s44385-026-00094-6",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42595748",
+    "title": "Skeletal interoception regulates joint homeostasis and PGE2-induced pain: implication of disease-modifying treatment.",
+    "pmid": "42595748",
+    "doi": "10.1038/s41413-026-00561-1",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "10.20944/preprints202612.0734.v1",
+    "title": "Current Technologies Transforming Mesenchymal Stromal Cell Therapeutics into Programmable Immunoregenerative Biologics",
+    "pmid": null,
+    "doi": "10.20944/preprints202612.0734.v1",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43115905",
+    "title": "Peptide-based strategies for osteoarticular disorders: Mechanisms, delivery systems, and translational perspectives.",
+    "pmid": "43115905",
+    "doi": "10.1016/j.reth.2026.101187",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43087987",
+    "title": "The Effects of Neurotransmitters in Chondrocytes and Cartilage Biology.",
+    "pmid": "43087987",
+    "doi": "10.3390/bioengineering13111262",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42860389",
+    "title": "Cartilage Extracellular Matrix Homeostasis in Knee Osteoarthritis: Pathomechanisms and Therapeutic Targeting.",
+    "pmid": "42860389",
+    "doi": "10.1111/jcmm.71384",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42738879",
+    "title": "Therapeutic Potential of Intra-Articular Delivery of Allogeneic Dedifferentiated Fat Cells in a Canine Monoiodoacetate-Induced Knee Osteoarthritis Model.",
+    "pmid": "42738879",
+    "doi": "10.3390/cells15171585",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42605158",
+    "title": "Adipose-derived mesenchymal stem cell injection into the KI10 acupoint mitigates cartilage damage in KOA rats through PGE2-mediated α7nAChR/NF-κB pathway.",
+    "pmid": "42605158",
+    "doi": "10.1002/ame2.70220",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41953843",
+    "title": "Mechanistic insights into cartilage-sensory nerve crosstalk in osteoarthritis progression.",
+    "pmid": "41953843",
+    "doi": "10.1016/j.jot.2026.101083",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "PMC13579360",
+    "title": "Neuroimmune crosstalk in osteoarthritis pain: from synovial inflammation to pain sensitization",
+    "pmid": null,
+    "doi": null,
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43075159",
+    "title": "From the bench to the bedside: mesenchymal stromal cells as immunoregulatory and regenerative therapies.",
+    "pmid": "43075159",
+    "doi": "10.3389/fcell.2026.1982125",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43028168",
+    "title": "Mesenchymal Stem/Stromal Cell-Derived Extracellular Vesicles for Immunomodulation in Osteoarthritis.",
+    "pmid": "43028168",
+    "doi": "10.3390/ijms27219922",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42797071",
+    "title": "The Anti-Osteoarthritis Effect of Medicinal and Edible Homologous Bioactive Components and Chinese Medicinal and Health Food Varieties.",
+    "pmid": "42797071",
+    "doi": "10.3390/nu18183088",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41815690",
+    "title": "Photobiomodulation Therapy Modulates Inflammatory and Cartilage Biomarkers in Patients with Knee Osteoarthritis: A Pilot Case Series.",
+    "pmid": "41815690",
+    "doi": "10.13107/jocr.2026.v16.i03.6980",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42220756",
+    "title": "Expert Opinion on Allogeneic Bone Marrow-Derived Mesenchymal Stem Cell (BMMSC) Therapy for Knee Osteoarthritis: Clinical Insights, Efficacy, and Safety.",
+    "pmid": "42220756",
+    "doi": "10.7759/cureus.107926",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42812426",
+    "title": "Functional and biochemical inflammatory responses to a 75 ng intra-articular recombinant equine interleukin-1β (reIL-1β) synovitis model.",
+    "pmid": "42812426",
+    "doi": "10.3389/fvets.2026.1874132",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42564392",
+    "title": "Exploring the intricate relationship between IL-1β and IL-18 in the context of osteoarthritis.",
+    "pmid": "42564392",
+    "doi": "10.3389/fimmu.2026.1870390",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43016948",
+    "title": "The cotyloid fossa fat pad as a hip-specific orthobiologic niche: lessons from the infrapatellar fat pad for mesenchymal stem/stromal cell and extracellular vesicle therapy in osteoarthritis.",
+    "pmid": "43016948",
+    "doi": "10.3389/fbioe.2026.1930127",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42196297",
+    "title": "Cellular Products with Anti-Inflammatory Properties for the Treatment of Cartilage Lesions.",
+    "pmid": "42196297",
+    "doi": "10.3390/ijms27104316",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42792240",
+    "title": "Redox-Regulating Propolis- and Honey-Containing Hydrogels in Osteoarthritis.",
+    "pmid": "42792240",
+    "doi": "10.3390/antiox15091202",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42570127",
+    "title": "Adipose-Joint Crosstalk in Obesity-Induced Osteoarthritis: Mechanisms, Biomarkers, and Translational Therapeutic Opportunities.",
+    "pmid": "42570127",
+    "doi": "10.1007/s11926-026-01229-9",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "40757049",
+    "title": "Dual Roles of Prostaglandin E2 (PGE2) in Bone Remodeling and Pain Management: Bridging the Gap in Osteoarthritis Research.",
+    "pmid": "40757049",
+    "doi": "10.1155/mi/8882429",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "41978162",
+    "title": "Curcuminoids Phospholipid Attenuates Osteoarthritis and Protects Cartilage in a Monosodium Iodoacetate-Induced Rat Model.",
+    "pmid": "41978162",
+    "doi": "10.3390/nu18071111",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "43022453",
+    "title": "Black phosphorus-based biomaterials for temporomandibular joint osteoarthritis: mechanistic rationale, therapeutic potential, and translational considerations.",
+    "pmid": "43022453",
+    "doi": "10.3389/fcell.2026.1992416",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "42653309",
+    "title": "The Role of Polydeoxyribonucleotide as a Biotherapy for Musculoskeletal Disorders.",
+    "pmid": "42653309",
+    "doi": "10.3390/ijms27167304",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  },
+  {
+    "record": "29898362",
+    "title": "In Situ Atomic-Level Tracking of Heterogeneous Nucleation in Nanocrystal Growth with an Isocyanide Molecular Probe.",
+    "pmid": "29898362",
+    "doi": "10.1021/jacs.8b04824",
+    "decision": "retrieved_not_admitted",
+    "reason": "Outside the bounded focused source set; no claim of independent abstract screening or irrelevance.",
+    "working_memory_admission": false
+  }
+]

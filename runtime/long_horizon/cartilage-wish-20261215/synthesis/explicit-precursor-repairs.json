@@ -1,0 +1,77 @@
+{
+  "repairs": [
+    {
+      "id": "r1_Ndimethylaminoethyl",
+      "provider_tool": "generate_routes_flash",
+      "route_id": "routes 4",
+      "original_step": {
+        "index": 1,
+        "product": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+        "product_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+        "precursors": [
+          "O=C(c1ccc2c(c1)OCCN2)c1ccc2c(c1)OCCN2",
+          "CN(C)CCn1nc2cc(Br)ccn2c1=O"
+        ],
+        "connected_to_root": true,
+        "heavy_element_deficit_from_listed_inputs": {
+          "F": 2
+        },
+        "scoped_graph_replays": [
+          {
+            "transform": "aryl_amine_coupling_graph",
+            "exact_product_recovered": false
+          }
+        ],
+        "invalid_enumerated_products": 0,
+        "exact_product_recovered": false
+      },
+      "corrected_precursors": [
+        "O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1",
+        "CN(C)CCn1nc2cc(Br)ccn2c1=O"
+      ],
+      "transform": "aryl_amine_coupling_graph",
+      "rationale": "Replace the fluorine-free bis-benzoxazine ketone with the difluoropiperidine amide benzoxazine NH fragment already used by correct route proposals.",
+      "exact_product_recovered": true,
+      "scope": "Corrects a specific molecular graph and proves scoped forward connectivity. Advanced-intermediate preparation, N/O chemoselectivity, conditions and yield still require laboratory verification."
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "provider_tool": "generate_routes_explorer",
+      "route_id": "routes 3",
+      "original_step": {
+        "index": 3,
+        "product": "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1",
+        "product_inchikey": "OERIKAXVDLNIBR-UHFFFAOYSA-N",
+        "precursors": [
+          "OCCCBr",
+          "CCOC(=O)c1ccc2c(c1)OCCN2c1cc[nH]c(=O)n1"
+        ],
+        "connected_to_root": true,
+        "heavy_element_deficit_from_listed_inputs": {
+          "C": 2,
+          "N": 1
+        },
+        "scoped_graph_replays": [
+          {
+            "transform": "heterocycle_N_alkylation_graph",
+            "exact_product_recovered": false
+          }
+        ],
+        "invalid_enumerated_products": 0,
+        "exact_product_recovered": false
+      },
+      "corrected_precursors": [
+        "OCCCBr",
+        "CCOC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1"
+      ],
+      "transform": "heterocycle_N_alkylation_graph",
+      "rationale": "Use the exact fused triazolopyridone NH advanced intermediate. The provider used a smaller monocyclic pyrimidinone graph; propyl bromide cannot add the missing fused-ring atoms.",
+      "exact_product_recovered": true,
+      "scope": "Corrects a specific molecular graph and proves scoped forward connectivity. Advanced-intermediate preparation, N/O chemoselectivity, conditions and yield still require laboratory verification."
+    }
+  ],
+  "repair_count": 2,
+  "all_exact_products_recovered": true,
+  "original_proposals_preserved": true,
+  "complete_laboratory_routes_verified": 0
+}

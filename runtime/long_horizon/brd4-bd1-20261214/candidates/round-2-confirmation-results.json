@@ -1,0 +1,62 @@
+[
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -6.813,
+    "core_rmsd_angstrom": 6.454851410944608,
+    "pyrrolidine_n_displacement_angstrom": 6.235538257407396
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.287,
+    "core_rmsd_angstrom": 3.6734738656252106,
+    "pyrrolidine_n_displacement_angstrom": 5.459068842632543
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -6.927,
+    "core_rmsd_angstrom": 6.155797452411906,
+    "pyrrolidine_n_displacement_angstrom": 1.7530911692052884
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.402,
+    "core_rmsd_angstrom": 1.9000319228009555,
+    "pyrrolidine_n_displacement_angstrom": 1.0085248377957445
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.617,
+    "core_rmsd_angstrom": 0.8853644988503554,
+    "pyrrolidine_n_displacement_angstrom": 0.5078166022522107
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.554,
+    "core_rmsd_angstrom": 1.9118635667764174,
+    "pyrrolidine_n_displacement_angstrom": 1.1884346553578187
+  }
+]

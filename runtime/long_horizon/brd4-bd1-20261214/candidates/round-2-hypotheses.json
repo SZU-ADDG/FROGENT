@@ -1,0 +1,28 @@
+{
+  "round": 2,
+  "authorship": "Main-agent medicinal-chemistry judgment using observed round-1 results; no additional model API call",
+  "trigger": "The hydroxymethyl and hydroxymethyl/para-aza designs retained high hERG model outputs; beta-CF2 increased cLogP and worsened the solubility model output. Test two distinct liability-reduction hypotheses within the original maximum of two refinement rounds.",
+  "recording_policy": "These structures and selection reasons were written before their round-2 docking or ADMET predictions.",
+  "designs": [
+    {
+      "id": "r2_hydroxymethyl_cyclopropylethyl",
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)C1CC1",
+      "parent_id": "gsk778_hydroxymethyl",
+      "edit": "Replace phenyl in the N-1-(1-phenylethyl) substituent with cyclopropyl while retaining the encoded stereocenter and parent pyrrolidine substituent.",
+      "expected_benefit": "Reduce molecular mass and aromatic hydrophobic surface; test whether the property predictor changes its hERG signal while retaining a compact hydrophobic substituent. No safety improvement is presumed.",
+      "failure_mode": "Loss of aromatic contacts may weaken BD1 binding; the new group can change the orientation of the N-1 alkyl group. The retained basic pyrrolidine may leave the liability unresolved.",
+      "falsification": "Matched BRD4 BD1/BD2 binding and hERG concentration-response measurements; discard the modification if binding loss exceeds the proposed project margin even when the property model improves.",
+      "synthesis_hypothesis": "Use the appropriately configured 1-cyclopropylethylamine in an upstream fused-core construction; the required advanced core and conditions remain unestablished."
+    },
+    {
+      "id": "r2_hydroxymethyl_oxolane",
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCOC4)cc3c2n1[C@H](C)c1ccccc1",
+      "parent_id": "gsk778_hydroxymethyl",
+      "edit": "Replace the saturated pyrrolidine ring nitrogen with oxygen while retaining the five-membered ring and encoded linker geometry.",
+      "expected_benefit": "Remove the basic secondary amine and test a distinct property mechanism. Treat ring oxygen versus native ring nitrogen displacement as a geometric comparison only.",
+      "failure_mode": "Loss of amine basicity and donor capability can disrupt the experimentally described water network and domain preference. A retained Asn anchor cannot establish preservation of selectivity.",
+      "falsification": "Matched BRD4 BD1/BD2 binding curves and hERG measurements, with GSK778 and the hydroxymethyl parent. Loss of domain preference rejects this replacement even if the model hERG output falls.",
+      "synthesis_hypothesis": "Install an appropriately configured oxolan-3-ylmethyl ether on the fused core; preparation of the advanced phenolic or halogenated core and protecting-group compatibility are not established."
+    }
+  ]
+}

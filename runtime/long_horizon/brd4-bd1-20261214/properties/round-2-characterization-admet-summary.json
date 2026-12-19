@@ -1,0 +1,38 @@
+[
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "inchikey": "FYMADBXFGICCSI-WBVHZDCISA-N",
+    "prediction": {
+      "AMES": 0.6009469389915466,
+      "CYP2D6_Veith": 0.2597211360931396,
+      "CYP3A4_Veith": 0.7749793052673339,
+      "DILI": 0.6459757328033447,
+      "PAMPA_NCATS": 0.8597310662269593,
+      "Pgp_Broccatelli": 0.8094864249229431,
+      "hERG": 0.9004066944122314,
+      "Caco2_Wang": -5.474509908972452,
+      "Clearance_Hepatocyte_AZ": -15.604971019280196,
+      "Clearance_Microsome_AZ": 14.383268424889412,
+      "PPBR_AZ": 83.35062345938572,
+      "Solubility_AqSolDB": -2.576783261299327
+    }
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "inchikey": "LRYYRNBTYIDPTD-QUCCMNQESA-N",
+    "prediction": {
+      "AMES": 0.4573488891124725,
+      "CYP2D6_Veith": 0.06809113211929799,
+      "CYP3A4_Veith": 0.7966109275817871,
+      "DILI": 0.8204486131668091,
+      "PAMPA_NCATS": 0.9293734312057496,
+      "Pgp_Broccatelli": 0.972972571849823,
+      "hERG": 0.9419151306152344,
+      "Caco2_Wang": -5.199893623096214,
+      "Clearance_Hepatocyte_AZ": 25.481543346634112,
+      "Clearance_Microsome_AZ": 52.52689116340849,
+      "PPBR_AZ": 99.26831868755127,
+      "Solubility_AqSolDB": -4.413641519640549
+    }
+  }
+]

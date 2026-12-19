@@ -1,0 +1,25 @@
+[
+  {
+    "id": "r2_Nmethylaminoethyl_neutral",
+    "smiles": "CNCCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "VJHCNAOSDWJZAW-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Neutral parent of an explicit protonated secondary-amine probe.",
+    "properties": {
+      "molecular_weight": 472.49600000000027,
+      "clogp": 2.1172,
+      "tpsa": 84.11000000000001,
+      "hbd": 1,
+      "hba": 6,
+      "rotatable_bonds": 5,
+      "formal_charge": 0,
+      "heavy_atoms": 34,
+      "fraction_csp3": 0.43478260869565216,
+      "sa_score": 3.065655002018576,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  }
+]

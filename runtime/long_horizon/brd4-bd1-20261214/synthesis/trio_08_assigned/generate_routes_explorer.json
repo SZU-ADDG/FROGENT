@@ -1,0 +1,22 @@
+{
+  "provider": "retrosynthesis",
+  "tool": "generate_routes_explorer",
+  "arguments": {
+    "target": "CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1",
+    "starting_material": null
+  },
+  "recorded_at": "2026-12-14T15:03:26.961792+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 4,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"routes 1\": \"`[\\\"'CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1'->'CC(C)COc1cn(-c2ccccc2)nc1C(=O)O.Cn1c(=O)ccc2ccc(N)cc21'\\\", \\\"'Cn1c(=O)ccc2ccc(N)cc21'->'Cn1c(=O)ccc2ccc([N+](=O)[O-])cc21'\\\", \\\"'Cn1c(=O)ccc2ccc([N+](=O)[O-])cc21'->'CI.O=c1ccc2ccc([N+](=O)[O-])cc2[nH]1'\\\"]`\",\n  \"routes 2\": \"`[\\\"'CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1'->'CC(C)COc1cn(-c2ccccc2)nc1C(=O)O.Cn1c(=O)ccc2ccc(N)cc21'\\\", \\\"'CC(C)COc1cn(-c2ccccc2)nc1C(=O)O'->'COC(=O)c1nn(-c2ccccc2)cc1OCC(C)C'\\\"]`\",\n  \"routes 3\": \"`[\\\"'CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1'->'CC(C)COc1cn(-c2ccccc2)nc1C(=O)O.Cn1c(=O)ccc2ccc(N)cc21'\\\", \\\"'CC(C)COc1cn(-c2ccccc2)nc1C(=O)O'->'COC(=O)c1nn(-c2ccccc2)cc1OCC(C)C'\\\", \\\"'COC(=O)c1nn(-c2ccccc2)cc1OCC(C)C'->'COC(=O)c1nn(-c2ccccc2)cc1O.CC(C)CI'\\\"]`\",\n  \"routes 4\": \"`[\\\"'CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1'->'CC(C)COc1cn(-c2ccccc2)nc1C(=O)O.Cn1c(=O)ccc2ccc(N)cc21'\\\", \\\"'Cn1c(=O)ccc2ccc(N)cc21'->'Cn1c(=O)ccc2ccc([N+](=O)[O-])cc21'\\\", \\\"'Cn1c(=O)ccc2ccc([N+](=O)[O-])cc21'->'O=c1ccc2cccnc2[nH]1.CI'\\\"]`\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

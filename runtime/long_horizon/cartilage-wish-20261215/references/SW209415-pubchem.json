@@ -1,0 +1,13 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 129281194,
+        "MolecularFormula": "C19H21N5OS3",
+        "SMILES": "CCCC[S@@](=O)C1=C(C2=C(S1)N=C(C=C2C3=CN=C(N3C)C)C4=NC=CS4)N",
+        "ConnectivitySMILES": "CCCCS(=O)C1=C(C2=C(S1)N=C(C=C2C3=CN=C(N3C)C)C4=NC=CS4)N",
+        "InChIKey": "LKPKDKDBZLBUIC-MUUNZHRXSA-N"
+      }
+    ]
+  }
+}

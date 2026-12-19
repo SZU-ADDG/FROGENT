@@ -1,0 +1,23 @@
+{
+  "provider": "fraggen",
+  "tool": "generate_smiles_from_fragments",
+  "arguments": {
+    "fragments": [
+      "*c1ccc([C@@H](C)n2c(COC)nc3cnc4cc(-c5c(C)noc5C)c(OC[C@H]5CCNC5)cc4c32)cc1"
+    ]
+  },
+  "recorded_at": "2026-12-14T10:30:43.318642+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Molecules generated successfully: `['COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1', 'COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C[NH3+])cc1', 'COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1', 'COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(CO)cc1', 'COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)N(C)C)cc1']`"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

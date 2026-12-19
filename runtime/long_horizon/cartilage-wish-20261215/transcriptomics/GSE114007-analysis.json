@@ -1,0 +1,1091 @@
+{
+  "method": "Exploratory OLS on log2(CPM+0.5), age/sex/platform adjusted, HC3 covariance; selected-gene BH, not a genome-wide DESeq/voom reanalysis.",
+  "design_columns": [
+    "intercept",
+    "oa",
+    "age_centered",
+    "female",
+    "platform_GPL18573"
+  ],
+  "design_rank": 5,
+  "condition_number": 72.93820322116163,
+  "samples": [
+    {
+      "sample": "Normal_Cart_10_8",
+      "gsm": "GSM3130538",
+      "oa": false,
+      "age": 44.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 6104108
+    },
+    {
+      "sample": "Normal_Cart_2_2",
+      "gsm": "GSM3130531",
+      "oa": false,
+      "age": 35.0,
+      "female": true,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 2169300
+    },
+    {
+      "sample": "Normal_Cart_3_3",
+      "gsm": "GSM3130532",
+      "oa": false,
+      "age": 57.0,
+      "female": true,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 4125969
+    },
+    {
+      "sample": "Normal_Cart_4_4",
+      "gsm": "GSM3130533",
+      "oa": false,
+      "age": 26.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 11129439
+    },
+    {
+      "sample": "Normal_Cart_5_5",
+      "gsm": "GSM3130534",
+      "oa": false,
+      "age": 18.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 5782391
+    },
+    {
+      "sample": "Normal_Cart_6_6",
+      "gsm": "GSM3130535",
+      "oa": false,
+      "age": 28.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 2798294
+    },
+    {
+      "sample": "Normal_Cart_7_3",
+      "gsm": "GSM3130536",
+      "oa": false,
+      "age": 20.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 5419666
+    },
+    {
+      "sample": "Normal_Cart_9_7",
+      "gsm": "GSM3130537",
+      "oa": false,
+      "age": 34.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 1,
+      "library_size": 6040357
+    },
+    {
+      "sample": "normal_01",
+      "gsm": "GSM3130549",
+      "oa": false,
+      "age": 61.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 6041945
+    },
+    {
+      "sample": "normal_02",
+      "gsm": "GSM3130550",
+      "oa": false,
+      "age": 31.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 4692382
+    },
+    {
+      "sample": "normal_03",
+      "gsm": "GSM3130551",
+      "oa": false,
+      "age": 39.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 6820574
+    },
+    {
+      "sample": "normal_04",
+      "gsm": "GSM3130552",
+      "oa": false,
+      "age": 52.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 5760863
+    },
+    {
+      "sample": "normal_05",
+      "gsm": "GSM3130553",
+      "oa": false,
+      "age": 34.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 5539665
+    },
+    {
+      "sample": "normal_06",
+      "gsm": "GSM3130554",
+      "oa": false,
+      "age": 27.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 6440035
+    },
+    {
+      "sample": "normal_07",
+      "gsm": "GSM3130555",
+      "oa": false,
+      "age": 33.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 7212794
+    },
+    {
+      "sample": "normal_08",
+      "gsm": "GSM3130556",
+      "oa": false,
+      "age": 56.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 7722903
+    },
+    {
+      "sample": "normal_09",
+      "gsm": "GSM3130557",
+      "oa": false,
+      "age": 18.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 7524651
+    },
+    {
+      "sample": "normal_10",
+      "gsm": "GSM3130558",
+      "oa": false,
+      "age": 46.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 1,
+      "library_size": 6628031
+    },
+    {
+      "sample": "OA_Cart_1_7",
+      "gsm": "GSM3130539",
+      "oa": true,
+      "age": 75.0,
+      "female": true,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 3892721
+    },
+    {
+      "sample": "OA_Cart_10_9",
+      "gsm": "GSM3130548",
+      "oa": true,
+      "age": 68.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 5644729
+    },
+    {
+      "sample": "OA_Cart_2_8",
+      "gsm": "GSM3130540",
+      "oa": true,
+      "age": 71.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 3571494
+    },
+    {
+      "sample": "OA_Cart_3_9",
+      "gsm": "GSM3130541",
+      "oa": true,
+      "age": 82.0,
+      "female": true,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 2427141
+    },
+    {
+      "sample": "OA_Cart_4_10",
+      "gsm": "GSM3130542",
+      "oa": true,
+      "age": 62.0,
+      "female": true,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 4136111
+    },
+    {
+      "sample": "OA_Cart_5_5",
+      "gsm": "GSM3130543",
+      "oa": true,
+      "age": 69.0,
+      "female": true,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 5398123
+    },
+    {
+      "sample": "OA_Cart_6_1",
+      "gsm": "GSM3130544",
+      "oa": true,
+      "age": 70.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 6345645
+    },
+    {
+      "sample": "OA_Cart_7_2",
+      "gsm": "GSM3130545",
+      "oa": true,
+      "age": 68.0,
+      "female": true,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 5175411
+    },
+    {
+      "sample": "OA_Cart_8_5",
+      "gsm": "GSM3130546",
+      "oa": true,
+      "age": 66.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 7379044
+    },
+    {
+      "sample": "OA_Cart_9_6",
+      "gsm": "GSM3130547",
+      "oa": true,
+      "age": 66.0,
+      "female": false,
+      "platform": "GPL11154",
+      "oa_grade": 4,
+      "library_size": 7218912
+    },
+    {
+      "sample": "OA_01",
+      "gsm": "GSM3130559",
+      "oa": true,
+      "age": 52.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 7131493
+    },
+    {
+      "sample": "OA_02",
+      "gsm": "GSM3130560",
+      "oa": true,
+      "age": 57.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 8189659
+    },
+    {
+      "sample": "OA_03",
+      "gsm": "GSM3130561",
+      "oa": true,
+      "age": 67.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 7796977
+    },
+    {
+      "sample": "OA_04",
+      "gsm": "GSM3130562",
+      "oa": true,
+      "age": 60.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 8300583
+    },
+    {
+      "sample": "OA_05",
+      "gsm": "GSM3130563",
+      "oa": true,
+      "age": 51.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 8961814
+    },
+    {
+      "sample": "OA_06",
+      "gsm": "GSM3130564",
+      "oa": true,
+      "age": 67.0,
+      "female": false,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 6601545
+    },
+    {
+      "sample": "OA_07",
+      "gsm": "GSM3130565",
+      "oa": true,
+      "age": 62.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 7242154
+    },
+    {
+      "sample": "OA_08",
+      "gsm": "GSM3130566",
+      "oa": true,
+      "age": 69.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 7659201
+    },
+    {
+      "sample": "OA_09",
+      "gsm": "GSM3130567",
+      "oa": true,
+      "age": 71.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 8325172
+    },
+    {
+      "sample": "OA_10",
+      "gsm": "GSM3130568",
+      "oa": true,
+      "age": 71.0,
+      "female": true,
+      "platform": "GPL18573",
+      "oa_grade": 4,
+      "library_size": 7301173
+    }
+  ],
+  "genes_in_raw_matrix": 23710,
+  "age_by_group": [
+    {
+      "oa": false,
+      "count": 18,
+      "mean": 36.6111111111,
+      "min": 18.0,
+      "max": 61.0
+    },
+    {
+      "oa": true,
+      "count": 20,
+      "mean": 66.2,
+      "min": 51.0,
+      "max": 82.0
+    }
+  ],
+  "platform_by_group": [
+    {
+      "platform": "GPL11154",
+      "False": 8,
+      "True": 10
+    },
+    {
+      "platform": "GPL18573",
+      "False": 10,
+      "True": 10
+    }
+  ],
+  "interpretation": "Cross-sectional end-stage tissue association; age imbalance and limited age overlap remain. No causal therapeutic direction is inferred from expression.",
+  "results": [
+    {
+      "gene": "HPGD",
+      "status": "analyzed",
+      "normal_mean_log2cpm": -0.43439153527342816,
+      "oa_mean_log2cpm": -0.3965712345036228,
+      "unadjusted_difference": 0.03782030076980536,
+      "adjusted_oa_difference": 0.712707083536545,
+      "adjusted_95ci": [
+        0.004929547708975024,
+        1.420484619364115
+      ],
+      "adjusted_p": 0.0484255603118061,
+      "pseudocount_1_adjusted_difference": 0.46227828053683023,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 1.1941989363877956,
+          "95ci": [
+            -0.7097562013457248,
+            3.0981540741213163
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 0.5264716087636327,
+          "95ci": [
+            -0.17007499483214317,
+            1.2230182123594087
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.13144080656061657
+    },
+    {
+      "gene": "GDF5",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 3.886168123490011,
+      "oa_mean_log2cpm": 4.898347917896974,
+      "unadjusted_difference": 1.0121797944069626,
+      "adjusted_oa_difference": 1.8230386506219083,
+      "adjusted_95ci": [
+        -0.14939980354648608,
+        3.7954771047903026
+      ],
+      "adjusted_p": 0.07006209044090168,
+      "pseudocount_1_adjusted_difference": 1.714722785577418,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 4.444227047140613,
+          "95ci": [
+            0.3228005109614127,
+            8.565653583319813
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 1.1988808524375278,
+          "95ci": [
+            -0.2622162483702757,
+            2.659977953245331
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.16639746479714151
+    },
+    {
+      "gene": "ALDH1A2",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 5.328687730094962,
+      "oa_mean_log2cpm": 6.4765408077855415,
+      "unadjusted_difference": 1.1478530776905798,
+      "adjusted_oa_difference": 0.2826718956254746,
+      "adjusted_95ci": [
+        -0.5807072605766987,
+        1.146051051827648
+      ],
+      "adjusted_p": 0.5210707494915121,
+      "pseudocount_1_adjusted_difference": 0.28426849015107597,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 0.15240730476807363,
+          "95ci": [
+            -3.6424674471290897,
+            3.947282056665237
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 0.3391279906524437,
+          "95ci": [
+            -0.3543802862272786,
+            1.0326362675321659
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.6293400869005958
+    },
+    {
+      "gene": "FGF18",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 3.097993192368362,
+      "oa_mean_log2cpm": 3.8717800342618913,
+      "unadjusted_difference": 0.7737868418935294,
+      "adjusted_oa_difference": 0.4438625219530841,
+      "adjusted_95ci": [
+        -0.8476665732521766,
+        1.7353916171583448
+      ],
+      "adjusted_p": 0.5005752259590693,
+      "pseudocount_1_adjusted_difference": 0.42279244578329467,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 0.38336332454391375,
+          "95ci": [
+            -0.8977027628412287,
+            1.6644294119290564
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 0.4185125599611533,
+          "95ci": [
+            -1.3475464908141015,
+            2.184571610736408
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.6293400869005958
+    },
+    {
+      "gene": "CLK2",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 4.779705540014537,
+      "oa_mean_log2cpm": 4.94134739655485,
+      "unadjusted_difference": 0.16164185654031282,
+      "adjusted_oa_difference": 0.12186237989229132,
+      "adjusted_95ci": [
+        -0.2445224686238729,
+        0.4882472284084555
+      ],
+      "adjusted_p": 0.5144664017447285,
+      "pseudocount_1_adjusted_difference": 0.12049069840184146,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 0.5337601594123769,
+          "95ci": [
+            -0.17293559290746896,
+            1.2404559117322227
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -0.06697717287729321,
+          "95ci": [
+            -0.42579122888254994,
+            0.2918368831279635
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.6293400869005958
+    },
+    {
+      "gene": "ADAMTS5",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 4.109934790171332,
+      "oa_mean_log2cpm": 5.906745014536875,
+      "unadjusted_difference": 1.7968102243655428,
+      "adjusted_oa_difference": 2.4609414311904136,
+      "adjusted_95ci": [
+        1.376881996578768,
+        3.5450008658020593
+      ],
+      "adjusted_p": 8.613176936568233e-06,
+      "pseudocount_1_adjusted_difference": 2.4071083083247578,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 1.7878204727608007,
+          "95ci": [
+            -2.9064414570827934,
+            6.482082402604394
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 2.5473422213367525,
+          "95ci": [
+            1.4536217975061188,
+            3.641062645167386
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 5.455012059826548e-05
+    },
+    {
+      "gene": "PTGS2",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 5.566270794725249,
+      "oa_mean_log2cpm": 3.7093469955846374,
+      "unadjusted_difference": -1.856923799140612,
+      "adjusted_oa_difference": -1.9035586711108652,
+      "adjusted_95ci": [
+        -2.7933493062094517,
+        -1.0137680360122787
+      ],
+      "adjusted_p": 2.7526992682863543e-05,
+      "pseudocount_1_adjusted_difference": -1.8598833618041979,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": -0.43091027734294407,
+          "95ci": [
+            -3.3582308795063778,
+            2.4964103248204896
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -2.219400648249053,
+          "95ci": [
+            -3.157879753321218,
+            -1.2809215431768874
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.00013075321524360183
+    },
+    {
+      "gene": "PTGER1",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 0.5785534393591658,
+      "oa_mean_log2cpm": 0.6819544080474962,
+      "unadjusted_difference": 0.10340096868833037,
+      "adjusted_oa_difference": 0.286692165763728,
+      "adjusted_95ci": [
+        -0.7470887719827082,
+        1.3204731035101642
+      ],
+      "adjusted_p": 0.5867547098121131,
+      "pseudocount_1_adjusted_difference": 0.12725748549487087,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": -1.3932788901287108,
+          "95ci": [
+            -2.994006824971736,
+            0.20744904471431425
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 0.95524423761069,
+          "95ci": [
+            -0.17378127411393085,
+            2.084269749335311
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.6557846756723616
+    },
+    {
+      "gene": "PTGER2",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 3.5520742307637097,
+      "oa_mean_log2cpm": 3.7946398274852613,
+      "unadjusted_difference": 0.24256559672155165,
+      "adjusted_oa_difference": 0.3793514139691141,
+      "adjusted_95ci": [
+        -0.8044938991153663,
+        1.5631967270535945
+      ],
+      "adjusted_p": 0.5299705994952386,
+      "pseudocount_1_adjusted_difference": 0.3562712301773522,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 2.2954825101157867,
+          "95ci": [
+            0.4230396535228773,
+            4.167925366708696
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -0.16773049271994733,
+          "95ci": [
+            -1.1204242442227113,
+            0.7849632587828165
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.6293400869005958
+    },
+    {
+      "gene": "PTGER3",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 1.2275291892881854,
+      "oa_mean_log2cpm": 3.26648323083102,
+      "unadjusted_difference": 2.0389540415428344,
+      "adjusted_oa_difference": 0.5429117539586206,
+      "adjusted_95ci": [
+        -0.8086694442762403,
+        1.8944929521934815
+      ],
+      "adjusted_p": 0.4311116359700433,
+      "pseudocount_1_adjusted_difference": 0.5165824506643264,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 2.4564263664466415,
+          "95ci": [
+            -0.7965393382117987,
+            5.709392071105082
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -0.15444957254594976,
+          "95ci": [
+            -2.0092372227780313,
+            1.7003380776861317
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.6293400869005958
+    },
+    {
+      "gene": "PTGER4",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 1.782272011843039,
+      "oa_mean_log2cpm": 2.515126473109329,
+      "unadjusted_difference": 0.73285446126629,
+      "adjusted_oa_difference": 1.1248697613454697,
+      "adjusted_95ci": [
+        -0.158434516622046,
+        2.4081740393129856
+      ],
+      "adjusted_p": 0.08579839621987352,
+      "pseudocount_1_adjusted_difference": 0.8950705002733494,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 3.1903957590076226,
+          "95ci": [
+            0.8170189107937533,
+            5.563772607221492
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 0.31845189023326,
+          "95ci": [
+            -0.42324921492183437,
+            1.0601529953883544
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.18112994757528855
+    },
+    {
+      "gene": "SOX9",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 9.899994628696328,
+      "oa_mean_log2cpm": 7.730828230592719,
+      "unadjusted_difference": -2.1691663981036093,
+      "adjusted_oa_difference": -2.065830763315073,
+      "adjusted_95ci": [
+        -2.8296453751322184,
+        -1.3020161514979276
+      ],
+      "adjusted_p": 1.1519269309911628e-07,
+      "pseudocount_1_adjusted_difference": -2.0624419287030347,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": -1.0904073691483207,
+          "95ci": [
+            -2.536423433666318,
+            0.35560869536967665
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -2.420781591872031,
+          "95ci": [
+            -3.223616639633583,
+            -1.6179465441104788
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 2.1886611688832094e-06
+    },
+    {
+      "gene": "ACAN",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 13.176821171537831,
+      "oa_mean_log2cpm": 13.159838969751519,
+      "unadjusted_difference": -0.0169822017863126,
+      "adjusted_oa_difference": -0.1357553468428272,
+      "adjusted_95ci": [
+        -0.6890268176869323,
+        0.4175161240012779
+      ],
+      "adjusted_p": 0.630578143265081,
+      "pseudocount_1_adjusted_difference": -0.13574955153705814,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": -0.10606421874046434,
+          "95ci": [
+            -3.186674980771733,
+            2.9745465432908045
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -0.2466960201979056,
+          "95ci": [
+            -0.5993084676347101,
+            0.10591642723889894
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.6656102623353634
+    },
+    {
+      "gene": "COL2A1",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 11.448069129396131,
+      "oa_mean_log2cpm": 14.131402633756718,
+      "unadjusted_difference": 2.6833335043605864,
+      "adjusted_oa_difference": 3.827756146679761,
+      "adjusted_95ci": [
+        0.9371253051813655,
+        6.718386988178157
+      ],
+      "adjusted_p": 0.009448841498204552,
+      "pseudocount_1_adjusted_difference": 3.82665463331424,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 6.98862245890178,
+          "95ci": [
+            3.437355949280487,
+            10.539888968523073
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 3.0829974500998865,
+          "95ci": [
+            0.18214961754227144,
+            5.9838452826575015
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.02992133141098108
+    },
+    {
+      "gene": "COL1A1",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 4.533945723405901,
+      "oa_mean_log2cpm": 9.558837526255328,
+      "unadjusted_difference": 5.024891802849427,
+      "adjusted_oa_difference": 5.725888599675082,
+      "adjusted_95ci": [
+        2.549503045500291,
+        8.902274153849874
+      ],
+      "adjusted_p": 0.0004106937884179938,
+      "pseudocount_1_adjusted_difference": 5.649603857176385,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 7.168233212103347,
+          "95ci": [
+            0.1347094133016089,
+            14.201757010905085
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 5.659157735756272,
+          "95ci": [
+            1.673039983892973,
+            9.645275487619571
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.0015606363959883766
+    },
+    {
+      "gene": "COL10A1",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 3.919765355397268,
+      "oa_mean_log2cpm": 5.4491872214076755,
+      "unadjusted_difference": 1.5294218660104075,
+      "adjusted_oa_difference": 0.23449964618731223,
+      "adjusted_95ci": [
+        -1.438343111096228,
+        1.9073424034708526
+      ],
+      "adjusted_p": 0.7835095483339034,
+      "pseudocount_1_adjusted_difference": 0.27950539071565433,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": -0.3271052373312062,
+          "95ci": [
+            -4.975805285443217,
+            4.321594810780805
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 0.4381549486362389,
+          "95ci": [
+            -2.020042456701146,
+            2.8963523539736236
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.7835095483339034
+    },
+    {
+      "gene": "RUNX2",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 3.182397445447823,
+      "oa_mean_log2cpm": 3.0433855077714926,
+      "unadjusted_difference": -0.13901193767633035,
+      "adjusted_oa_difference": -0.7655453217461227,
+      "adjusted_95ci": [
+        -1.9603618717664668,
+        0.4292712282742216
+      ],
+      "adjusted_p": 0.20919133392869338,
+      "pseudocount_1_adjusted_difference": -0.6928803830301163,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": -2.3847089907632824,
+          "95ci": [
+            -5.087511775419294,
+            0.3180937938927295
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -0.13577259260568963,
+          "95ci": [
+            -1.0272579022373924,
+            0.7557127170260133
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.36133048587683403
+    },
+    {
+      "gene": "MMP13",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 1.2803310212341859,
+      "oa_mean_log2cpm": 4.352023302078985,
+      "unadjusted_difference": 3.071692280844799,
+      "adjusted_oa_difference": 3.1840164868585665,
+      "adjusted_95ci": [
+        1.942650890187517,
+        4.425382083529616
+      ],
+      "adjusted_p": 4.977673872114828e-07,
+      "pseudocount_1_adjusted_difference": 2.999943075930434,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": 2.4762963400942066,
+          "95ci": [
+            0.3017023948120947,
+            4.6508902853763185
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": 3.733489600384134,
+          "95ci": [
+            2.447536521803234,
+            5.019442678965034
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 4.728790178509087e-06
+    },
+    {
+      "gene": "CDKN2A",
+      "status": "analyzed",
+      "normal_mean_log2cpm": 0.24763902989857206,
+      "oa_mean_log2cpm": 0.5332397373343196,
+      "unadjusted_difference": 0.28560070743574756,
+      "adjusted_oa_difference": -0.6770522436532509,
+      "adjusted_95ci": [
+        -1.5104904833491588,
+        0.15638599604265713
+      ],
+      "adjusted_p": 0.11134040714480394,
+      "pseudocount_1_adjusted_difference": -0.5213294077827493,
+      "within_platform": {
+        "GPL11154": {
+          "adjusted_difference": -1.8717965368578449,
+          "95ci": [
+            -4.762437421756062,
+            1.0188443480403724
+          ],
+          "normal_n": 8,
+          "oa_n": 10
+        },
+        "GPL18573": {
+          "adjusted_difference": -0.13567475307412047,
+          "95ci": [
+            -0.88886284025556,
+            0.617513334107319
+          ],
+          "normal_n": 10,
+          "oa_n": 10
+        }
+      },
+      "selected_gene_family_bh_q": 0.2115467735751275
+    }
+  ]
+}

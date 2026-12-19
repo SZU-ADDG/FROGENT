@@ -1,0 +1,37 @@
+[
+  {
+    "id": "trio_08_assigned",
+    "smiles": "CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "source": "Explicit follow-up hypothesis derived from a completed owned-task parent",
+    "properties": {
+      "input_smiles": "CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1",
+      "canonical_smiles": "CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1",
+      "molecular_weight": 416.48100000000017,
+      "exact_mass": 416.18484062799996,
+      "clogp": 4.011300000000003,
+      "tpsa": 78.15,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 4,
+      "rotatable_bonds": 6,
+      "fraction_csp3": 0.20833333333333334,
+      "aromatic_rings": 4,
+      "aliphatic_rings": 0,
+      "qed": 0.5151377094375491,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.16216216216216217,
+    "formal_charge": 0,
+    "heavy_atoms": 31,
+    "synthetic_accessibility_score": 2.390579752553448,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "trio_08",
+    "selection_reason": "Distinct carbonyl-rich heteroaromatic hypothesis with MW 416, cLogP 4.01 and TPSA 78.15, no detected alerts and no unresolved stereochemistry. Tests a larger alternative scaffold with two carbonyl recognition opportunities.",
+    "stereochemistry_provenance": "Fully specified achiral generator structure",
+    "source_parent_inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N"
+  }
+]

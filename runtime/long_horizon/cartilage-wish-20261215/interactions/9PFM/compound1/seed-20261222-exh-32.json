@@ -1,0 +1,153 @@
+{
+  "id": "compound1",
+  "pdb": "9PFM",
+  "seed": 20261222,
+  "exhaustiveness": 32,
+  "pose_rank": 1,
+  "interactions": [
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "ALA140",
+      "ligand_feature": "2043",
+      "distance": 3.88,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "VAL145",
+      "ligand_feature": "2044",
+      "distance": 3.34,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "PHE185",
+      "ligand_feature": "2031",
+      "distance": 3.57,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "ILE190",
+      "ligand_feature": "2041",
+      "distance": 3.05,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "ILE194",
+      "ligand_feature": "2037",
+      "distance": 3.77,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrogen_bond",
+      "protein_chain": "A",
+      "protein_residue": "SER138",
+      "ligand_feature": "2034",
+      "distance": 2.22,
+      "angle": 109.15
+    },
+    {
+      "interaction_type": "hydrogen_bond",
+      "protein_chain": "A",
+      "protein_residue": "PHE185",
+      "ligand_feature": "2029",
+      "distance": 3.25,
+      "angle": 114.0
+    }
+  ],
+  "catalytic_anchor_hbonds": [
+    "SER138"
+  ],
+  "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/2dba4d9c6ed648a693c0d24d7c491722/plip/selected-pose-with-native-NAD_report.xml",
+  "complex": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/2dba4d9c6ed648a693c0d24d7c491722/selected-pose-with-native-NAD.pdb",
+  "base_preparation": {
+    "complex_artifact": {
+      "id": "2dba4d9c6ed648a693c0d24d7c491722-complex",
+      "name": "selected-pose-complex.pdb",
+      "media_type": "chemical/x-pdb",
+      "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/2dba4d9c6ed648a693c0d24d7c491722/selected-pose-complex.pdb"
+    },
+    "output_directory": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/2dba4d9c6ed648a693c0d24d7c491722/plip",
+    "run_id": "2dba4d9c6ed648a693c0d24d7c491722",
+    "source_pose_artifact_id": "4e64b39f34bd4d458755248b6e01a3ee-pose-1",
+    "target_artifact_id": "9PFM-HPGD-chain-A",
+    "ligand_residue_identity": "LIG:Z:1",
+    "molecule_inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+    "pocket_artifact_id": "rcsb-pocket-9PFM-HPGD",
+    "resolved_pose_id": "4e64b39f34bd4d458755248b6e01a3ee-pose-1",
+    "resolved_pose_rank": 1,
+    "preparation_provenance": [
+      {
+        "tool": "rdkit-pdbqt-pose-reconstructor",
+        "version": "2026.03.3",
+        "source_artifacts": [
+          {
+            "id": "9PFM-HPGD-chain-A",
+            "name": "9PFM-chain-A.pdb",
+            "media_type": "chemical/x-pdb",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/9PFM-chain-A.pdb"
+          },
+          {
+            "id": "rcsb-pocket-9PFM-HPGD",
+            "name": "9PFM-HPGD.json",
+            "media_type": "application/json",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/pockets/9PFM/pockets/9PFM-HPGD.json"
+          },
+          {
+            "id": "4e64b39f34bd4d458755248b6e01a3ee-pose-1",
+            "name": "4e64b39f34bd4d458755248b6e01a3ee-pose-1.pdbqt",
+            "media_type": "chemical/x-pdbqt",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/vina/4e64b39f34bd4d458755248b6e01a3ee/4e64b39f34bd4d458755248b6e01a3ee-pose-1.pdbqt"
+          }
+        ],
+        "output_artifacts": [
+          {
+            "id": "2dba4d9c6ed648a693c0d24d7c491722-complex",
+            "name": "selected-pose-complex.pdb",
+            "media_type": "chemical/x-pdb",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/2dba4d9c6ed648a693c0d24d7c491722/selected-pose-complex.pdb"
+          }
+        ],
+        "command_argv": [
+          "assemble-selected-pose-complex"
+        ],
+        "operation": "dynamic_plip_complex",
+        "lossless": false,
+        "moved_record_count": 0,
+        "dropped_record_count": 175,
+        "details": [
+          "pose_id=4e64b39f34bd4d458755248b6e01a3ee-pose-1",
+          "pose_rank=1",
+          "molecule_inchikey=BSUIDNIGESUTFD-UHFFFAOYSA-N",
+          "pocket_artifact_id=rcsb-pocket-9PFM-HPGD",
+          "ligand_state_id=",
+          "receptor_state_id=",
+          "receptor_ph=",
+          "ligand_heavy_atoms=31",
+          "selected_chain=A",
+          "polymer_atom_records=1974",
+          "removed:configured_component:EDO:A:303=4",
+          "removed:configured_component:EDO:A:304=4",
+          "removed:configured_component:NAD:A:301=44",
+          "removed:reference_ligand:LIG:A:302=28",
+          "removed:waters=95"
+        ]
+      }
+    ]
+  },
+  "cofactor_context": {
+    "source": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/9PFM-chain-A.pdb",
+    "residue": "NAD:A:301",
+    "heavy_atoms": 44,
+    "coordinate_check": "exact at deposited PDB precision",
+    "sdf": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/NAD-native.sdf"
+  },
+  "scope": "PLIP geometric protein-ligand contacts include H-bond angular rules. Native NAD is retained in the input context; ligand-NAD proximity is measured independently in geometry outputs. No energy, potency or biological mechanism validation is inferred."
+}

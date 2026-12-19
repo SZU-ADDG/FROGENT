@@ -1,0 +1,8 @@
+{
+  "parent": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+  "source": "Dodda 2025 crystal structure and SAR, Fig2 and Table1, PDF pages3 and5 visually inspected.",
+  "hypothesis": "Preserve buried carbonyl/difluoropiperidine/benzoxazine anchor and change only the solvent-facing N-substituent.",
+  "selection_rule": "Require exact chemical identity and plausible native-core geometry; prioritize a matched neutral polar probe with an ionizable comparator. Docking scores cannot establish potency, cartilage penetration or a minimum injection interval.",
+  "novelty": "No patent or exhaustive prior-art search; no chemical novelty claim.",
+  "no_target_leakage": "Target arose from phenotype evidence; published chemistry is an explicit starting scaffold rather than independent novelty evidence."
+}

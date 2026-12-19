@@ -1,0 +1,9 @@
+{
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "artifact_id": "artifact-73fde5d1d62456e579bd",
+  "filename": "summary.json",
+  "byte_size": 118,
+  "sha256": "a78881d8c89e3166264b5f7d2cfb61283e043e1b71bc11a806270024f75daf22",
+  "local_path": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-73fde5d1d62456e579bd/summary.json",
+  "content_type": "application/json"
+}

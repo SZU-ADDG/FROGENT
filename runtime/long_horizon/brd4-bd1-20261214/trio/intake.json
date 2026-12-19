@@ -1,0 +1,14 @@
+{
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "requested_count": 10,
+  "returned_rows": 10,
+  "unique_inchikeys": 10,
+  "fully_assigned_stereochemistry": 7,
+  "initial_seed_rows": 16,
+  "unique_initial_seed_inchikeys": 15,
+  "returned_rows_matching_seed_connectivity": 0,
+  "novelty_scope": "Comparison against the owned task's observed initialization records only; global chemical novelty and experimental activity are not established.",
+  "source_csv": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-28e5e86e81c063f0b40b/generated_molecules.csv",
+  "remote_cpu_gpu_usage": "not_measured",
+  "remote_internal_tool_calls": "not_measured"
+}

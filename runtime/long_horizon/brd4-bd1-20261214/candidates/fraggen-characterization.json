@@ -1,0 +1,229 @@
+[
+  {
+    "id": "fraggen_01",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1",
+    "inchikey": "ODSPDZVYECJYSA-QUCCMNQESA-M",
+    "source": "Live FragGen para-growth-vector generation",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1",
+      "molecular_weight": 554.6270000000004,
+      "exact_mass": 554.24089270391,
+      "clogp": 3.963840000000003,
+      "tpsa": 127.36000000000001,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 9,
+      "rotatable_bonds": 9,
+      "fraction_csp3": 0.3548387096774194,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.2879123480498597,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.8292682926829268,
+    "formal_charge": -1,
+    "heavy_atoms": 41,
+    "synthetic_accessibility_score": 4.083354729163528,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "preserves_parent_graph_and_stereo": true,
+    "duplicate": false,
+    "round": "generator"
+  },
+  {
+    "id": "fraggen_02",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C[NH3+])cc1",
+    "inchikey": "WSRBDCQQKRJPRC-KNQAVFIVSA-O",
+    "source": "Live FragGen para-growth-vector generation",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C[NH3+])cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C[NH3+])cc1",
+      "molecular_weight": 541.6760000000004,
+      "exact_mass": 541.2921654640901,
+      "clogp": 4.342240000000003,
+      "tpsa": 114.87000000000002,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 9,
+      "fraction_csp3": 0.3870967741935484,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.2852255345067391,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.85,
+    "formal_charge": 1,
+    "heavy_atoms": 40,
+    "synthetic_accessibility_score": 4.151794106161056,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "preserves_parent_graph_and_stereo": true,
+    "duplicate": false,
+    "round": "generator"
+  },
+  {
+    "id": "fraggen_03",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1",
+    "inchikey": "YHJWQPAORPAHMK-QUCCMNQESA-N",
+    "source": "Live FragGen para-growth-vector generation",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1",
+      "molecular_weight": 554.6510000000004,
+      "exact_mass": 554.2641535680001,
+      "clogp": 4.699240000000003,
+      "tpsa": 130.32000000000002,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 8,
+      "rotatable_bonds": 9,
+      "fraction_csp3": 0.3548387096774194,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.2681867360172845,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.8192771084337349,
+    "formal_charge": 0,
+    "heavy_atoms": 41,
+    "synthetic_accessibility_score": 3.8577452617079064,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "preserves_parent_graph_and_stereo": true,
+    "duplicate": false,
+    "round": "generator"
+  },
+  {
+    "id": "fraggen_04",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(CO)cc1",
+    "inchikey": "NZFHIHIVKBYHLA-KNQAVFIVSA-N",
+    "source": "Live FragGen para-growth-vector generation",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(CO)cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(CO)cc1",
+      "molecular_weight": 541.6520000000004,
+      "exact_mass": 541.2689046,
+      "clogp": 5.092640000000006,
+      "tpsa": 107.46000000000002,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 8,
+      "rotatable_bonds": 9,
+      "fraction_csp3": 0.3870967741935484,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.2656884620788758,
+      "lipinski_violations": [
+        "molecular_weight>500",
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.85,
+    "formal_charge": 0,
+    "heavy_atoms": 40,
+    "synthetic_accessibility_score": 3.8533107616794497,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "preserves_parent_graph_and_stereo": true,
+    "duplicate": false,
+    "round": "generator"
+  },
+  {
+    "id": "fraggen_05",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)N(C)C)cc1",
+    "inchikey": "URIPYVNNQJLESU-IRLDBZIGSA-N",
+    "source": "Live FragGen para-growth-vector generation",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)onc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)N(C)C)cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(C(=O)N(C)C)cc1",
+      "molecular_weight": 582.7050000000003,
+      "exact_mass": 582.2954536960001,
+      "clogp": 5.302140000000006,
+      "tpsa": 107.54,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 8,
+      "rotatable_bonds": 9,
+      "fraction_csp3": 0.3939393939393939,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.24949598681219845,
+      "lipinski_violations": [
+        "molecular_weight>500",
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.8,
+    "formal_charge": 0,
+    "heavy_atoms": 43,
+    "synthetic_accessibility_score": 3.901615785843882,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "preserves_parent_graph_and_stereo": true,
+    "duplicate": false,
+    "round": "generator"
+  }
+]

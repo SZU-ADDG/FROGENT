@@ -1,73 +1,110 @@
-# FROGENT
+# FROGENT: An End-to-End Full-Process Drug Design Multi-Agent System
 
-FROGENT 是面向生物医学研究与药物设计的 Agent。它把模型的世界知识、药化经验和
-机制推理用于提出有区分度的方案，再用文献、数据库和科学工具校准身份、证据、风险
-与优先级。
+[![Web Platform](https://img.shields.io/badge/Web%20Platform-frogent.szuaddg.com-2ea44f)](https://frogent.szuaddg.com)
 
-## 核心能力
+**FROGENT** (**F**ull-p**ro**cess dru**g** d**e**sign multi-age**nt** system) is an open-source, training-free, model-agnostic multi-agent framework and publicly accessible web platform for computational drug discovery. Built around a typed **Global Context**, schema-gated evidence admission, and standardized **Model Context Protocol (MCP)** tool interfaces, FROGENT coordinates eight computational drug-discovery stages spanning open-ended target discovery, structured retrieval, small-molecule and peptide design, structural/ADMET evaluation, and multistep retrosynthesis planning.
 
-- 生物医学检索：Europe PMC、PubMed、OpenAlex、Unpaywall、ClinicalTrials.gov、
-  RCSB PDB、PubChem 和 OA 全文；
-- 定性科学判断：针对缺少可靠 discriminator 的问题生成并排序可执行假设；
-- memory：evidence admission、跨会话检索、checkpoint、resume 和 revocation；
-- 分子工具：RDKit identity、PubChem verification、ADMET-AI、Vina、Meeko、
-  PDB2PQR/PROPKA、Dimorphite-DL 和 PLIP；
-- MCP：标准 MCP providers 与只读 TrioWorkspace control plane；
-- Agent harness：统一 context、policy、tool budget、events、evidence gate 和恢复。
+- **Public Web Server:** [https://frogent.szuaddg.com](https://frogent.szuaddg.com)
+- **Repository:** [https://github.com/SZU-ADDG/FROGENT](https://github.com/SZU-ADDG/FROGENT)
 
-## 项目结构
+---
 
-| 路径 | 职责 |
+## Core Architecture & Capabilities
+
+FROGENT specializes four collaborating agents strictly at inference time via role contracts, typed input/output schemas, fail-closed admission gates, and MCP tool permissions (no task-specific parameter fine-tuning):
+
+- **Orchestrate Agent (`O`)**: Decomposes user goals into structured task graphs under standard operating procedures (SOPs), manages the project-scoped typed **Global Context**, enforces schema/provenance admission (retaining conflicts as contested, revoking only on versioned counter-evidence), and coordinates closed-loop refinement and human oversight.
+- **Retrieve Agent (`R`)**: Queries 10 biomedical literature, structured database, and web resources—PubMed/Europe PMC, bioRxiv, arXiv, UniProt, Open Targets, RCSB PDB, operational DrugBank, E-TSN, Enamine Building Blocks, and configured Tavily search—preserving persistent identifiers, quoted support, and preprint/peer-reviewed separation.
+- **Forge Agent (`F`)**: Executes 6 active generative and synthesis-planning providers—P2Rank (binding-site detection), SAFE (fragment-based editing), TargetDiff, DiffSBDD, and Pocket2Mol (3D structure-based generation), and DirectMultiStep (multistep retrosynthesis)—alongside RDKit and PLIP inspection utilities.
+- **Gauge Agent (`G`)**: Executes 9 active evaluation and structural-analysis providers—RDKit (deterministic physicochemical descriptors and chemical-identity checks), ADMET-AI (learned ADMET endpoints), QVina/Vina (small-molecule docking with native rigid-cofactor retention), rDock v24.03.192 via MCP (RNA–ligand docking), PLIP (typed non-covalent interaction profiling), ADCP and licensed MDockPeP2 (peptide docking), ESMFold and AlphaFold 3 (peptide/complex structure prediction), and sandboxed Python execution.
+- **Agent Harness & MCP Control Plane**: Unified context management, tool budgets, event logging, evidence gating, cross-session memory, checkpoint/resume, and read-only TrioWorkspace integration.
+
+---
+
+## Instrumented Long-Horizon Discovery Campaigns
+
+To demonstrate sustained multi-hour, multi-stage orchestration beyond unit benchmarks, this repository archives the protocols, execution/audit scripts, regression tests, reports, and curated artifacts for two fully instrumented prospective discovery campaigns (reported in Supplementary Section 3.3 and Supplementary Figures 2–4 of the manuscript; see [docs/case-studies/README.md](docs/case-studies/README.md)):
+
+| Campaign | Scope | Stages & Runtime | Logged Tool Events | Artifacts & Report |
+|---|---|---:|---|---|
+| **Campaign 1: Open-Ended Cartilage Regeneration** (`cartilage-wish-20261215`) | Unconstrained clinical wish for adult knee OA cartilage regeneration (target, modality, and ligand unspecified) → GEO transcriptomics re-analysis (GSE114007, GSE57218, GSE104782), $\text{NAD}^+$-retained HPGD docking calibration (PDB 9PFL/9PFM), 72 cartilage transport scenarios, and 45 graph-audited synthesis routes | 22 stages, 2.51 h (`9,035.8 s`) | 451 outer / 852 total tool-start events across 52 tool interfaces | [Case Index](docs/case-studies/README.md), [Report](docs/case-studies/cartilage-wish-20261215.md), [Protocol](evaluation/long_horizon/cartilage-wish.json), [Curated Artifacts](runtime/long_horizon/cartilage-wish-20261215/final/) |
+| **Campaign 2: Selective BRD4-BD1 Design** (`brd4-bd1-20261214`) | Selective BRD4-BD1 (PDB 6SWN/6SWQ) optimization vs. BD2 (PDB 6SWP/6SWO) → automatic docking-inference revocation after GSK046 and $(S)$/$(R)$-JQ1 calibration failures, 1,323 stereochemistry-verified poses, 288 physical-range-audited ADMET outputs, and 10 graph-repaired synthesis precursors across 78 routes | 18 stages, 5.53 h (`19,897.0 s`) | 1,574 outer tool-start events across 51 tool interfaces + 4,485 reconciled remote `qvina` backend calls | [Case Index](docs/case-studies/README.md), [Report](docs/case-studies/brd4-bd1-20261214.md), [Protocol](evaluation/long_horizon/brd4-bd1.json), [Curated Artifacts](runtime/long_horizon/brd4-bd1-20261214/final/) |
+
+---
+
+## Repository Structure
+
+| Path | Responsibility |
 |---|---|
-| `agent/` | Agent runtime，按 app、core、research、design、molecular、docking、llm、evaluation 分域 |
-| `skills/` | 面向研究任务的可执行 Skills |
-| `mcp/` | MCP server 与 TrioWorkspace adapter |
-| `app/` | Flask app、模板和静态资源 |
-| `evaluation/` | 当前 cases、52-case benchmark 与 scoring |
-| `tests/` | runtime、workflow、failure recovery 和架构回归 |
-| `docs/` | 当前架构、harness、检索、判断和评测说明 |
-| `scripts/` | app、评测、smoke test、全量检查和仓库审计入口 |
-| `runtime/` | 本地 venv、工具、数据库、缓存和 generated artifacts；仅 README 进入 Git |
+| `agent/` | Core agent runtime organized by `app`, `core`, `research`, `design`, `molecular`, `docking` (including rigid-cofactor retention), `llm`, and `evaluation` |
+| `skills/` | Executable research skills (including open-ended target discovery in `skills/discover-target/`) |
+| `mcp/` | Standardized MCP servers (`chemistry_mcp`, `structured_retrieval_mcp`) and TrioWorkspace control-plane adapters |
+| `app/` | Flask web application, HTML templates, static assets, and Markdown/PDF/OOXML Word report export |
+| `evaluation/` | Eight-task benchmark code, exposed case packs, qualitative judgment suites, and long-horizon campaign protocols (`evaluation/long_horizon/`) |
+| `scripts/` | Application launcher, regression check (`check.py`), repository audit (`audit_repository.py`), and long-horizon execution/audit scripts |
+| `tests/` | Unit, workflow, safety-contract, chemical-identity, rigid-cofactor, and failure-recovery regression tests |
+| `docs/` | Architecture, harness, retrieval, model policy, manuscript evidence ledger, and archived long-horizon case studies (`docs/case-studies/`) |
+| `runtime/` | Local environments, caches, and tool binaries (ignored by Git), alongside versioned curated benchmark (`runtime/evaluation/`) and long-horizon campaign (`runtime/long_horizon/`) audit artifacts |
 
-插件 manifest 位于仓库根目录的 `.codex-plugin/`、`.mcp.json` 和 `.app.json`。仓库
-导航直接对应 Agent 产品，无复制源码、历史评测代际或重构流水账。
+Plugin manifests reside at the repository root (`.codex-plugin/`, `.mcp.json`, and `.app.json`). Credentials, licensed third-party software, model weights, runtime databases, bulky raw third-party downloads, and user conversation data are excluded from this repository.
 
-## 运行
+---
 
-复制 `.env.example` 为本地 `.env` 并填写实际需要的配置。OpenAI API key 不是
-subagent worker 的运行条件；各外部 provider 只按自身要求配置凭据。
+## Installation & Quick Start
 
-首次安装同时准备 Python runtime 与 Word 导出依赖：
+FROGENT requires **Python 3.12+** (and **Node.js** for OOXML Word report export).
+
+1. **Clone the repository and install dependencies:**
+   ```bash
+   git clone https://github.com/SZU-ADDG/FROGENT.git
+   cd FROGENT
+   python3 -m pip install -r requirements.txt
+   npm ci --ignore-scripts
+   ```
+
+2. **Configure environment variables:**
+   Copy `.env.example` to a local `.env` file and populate only the API keys or endpoints required by the external providers you intend to call:
+   ```bash
+   cp .env.example .env
+   ```
+   *(An OpenAI API key is not required for local core/harness verification or non-OpenAI provider runs; configure only the credentials needed by your chosen providers.)*
+
+3. **Launch the local web platform:**
+   ```bash
+   python3 scripts/run_app.py
+   ```
+   The Flask web server exposes login, owner-scoped sessions and file attachments, Markdown/PDF/Word report export, 3D coordinate viewing, and SSE streaming backed by the `agent/` orchestration runtime.
+
+---
+
+## Verification & Reproducibility
+
+Run the credential-free regression suite, exact frozen evaluation replay, and repository boundary audit:
 
 ```bash
-python3 -m pip install -r requirements.txt
-npm ci --ignore-scripts
-```
-
-```bash
-runtime/app/venv/bin/python scripts/run_app.py
-```
-
-应用入口提供登录、会话、附件、Markdown/PDF/Word 报告导出和 SSE contract，Planner、Reader、
-Screener、Synthesizer、定性设计、ADMET 与 docking workflow 由 `agent/` 接管。
-
-## 验证
-
-```bash
-runtime/app/venv/bin/python scripts/check.py
+python3 scripts/check.py
 python3 scripts/audit_repository.py
 ```
 
-`scripts/check.py` 运行当前完整测试和 active research evaluation。仓库审计验证
-Agent-first 顶层结构、tracked runtime 边界、历史材料清理、文件体积和 symlink。
+- `scripts/check.py` verifies JavaScript syntax, executes the unit and workflow regression test suite under `tests/`, and replays the committed frozen evaluation manifest (`evaluation/cases/research-eval-v1.manifest.json`). Tests requiring optional local chemistry binaries (`rdkit`, `meeko`, `gemmi`, or local Vina) skip cleanly when those optional dependencies are absent.
+- `scripts/audit_repository.py` validates the top-level repository layout, tracked `runtime/` boundaries, 10 MiB per-file limit, module size cap (<=260 lines), and absence of symlinks or retired snapshot references.
 
-## 版本管理
+---
 
-- 功能和整理工作使用 `codex/*` 分支；
-- coherent capability block 独立提交；
-- 大范围重构先推送恢复检查点；
-- `runtime/` payload 保持本地，源码、配置、测试和必要质量证据进入 Git。
+## Documentation
 
-当前架构见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)，Agent harness 见
-[docs/HARNESS.md](docs/HARNESS.md)，模型角色与 benchmark 隔离规则见
-[docs/MODEL_POLICY.md](docs/MODEL_POLICY.md)。
+- System architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+- Agent harness & evidence admission: [docs/HARNESS.md](docs/HARNESS.md)
+- Literature intelligence & retrieval: [docs/LITERATURE_INTELLIGENCE.md](docs/LITERATURE_INTELLIGENCE.md)
+- Qualitative scientific judgment: [docs/QUALITATIVE_JUDGMENT.md](docs/QUALITATIVE_JUDGMENT.md)
+- Model roles & benchmark isolation policy: [docs/MODEL_POLICY.md](docs/MODEL_POLICY.md)
+- Evaluation protocols: [docs/EVALUATION.md](docs/EVALUATION.md)
+- Instrumented long-horizon discovery campaigns: [docs/case-studies/README.md](docs/case-studies/README.md)
+
+---
+
+## Version Control Guidelines
+
+- Develop new features and maintenance updates on dedicated feature branches;
+- Keep coherent capability blocks as atomic commits;
+- Keep local environments, caches, credentials, and raw third-party downloads outside Git; track only source code, configuration templates, tests, documentation, and curated reproducible evidence ledgers.

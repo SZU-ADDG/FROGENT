@@ -1,0 +1,684 @@
+{
+  "case_id": "cartilage-wish-20261215",
+  "review_type": "临床反证与转化证据审阅",
+  "scope": {
+    "in_scope": [
+      "sprifermin/FGF18 的 FORWARD 二年和五年临床结构、症状与停药后持久性",
+      "lorecivivint 的 II 期、III 期及 OA-07 延伸研究",
+      "UBX0101 与 GLPG1972/ADAMTS5 的阴性临床先例",
+      "15-PGDH/PGDHi 的人体临床状态、患者组织与动物转化边界",
+      "指定关节尺度运输评论，以及蛋白、小分子和软骨基质转运的适用限制"
+    ],
+    "out_of_scope": [
+      "遗传学及 HPGD 主机制评审",
+      "RNA-seq 审阅",
+      "主化学优化或药物化学设计",
+      "临床疗效以外的靶点排序总论"
+    ],
+    "source_cutoff_date": "2026-12-15",
+    "evidence_record_count": 10,
+    "record_count_definition": "10 个按决策问题归组的证据记录；同一临床项目的注册记录与论文并列保存，记录内来源数不计作额外记录。",
+    "source_count_scope": {
+      "decision_relevant_source_clusters": 10,
+      "counting_rule": "一条 record 对应一个决策相关 source cluster；同一试验的原始论文、官方 ClinicalTrials.gov 注册/结果并列链接，只计一个 cluster。E02 将 lorcivivint 的 Phase I、IIa、IIb 临床证据作为一个早期临床项目簇；E09 将 HPGD/PGDHi 转化文献及 MF-300 临床状态作为一个跨物种转化簇。",
+      "deduplication": "PMC13091429 只在 E09 的 source_links 引用一次；E10 聚焦 avidin 直接运输研究，并交叉指向 E09，不重复建立同一评论的引文。",
+      "distinction": "record/cluster 数不是 DOI、PMID 或 URL 数；支持材料可在一个 cluster 内并列。"
+    }
+  },
+  "execution": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "review_started_utc": "2026-12-15T04:56:25Z",
+    "review_ended_utc": "2026-12-15T05:53:18Z",
+    "tool_call_count": 69,
+    "tool_call_count_scope": "2026-12-15T05:53:18Z 的线程日志快照：webSearch 28 + commandExecution 31 + mcpToolCall 10。排除 parent steering 的 functionCallOutput、reasoning/commentary，以及快照后的纯 metadata/JSON 最终校验步骤；按日志事件计数，不推测隐藏 wrapper 次数。",
+    "artifact_write_method": "apply_patch",
+    "target_paths": [
+      "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/reviews/translation-evidence.json",
+      "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/reviews/translation-evidence.md"
+    ],
+    "containment_check": {
+      "resolved_review_directory": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/reviews",
+      "allowed_root": "/Users/dongxu/projects/FROGENT",
+      "existing_target_state": "两个目标文件在写入前均不存在；reviews 目录规范化路径严格位于 allowed_root 内。"
+    }
+  },
+  "decision": {
+    "evidence_grade": "成人膝 OA 尚无本审阅中临床方案证明耐久、可承重的透明软骨基质再生。",
+    "best_human_structural_signal": "Sprifermin 的 qMRI 总股胫软骨厚度差在停药数年后仍可测得；总体 WOMAC 疼痛未显示临床获益，且研究未测组织组成、组织学、整合或力学承重。",
+    "negative_clinical_counterevidence": "Lorecivivint 的 OA-10、OA-11 和 NCT05603754 均未达到主要疼痛终点；UBX0101 未达到主要疼痛终点；GLPG1972 未达到主要结构终点或症状次要终点。",
+    "human_cartilage_pk": "本审阅没有找到 sprifermin、lorecivivint 或 MF-300 在人体关节软骨内的空间浓度/深度暴露数据。MF-300 的健康志愿者系统 PK/PD 不等于人体关节或软骨 PK。",
+    "pain_structure_separation": "结构影像、放射线 JSW、组织组成/组织学/力学和患者疼痛/功能属于不同终点；本组试验中出现厚度结构信号但总体疼痛不分离，也有多个止痛主要终点失败。"
+  },
+  "records": [
+    {
+      "record_id": "E01_FORWARD_sprifermin",
+      "record_title": "Effect of Intra-Articular Sprifermin vs Placebo on Femorotibial Joint Cartilage Thickness in Patients With Osteoarthritis: The FORWARD Randomized Clinical Trial",
+      "program": "FORWARD / sprifermin / recombinant FGF18",
+      "source_links": [
+        {
+          "source_type": "原始随机临床论文，二年主要分析",
+          "exact_title": "Effect of Intra-Articular Sprifermin vs Placebo on Femorotibial Joint Cartilage Thickness in Patients With Osteoarthritis: The FORWARD Randomized Clinical Trial",
+          "doi": "10.1001/jama.2019.14735",
+          "pmid": "31593273",
+          "pmcid": "PMC6784851",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2752470",
+          "additional_urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/31593273/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6784851/"
+          ]
+        },
+        {
+          "source_type": "原始随机临床研究五年随访",
+          "exact_title": "Long-term structural and symptomatic effects of intra-articular sprifermin in patients with knee osteoarthritis: 5-year results from the FORWARD study",
+          "doi": "10.1136/annrheumdis-2020-219181",
+          "pmid": "33962962",
+          "pmcid": "PMC8292562",
+          "url": "https://ard.bmj.com/content/80/8/1062",
+          "additional_urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/33962962/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292562/"
+          ]
+        }
+      ],
+      "clinical_trial": {
+        "registry_title": "FGF-18 Osteoarthritis Randomized Trial With Administration of Repeated Doses (FORWARD)",
+        "phase": "Phase IIb",
+        "nct": "NCT01919164",
+        "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT01919164",
+        "status_as_of_cutoff": "COMPLETED",
+        "last_update_posted": "2020-07-13",
+        "registry_date_note": "状态与更新日期对应 ClinicalTrials.gov 注册记录；官方链接为规范来源。"
+      },
+      "population_and_stage": {
+        "sample_size": "549 randomized; 474 completed year 2; 378 (69%) completed year 5",
+        "age": "40–85 years",
+        "disease_stage": "有症状、影像学膝 OA，Kellgren–Lawrence grade 2–3；主要症状膝",
+        "translation_scope": "保留软骨的轻至中度放射学 OA；不能外推至 KL4/终末期。"
+      },
+      "regimen": "30 或 100 μg IA；每疗程为连续 3 周各注射一次，疗程按 q6mo 或 q12mo 排程，治疗期 18 个月；随后无继续给药的长期随访。"
+      ,
+      "endpoints": {
+        "primary": "2 年 qMRI 总股胫关节软骨厚度变化。",
+        "secondary": "WOMAC 疼痛/功能、影像学及安全性；五年结构和症状是预设长期随访分析，部分风险亚组分析为 post hoc。"
+      },
+      "quantitative_results": [
+        "2 年时 100 μg q6mo 相对 placebo 厚度差 +0.05 mm（95% CI 0.03–0.07）；100 μg q12mo +0.04 mm（0.02–0.06）。",
+        "30 μg q6mo +0.02 mm（−0.01 至 0.04），30 μg q12mo +0.01 mm（−0.01 至 0.03）；两组未达显著结构差异。",
+        "五年时 100 μg q6mo 相对 placebo 的总股胫厚度差 +0.05 mm（95% CI 0.00–0.10，p=0.015）；结构剂量反应趋势 p<0.001。五年时最后治疗距今约 3.5 年（q6mo）或 4 年（q12mo）。",
+        "五年总体 WOMAC 疼痛未显示组间获益；各组相对基线疼痛约改善 50%。进展风险亚组 n=161 在五年时 100 μg q6mo 相对 placebo 差 −10.08（95% CI −25.68 至 5.53），CI 跨零，未证实止痛。"
+      ],
+      "outcome_read": {
+        "positive": "较高剂量产生小幅 qMRI 厚度差，停药数年后仍可测得，属于持久结构影像药效学信号。",
+        "failed_or_unproven": "没有总体患者可感知止痛证据；没有证明透明软骨组成、细胞/基质质量、软骨下骨整合、机械模量、承重或延迟关节置换。",
+        "safety": "五年随访中 96–98% sprifermin 组与 98% placebo 组报告至少一项不良事件；多数为轻/中度且研究者认为与治疗无关，事件相关退出 <10%。"
+      },
+      "pk_and_transport": "研究/注册材料未给出人体软骨内浓度、表层到深层浓度梯度或治疗后软骨停留时间。停药后 qMRI 差异保持不能解释为蛋白仍留在关节数年。",
+      "evidence_type_and_coverage": "已读二年随机论文和五年同行评议随访摘要/全文信息；人体随机临床证据。qMRI 是厚度成像，不是组织学/组成或机械测试。"
+    },
+    {
+      "record_id": "E02_lorecivivint_phase_II",
+      "record_title": "Lorecivivint Phase IIa and Phase IIb randomized trials",
+      "program": "Lorecivivint / SM04690 / IA small molecule; CLK/DYRK and Wnt modulator",
+      "source_links": [
+        {
+          "source_type": "Phase I 原始随机临床论文；用于早期剂量/PK/安全背景",
+          "exact_title": "A novel Wnt pathway inhibitor, SM04690, for the treatment of moderate to severe osteoarthritis of the knee: results of a 24-week, randomized, controlled, phase 1 study",
+          "doi": "10.1016/j.joca.2017.07.006",
+          "pmid": "28711582",
+          "pmcid": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28711582/",
+          "additional_urls": []
+        },
+        {
+          "source_type": "Phase IIa 原始随机临床论文",
+          "exact_title": "Lorecivivint, a Novel Intraarticular CDC-like Kinase 2 and Dual-Specificity Tyrosine Phosphorylation-Regulated Kinase 1A Inhibitor and Wnt Pathway Modulator for the Treatment of Knee Osteoarthritis: A Phase II Randomized Trial",
+          "doi": "10.1002/art.41315",
+          "pmid": "32432388",
+          "pmcid": "PMC7589351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32432388/",
+          "additional_urls": [
+            "https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/art.41315"
+          ]
+        },
+        {
+          "source_type": "Phase IIb 原始随机临床论文",
+          "exact_title": "A Phase 2b randomized trial of lorecivivint, a novel intra-articular CLK2/DYRK1A inhibitor and Wnt pathway modulator for knee osteoarthritis",
+          "doi": "10.1016/j.joca.2021.02.004",
+          "pmid": "33588087",
+          "pmcid": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33588087/",
+          "additional_urls": [
+            "https://www.oarsijournal.com/article/S1063-4584%2821%2900040-6/fulltext"
+          ]
+        }
+      ],
+      "clinical_trials": [
+        {
+          "trial_title": "A Phase 1, Placebo-Controlled, Double-Blind, Dose-Escalation Study Evaluating the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of SM04690 Injected in the Target Knee Joint of Moderately to Severely Symptomatic Osteoarthritis Subjects",
+          "nct": "NCT02095548",
+          "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT02095548",
+          "status_as_of_cutoff": "COMPLETED",
+          "last_update_posted": "2015-12-10",
+          "phase": "Phase I",
+          "enrollment": 61,
+          "stage_note": "该编号是 Phase I，不是 Phase IIa；Phase IIa 对应 NCT02536833。"
+        },
+        {
+          "trial_title": "Phase IIa single-dose dose-ranging study",
+          "nct": "NCT02536833",
+          "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT02536833",
+          "status_as_of_cutoff": "COMPLETED",
+          "last_update_posted": "2021-03-17",
+          "phase": "Phase IIa",
+          "enrollment": 455
+        },
+        {
+          "trial_title": "Phase IIb single-dose dose-ranging study",
+          "nct": "NCT03122860",
+          "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT03122860",
+          "status_as_of_cutoff": "COMPLETED",
+          "last_update_posted": "2021-06-11",
+          "phase": "Phase IIb",
+          "enrollment": 700
+        }
+      ],
+      "population_and_stage": "Phase I: 61 名 50–75 岁中重度症状膝 OA 患者，K-L grade 2–3，剂量递增随访 24 周。Phase IIa: 455 名中重度症状膝 OA 患者，单次 IA 给药，随访 52 周。Phase IIb: 700 随机（695 接受治疗），中重度症状膝 OA，随访 24 周；未将不同试验中的症状亚群当作总体人群疗效。",
+      "regimens": [
+        "Phase I NCT02095548：单次 0.03、0.07 或 0.23 mg IA dose escalation；注册状态 Completed，last update 2015-12-10。",
+        "Phase IIa：单次 0.03、0.07 或 0.23 mg IA。",
+        "Phase IIb：单次 0.03、0.07、0.15 或 0.23 mg IA，另有 placebo 与 dry-needle sham。"
+      ],
+      "endpoints": {
+        "phase_I": "安全性、耐受性、血浆药代及药效学；属于早期临床，不测人体软骨深层浓度。",
+        "phase_IIa_primary": "WOMAC 疼痛，Week 13。",
+        "phase_IIa_secondary": "WOMAC 功能、放射学 medial JSW 至 Week 52。",
+        "phase_IIb_primary": "Week 24 临床 PROs（Pain NRS、WOMAC 疼痛/功能）；结构/JSW 为次要终点。"
+      },
+      "quantitative_results": [
+        "Phase IIa Week 13 WOMAC 疼痛（0–100）基线变化：0.03 mg −23.3±2.2，0.07 mg −23.5±2.1，0.23 mg −21.3±2.2，placebo −22.1±2.1；所有剂量对 placebo p>0.05，主要终点失败。",
+        "Phase IIa 预设单侧症状及 post hoc 单侧且无广泛痛亚组中，0.07 mg 在 Week 52 WOMAC 疼痛差分别 −8.73（95% CI −17.44 至 −0.03，p=0.049）及 −11.21（−20.99 至 −1.43，p=0.025）；功能差 −10.26（−19.82 至 −0.69，p=0.036）及 −13.38（−24.33 至 −2.43，p=0.017）。这些为亚组结果，且症状变化发生在所有组。",
+        "Phase IIa 总体 medial JSW 没有显著组间差异；亚组 0.07 mg 的 JSW 分析为探索结果，不能替代软骨组成或厚度。",
+        "Phase IIb Pain NRS 相对 placebo 差：0.07 mg 在 Week 12 −0.96（95% CI −1.54 至 −0.37，p=0.001），Week 24 −0.70（−1.34 至 −0.06，p=0.031）；0.23 mg 在 Week 12 −0.78（−1.39 至 −0.17，p=0.012），Week 24 −0.82（−1.51 至 −0.12，p=0.022）。",
+        "Phase IIb 未显示总体 medial JSW 的治疗差异。"
+      ],
+      "safety": "论文报告总体耐受良好；本记录重点为效应异质性与 Phase II 到 Phase III 未复制，不将 phase II 信号视为确认疗效。",
+      "pk_and_transport": "两项人体试验没有公布软骨内的药物浓度、深层组织分布或 joint residence-time PK。单次 IA 给药持续数月至年的临床评分/亚组信号不能直接证明药物在软骨中长期滞留。",
+      "evidence_type_and_coverage": "已读两项同行评议原始随机论文，并将各自 ClinicalTrials.gov 注册记录分开链接；结果包含总体主要终点与亚组结果。"
+    },
+    {
+      "record_id": "E03_lorecivivint_OA10",
+      "record_title": "A Phase 3, 28-week, multicentre, randomised, double-blind, placebo-controlled trial (OA-10) to evaluate the efficacy and safety of a single injection of lorecivivint in the target knee joint of moderately to severely symptomatic osteoarthritis patients",
+      "program": "Lorecivivint OA-10 / STRIDES-1",
+      "source_links": [
+        {
+          "source_type": "Phase III 原始临床论文",
+          "exact_title": "A Phase 3, 28-week, multicentre, randomised, double-blind, placebo-controlled trial (OA-10) to evaluate the efficacy and safety of a single injection of lorecivivint in the target knee joint of moderately to severely symptomatic osteoarthritis patients",
+          "doi": "10.55563/clinexprheumatol/gskbin",
+          "pmid": "39808288",
+          "pmcid": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39808288/",
+          "additional_urls": [
+            "https://www.clinexprheumatol.org/article.asp?a=20993"
+          ]
+        }
+      ],
+      "clinical_trial": {
+        "nct": "NCT04385303",
+        "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT04385303",
+        "status_as_of_cutoff": "COMPLETED",
+        "last_update_posted": "2026-02-04",
+        "phase": "Phase III",
+        "enrollment": 498
+      },
+      "population_and_stage": "498 名有中重度症状的膝 OA 患者；Kellgren–Lawrence grade 2–3，目标膝疼痛 NRS 4–8。28 周单次注射研究。",
+      "regimen": "单次 0.07 mg IA lorecivivint。",
+      "endpoints": {
+        "primary": "Week 12 weekly average of daily Pain NRS。",
+        "secondary": "其他疼痛、功能、患者总体评价及安全性；未以深层软骨 PK 或承重修复为临床终点。"
+      },
+      "quantitative_results": [
+        "Week 12 Pain NRS 基线变化：lorecivivint −2.22（SE 0.14），vehicle −2.15（SE 0.14），组间差约 −0.07，主要终点未显著。",
+        "原论文未报告支持其他次要疗效终点的显著组间差异；不同 K-L 亚组的事后结果不构成确认性疗效。"
+      ],
+      "safety": "论文报告总体安全性与 vehicle 相近；短期单次给药数据不能证明长期局部或系统风险为零。",
+      "pk_and_transport": "无人体软骨浓度或空间 PK。",
+      "evidence_type_and_coverage": "同行评议 Phase III 原始论文 + ClinicalTrials.gov 官方记录及注册结果。"
+    },
+    {
+      "record_id": "E04_lorecivivint_OA11",
+      "record_title": "A Phase 3, 56-week, multicentre, randomised, double-blind, placebo-controlled trial (OA-11) to evaluate the efficacy and safety of a single injection of lorecivivint in the target knee joint of moderately to severely symptomatic osteoarthritis patients",
+      "program": "Lorecivivint OA-11 / STRIDES-Xray",
+      "source_links": [
+        {
+          "source_type": "Phase III 原始临床论文",
+          "exact_title": "A Phase 3, 56-week, multicentre, randomised, double-blind, placebo-controlled trial (OA-11) to evaluate the efficacy and safety of a single injection of lorecivivint in the target knee joint of moderately to severely symptomatic osteoarthritis patients",
+          "doi": "10.55563/clinexprheumatol/hjt118",
+          "pmid": "39808286",
+          "pmcid": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39808286/",
+          "additional_urls": [
+            "https://www.clinexprheumatol.org/article.asp?a=21007"
+          ]
+        }
+      ],
+      "clinical_trial": {
+        "nct": "NCT03928184",
+        "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT03928184",
+        "status_as_of_cutoff": "COMPLETED",
+        "last_update_posted": "2026-02-13",
+        "phase": "Phase III",
+        "registry_enrollment": 501,
+        "publication_randomized": 513,
+        "enrollment_note": "论文报告 513 随机；注册记录显示 enrollment 501。保留两种来源各自数字，不合并成单一无来源样本数。"
+      },
+      "population_and_stage": "moderately/severely symptomatic knee OA，K-L grade 2–3；基线 medial JSW 1.5–4.0 mm。论文随机 n=513；ClinicalTrials.gov enrollment 字段为 501。",
+      "regimen": "单次 0.07 mg IA lorecivivint；随访 56 周。",
+      "endpoints": {
+        "primary": "Week 12 weekly average of daily Pain NRS。",
+        "secondary": "WOMAC、患者总体评价、放射学 medial JSW 到 Week 52，以及安全性。"
+      },
+      "quantitative_results": [
+        "Week 12 Pain NRS：lorecivivint −2.24±0.13，placebo −2.49±0.13；组间估计 p=0.185，95% CI −0.12 至 0.62（对比方向为 placebo 减 lorecivivint）；主要终点失败。",
+        "论文报告其他临床终点无明确组间差异；Week 52 两组均未出现具有临床意义的 medial JSW 下降，不能将两组稳定称作药物结构获益。"
+      ],
+      "safety": "总体安全性与 placebo 相近。",
+      "pk_and_transport": "无人体软骨浓度或空间 PK。",
+      "evidence_type_and_coverage": "同行评议 Phase III 原始论文 + ClinicalTrials.gov 官方注册记录/结果；保留论文与注册的入组数差异。"
+    },
+    {
+      "record_id": "E05_lorecivivint_OA07_extension",
+      "record_title": "A Long-Term Extension Study Evaluating the Safety and Efficacy of Lorecivivint in Subjects With Osteoarthritis of the Knee",
+      "program": "Lorecivivint OA-07 long-term extension",
+      "source_links": [
+        {
+          "source_type": "ClinicalTrials.gov 延伸研究设计与结果记录",
+          "exact_title": "A Long-Term Extension Study Evaluating the Safety and Efficacy of Lorecivivint in Subjects With Osteoarthritis of the Knee",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "url": "https://clinicaltrials.gov/study/NCT04520607",
+          "additional_urls": []
+        }
+      ],
+      "clinical_trial": {
+        "nct": "NCT04520607",
+        "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT04520607",
+        "status_as_of_cutoff": "TERMINATED",
+        "last_update_posted": "2026-03-24",
+        "results_first_posted": "2026-03-24",
+        "phase": "Phase III long-term extension",
+        "enrollment": 276,
+        "termination_note": "行政性关闭，随访结束于延伸研究 Week 100 左右；并非因新的安全信号而提前停药。"
+      },
+      "population_and_stage": "276 名完成 OA-11 的患者；moderate/severe knee OA，约 45% 为 K-L grade 3。延伸研究有盲态比较期和后续 open-label 期。",
+      "regimen": "入组时承接 OA-11 单次 0.07 mg 或 placebo；方案在约 Week 48 有再次注射，后续开放期再给药。实际有效受控比较仅覆盖延伸研究盲态阶段；Week 48 后的开放期不作对照疗效证据。",
+      "endpoints": {
+        "primary": "从 OA-11 基线至延伸 Week 48 的 medial JSW；registry 另列 WOMAC 疼痛/功能变化。",
+        "secondary": "长期安全性及症状/结构延伸结果。"
+      },
+      "quantitative_results": [
+        "注册结果的 Week 48 medial JSW LS mean 变化：原 placebo 组 −0.20 mm，原 lorecivivint 组 −0.11 mm；当前可核实页面未给出可解读的组间 CI/p 值，故仅列描述值，不宣称疗效。",
+        "原计划的长期追踪止于 Week 100；其后没有保留盲态 placebo 对照的多年耐久性证据。"
+      ],
+      "safety": "随机盲态期严重不良事件数较少，组间没有新的明显安全信号；样本量和终止时间不支持罕见风险排除。",
+      "pk_and_transport": "未报告人体软骨内药物浓度。多次注射计划不能证明关节软骨内暴露，也不能把 open-label 随访解释为持续结构效应。",
+      "evidence_type_and_coverage": "主要证据是 ClinicalTrials.gov 官方方案/结果与状态；没有找到同行评议的完整 OA-07 结果论文。"
+    },
+    {
+      "record_id": "E06_lorecivivint_STRIDES_2026_registry_results",
+      "record_title": "A Phase 3, Multicenter, Randomized, Double Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of a Single Injection of Lorecivivint 0.07 mg in Subjects With Moderate to Severe Osteoarthritis Pain of the Knee",
+      "program": "Lorecivivint / STRIDES, NCT05603754",
+      "source_links": [
+        {
+          "source_type": "ClinicalTrials.gov Phase III 结果记录；截至截止日未找到原始同行评议论文",
+          "exact_title": "A Phase 3, Multicenter, Randomized, Double Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of a Single Injection of Lorecivivint 0.07 mg in Subjects With Moderate to Severe Osteoarthritis Pain of the Knee",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "url": "https://clinicaltrials.gov/study/NCT05603754",
+          "additional_urls": []
+        }
+      ],
+      "clinical_trial": {
+        "nct": "NCT05603754",
+        "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT05603754",
+        "status_as_of_cutoff": "COMPLETED",
+        "last_update_posted": "2026-09-01",
+        "results_first_posted": "2026-09-01",
+        "phase": "Phase III",
+        "enrollment": 499
+      },
+      "population_and_stage": "注册人群为中重度膝 OA 疼痛成人；499 入组，491 进入安全性分析；单次给药。",
+      "regimen": "单次 0.07 mg IA lorecivivint 对 vehicle。",
+      "endpoints": {
+        "primary": "Week 12 target-knee weekly average daily pain NRS。",
+        "secondary": "WOMAC 功能、患者总体评价与安全性。"
+      },
+      "quantitative_results": [
+        "Week 12 疼痛变化：lorecivivint −3.64（SD 2.44，n=215），vehicle −3.54（SD 2.45，n=227）；模型组间差约 −0.12（95% CI −0.53 至 0.28，p=0.543），主要终点失败。",
+        "WOMAC 功能 p=0.977，患者总体评价 p=0.985，均未显示疗效差异。",
+        "严重不良事件：lorecivivint 2/242（0.8%），vehicle 3/249（1.2%）；死亡 0。任一不良事件 37/242（15.3%）对 26/249（10.4%）。"
+      ],
+      "safety": "注册结果显示严重事件比例低且接近；总体 AE 数值上 LOR 组较高。单项 Phase III 研究未出现致死信号，不等于长期或罕见安全性已充分确定。",
+      "pk_and_transport": "无人体关节软骨 PK 或结构修复终点。",
+      "evidence_type_and_coverage": "ClinicalTrials.gov 于 2026-09-01 发布的 sponsor 注册结果；数值来自注册结果表的可检索提取，非独立同行评议论文。"
+    },
+    {
+      "record_id": "E07_UBX0101_senolytic",
+      "record_title": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled, Single-Dose Study of UBX0101 in Moderate to Severe, Painful Osteoarthritis of the Knee",
+      "program": "UBX0101 / senolytic",
+      "source_links": [
+        {
+          "source_type": "同行评议期刊会议摘要，Phase II 原始试验结果；不是完整临床论文",
+          "exact_title": "A phase 2, randomized, double-blind, placebo-controlled study of senolytic molecule UBX0101 in the treatment of painful knee osteoarthritis",
+          "doi": "10.1016/j.joca.2021.02.077",
+          "pmid": null,
+          "pmcid": null,
+          "url": "https://www.oarsijournal.com/article/S1063-4584%2821%2900114-X/fulltext",
+          "additional_urls": [
+            "https://www.oarsijournal.com/article/S1063-4584%2821%2900114-X/pdf"
+          ]
+        },
+        {
+          "source_type": "ClinicalTrials.gov Phase II 结果记录",
+          "exact_title": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled, Single-Dose Study of UBX0101 in Moderate to Severe, Painful Osteoarthritis of the Knee",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "url": "https://clinicaltrials.gov/study/NCT04129944",
+          "additional_urls": []
+        },
+        {
+          "source_type": "Sponsor results announcement; not peer-reviewed full clinical paper",
+          "exact_title": "UNITY Biotechnology Announces 12-week data from UBX0101 Phase 2 Clinical Study in Patients with Painful Osteoarthritis of the Knee",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "url": "https://ir.unitybiotechnology.com/node/7731/pdf",
+          "additional_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1463361/000119312520222493/d28349dex991.htm"
+          ]
+        }
+      ],
+      "clinical_trial": {
+        "nct": "NCT04129944",
+        "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT04129944",
+        "status_as_of_cutoff": "COMPLETED",
+        "last_update_posted": "2021-12-29",
+        "phase": "Phase II",
+        "enrollment": 183
+      },
+      "population_and_stage": "183 名中重度疼痛膝 OA 成人；单次 IA 给药。",
+      "regimen": "单次 IA 0.5、2 或 4 mg UBX0101 对 placebo。",
+      "endpoints": {
+        "primary": "Week 12 WOMAC-A 疼痛。",
+        "secondary": "疼痛、功能和安全性；无人体软骨结构再生主要终点。"
+      },
+      "quantitative_results": [
+        "Week 12 WOMAC-A LS mean change：placebo −1.017（n=46）；0.5 mg −0.924（n=45），placebo-adjusted +0.093，p=0.5222；4 mg −1.019（n=46），差 −0.002，p=0.9870。",
+        "2 mg 数值存在原始来源差异：OARSI 2021 会议摘要列 −1.52；sponsor 2020 通告及 ClinicalTrials.gov 结果列 −1.052，placebo-adjusted −0.035，p=0.8069。未用猜测消解两者差异；两处均支持未达主要终点。",
+        "OARSI 摘要报告 183 人随机，均龄 62.9 岁、64% 女性、K-L grade 1–4；各组次要终点均未达标。程序性膝痛 10/183（5.5%）。"
+      ],
+      "safety": "OARSI 摘要报告 7 例与治疗无关的严重不良事件，其中 1 例冠状动脉疾病死亡；sponsor 报告无治疗相关严重 AE，1 人因非相关心血管 AE 停药。单次给药总体耐受。该期刊内容是同行评议会议摘要，不是完整临床论文。",
+      "pk_and_transport": "没有软骨浓度/深层组织暴露数据。",
+      "evidence_type_and_coverage": "已核查同行评议 OARSI 会议摘要、官方 registry 和 sponsor/SEC 通告；未找到完整 Phase II 临床论文。会议摘要是主要数值来源，sponsor 通告仅用于交叉核对/揭示数值差异。"
+    },
+    {
+      "record_id": "E08_GLPG1972_ROCCELLA",
+      "record_title": "Evaluation of S201086/GLPG1972, an ADAMTS-5 inhibitor, for the treatment of knee osteoarthritis in ROCCELLA: a phase 2 randomized clinical trial",
+      "program": "GLPG1972/S201086 / ADAMTS5 oral anti-catabolic",
+      "source_links": [
+        {
+          "source_type": "Phase II 原始随机临床论文",
+          "exact_title": "Evaluation of S201086/GLPG1972, an ADAMTS-5 inhibitor, for the treatment of knee osteoarthritis in ROCCELLA: a phase 2 randomized clinical trial",
+          "doi": "10.1016/j.joca.2023.04.001",
+          "pmid": "37059327",
+          "pmcid": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37059327/",
+          "additional_urls": [
+            "https://www.oarsijournal.com/article/S1063-4584%2823%2900737-9/fulltext"
+          ]
+        }
+      ],
+      "clinical_trial": {
+        "nct": "NCT03595618",
+        "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT03595618",
+        "status_as_of_cutoff": "COMPLETED",
+        "last_update_posted": "2021-07-28",
+        "results_first_posted": "2021-05-12",
+        "phase": "Phase II",
+        "enrollment": 932
+      },
+      "population_and_stage": "40–75 岁；症状性膝 OA，K-L grade 2–3、OARSI JSN grade 1–2、中重度疼痛，入组目标为较高结构进展风险。",
+      "regimen": "口服 75、150 或 300 mg 每日一次，52 周，对 placebo。",
+      "endpoints": {
+        "primary": "Week 52 中央 medial femorotibial compartment（cMFTC）qMRI 软骨厚度变化。",
+        "secondary": "放射学 JSW、WOMAC 总分/疼痛/功能、疼痛 VAS、安全性。"
+      },
+      "quantitative_results": [
+        "主要终点组间差（placebo 对各剂量）为：75 mg +0.045 mm（95% CI −0.003 至 0.093，p=0.165）；150 mg +0.012 mm（−0.039 至 0.063，p=0.939）；300 mg +0.023 mm（−0.026 至 0.073，p=0.682）。",
+        "任何次要终点均未显示显著组间差异；论文报告各组治疗期间均有可观软骨丢失，目标参与者确为进展风险人群。",
+        "因 TEAE 停药：75 mg 6.8%，150 mg 7.4%，300 mg 8.6%，placebo 3.8%；整体 TEAE 比例相近。"
+      ],
+      "outcome_read": "抗分解靶点与口服暴露并未转化为本试验中可测结构或症状获益；如有生物标志物/药效学变化，不能替代主要临床终点。",
+      "safety": "总体 TEAE 比例相近，但各活性剂量因 TEAE 停药略多。",
+      "pk_and_transport": "为系统口服试验；未测人体软骨内药物浓度。",
+      "evidence_type_and_coverage": "同行评议原始 Phase II RCT、官方注册记录与 registry results。"
+    },
+    {
+      "record_id": "E09_HPGD_MF300_translation",
+      "record_title": "15-PGDH translation evidence: human OA tissue, animal models, MF-300 human safety/PK-PD, and registry status",
+      "program": "15-PGDH inhibition / PGDHi / MF-300; translational status, not an OA efficacy claim",
+      "source_links": [
+        {
+          "source_type": "原始研究：患者来源人 OA 软骨离体实验与小鼠 OA 模型；无人体治疗试验",
+          "exact_title": "Inhibition of 15-hydroxy prostaglandin dehydrogenase promotes cartilage regeneration",
+          "doi": "10.1126/science.adx6649",
+          "pmid": "41308124",
+          "pmcid": "PMC13127300",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41308124/",
+          "additional_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13127300/"
+          ]
+        },
+        {
+          "source_type": "Letter to the Editor / translational transport commentary; no new samples or calibrated model",
+          "exact_title": "Joint-scale transport considerations for translating 15-hydroxy prostaglandin dehydrogenase inhibition to cartilage regeneration",
+          "doi": "10.1016/j.ocarto.2026.100794",
+          "pmid": "42006958",
+          "pmcid": "PMC13091429",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091429/",
+          "additional_urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/42006958/"
+          ]
+        },
+        {
+          "source_type": "Primary medicinal chemistry paper, cited only to verify disclosure status; medicinal chemistry not reviewed",
+          "exact_title": "Knowledge and Structure-Based Drug Design of 15-PGDH Inhibitors",
+          "doi": "10.1021/acs.jmedchem.5c01231",
+          "pmid": "40864846",
+          "pmcid": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40864846/",
+          "additional_urls": [
+            "https://pubs.acs.org/doi/10.1021/acs.jmedchem.5c01231"
+          ]
+        },
+        {
+          "source_type": "Official ClinicalTrials.gov registry, Phase I healthy volunteers",
+          "exact_title": "Phase 1 Study of Single and Multiple Ascending Dosing Administration of MF-300 in Healthy Participants",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "nct": "NCT07613684",
+          "url": "https://clinicaltrials.gov/study/NCT07613684"
+        },
+        {
+          "source_type": "Sponsor Phase I result announcement; not a peer-reviewed full trial paper",
+          "exact_title": "Epirium Bio Announces Positive Phase 1 Clinical Trial Results Evaluating MF-300 in Healthy Volunteers",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "url": "https://epirium.com/wp-content/uploads/2025/09/09-24-25-Epirium-Bio-Announces-Positive-Phase-1-Clinical-Trial-Results-Evaluating-MF-300-in-Healthy-Volunteers.pdf"
+        },
+        {
+          "source_type": "Phase I conference poster",
+          "exact_title": "Phase 1 Evaluation of MF-300: An Investigational First-in-Class Oral Candidate for Sarcopenia",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC12762834",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12762834/"
+        },
+        {
+          "source_type": "Official ClinicalTrials.gov registry, Phase IIb sarcopenia trial",
+          "exact_title": "A Phase 2b, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of MF-300 in Subjects With Age-related Sarcopenia",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "nct": "NCT07921420",
+          "url": "https://clinicaltrials.gov/study/NCT07921420"
+        }
+      ],
+      "clinical_trials": [
+        {
+          "nct": "NCT07613684",
+          "indication": "healthy volunteers; systemic oral SAD, food-effect and MAD Phase I",
+          "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT07613684",
+          "status_as_of_cutoff": "COMPLETED",
+          "last_update_posted": "2026-05-29",
+          "results_posted_to_registry": false,
+          "registry_enrollment": 100,
+          "enrollment_type": "ACTUAL",
+          "status_verified": "2026-05",
+          "age": "18–75 years; healthy volunteers",
+          "primary_outcomes": [
+            "Treatment-emergent adverse events",
+            "Serious adverse events",
+            "Adverse events leading to discontinuation"
+          ],
+          "secondary_outcomes": [
+            "Plasma PK: Cmax, Tmax, terminal half-life, and AUC"
+          ],
+          "interventions": "Oral single ascending dose, food-effect evaluation, and multiple ascending dose for 5 consecutive days.",
+          "other_reported_denominators": "Sponsor Sep 2025 announcement reported 70 randomized/dosed; Nov 2025 conference poster reported 82 healthy adults across its analyses, including 54 across SAD/MAD cohorts. These report-level denominators are not reconciled with the registry's final 100."
+        },
+        {
+          "nct": "NCT07921420",
+          "indication": "age-related sarcopenia in adults aged 65 years or older; no OA participants",
+          "official_clinicaltrials_url": "https://clinicaltrials.gov/study/NCT07921420",
+          "status_as_of_cutoff": "NOT_YET_RECRUITING",
+          "last_update_posted": "2026-11-06",
+          "status_verified": "2026-11",
+          "results_posted_to_registry": false,
+          "phase": "Phase IIb",
+          "planned_enrollment": 225,
+          "regimen": "每日一次口服 24 周；open-label 部分之后接随机 placebo-controlled 两剂量部分",
+          "primary_endpoint": "5-times chair stand test at baseline, Week 12 and Week 24"
+        }
+      ],
+      "population_and_stage": "MF-300 Phase I 是健康成人（注册范围 18–75 岁），不是 OA 患者。后续 NCT07921420 是年龄相关 sarcopenia 的 ≥65 岁人群 Phase IIb，不是关节研究。",
+      "regimen_and_human_signal": "Sponsor 与会议摘要报告口服 MF-300：SAD 75–800 mg；MAD 75–200 mg 每日一次、连续 5 日；按剂量提高系统暴露、支持每日一次的半衰期；尿 PGE2 上升、PGE-MUM 下降显示系统 PD。注册结果尚未上传，现有安全/PK/PD 数据属于 sponsor/会议报告。",
+      "human_OA_translation": {
+        "human_cartilage_pk_measured": false,
+        "human_joint_PGE2_measured": false,
+        "human_OA_pain_or_structure_tested": false,
+        "interpretation": "这是全身暴露的 Phase I 安全/PK-PD 证据。尿液代谢物变化不能充当关节液或人体软骨浓度，也不能证明 OA 止痛或再生。"
+      },
+      "source_specific_checks": [
+        "Dodda et al. 2025 原文称 MF-300 为 Epirium 开发且结构未披露；本审阅只核对其披露状态，不评价论文中的化学系列或结构设计。",
+        "指定 PMC13091429 为来信评论：没有新增患者、尸体或动物样本，没有直接软骨浓度测量，没有用患者数据拟合校准关节模型，也没有报告边界条件、几何参数、数值输出区间或不确定性分析。文中以泛化 diffusivity 约 10^-6 cm²/s 和扩散时间随软骨厚度平方变化作概念性尺度讨论；这是推论，不是临床 PK。",
+        "Science 2026 研究包含人 OA 软骨的离体实验与小鼠 OA 模型。动物模型报告系统和局部 PGDHi 均可改善软骨/疼痛表型；人源软骨是 ex vivo 研究，不是患者给药或人体暴露证据。"
+      ],
+      "local_vs_systemic_pge2": "MF-300 给出短期全身口服的人体安全/PK-PD信号；没有人体 OA 疼痛或软骨疗效。局部间歇给药可能实现关节内药效与较低系统暴露，但目前是转化假设。PGE2 的疼痛敏化与局部促修复作用可能在组织、受体、剂量和时间上分离；本组人体证据没有证明局部间歇增高会止痛，也没有直接临床 PGE2 挑战结果。需要将关节内暴露、疼痛敏化、血/尿 PD 与可逆性一起测量。"
+    },
+    {
+      "record_id": "E10_cartilage_transport",
+      "record_title": "Electrostatic interactions enable rapid penetration, enhanced uptake and retention of intra-articular injected avidin in rat knee joints",
+      "program": "IA transport evidence used to constrain modality choices; not direct PK for sprifermin or lorecivivint",
+      "source_links": [
+        {
+          "source_type": "原始动物关节内运输研究；含既往牛软骨离体研究结果",
+          "exact_title": "Electrostatic interactions enable rapid penetration, enhanced uptake and retention of intra-articular injected avidin in rat knee joints",
+          "doi": "10.1002/jor.22630",
+          "pmid": "24753019",
+          "pmcid": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24753019/",
+          "additional_urls": [
+            "https://onlinelibrary.wiley.com/doi/10.1002/jor.22630"
+          ]
+        }
+      ],
+      "related_commentary_record": "E09_HPGD_MF300_translation; PMC13091429 is cited once in E09.",
+      "direct_transport_evidence": [
+        "Avidin 是约 66 kDa、直径约 7 nm、pI 约 10.5 的阳离子蛋白模型；在大鼠 IA 注射后约 6 小时可达全层关节软骨，组织半衰期约 29 小时，信号在关节内可见至 7 日。",
+        "中性 NeutrAvidin 在 24 小时软骨信号可忽略；Avidin 摄取与组织 sGAG 相关，R²=0.83。此前牛软骨 explant 数据报告全层穿透、约 15 日保留，但同样是离体模型。",
+        "这些结果直接说明尺寸较大的阳离子载体可借助与负电 GAG 的结合而增加软骨摄取/保留；不直接预测 sprifermin、lorecivivint 或 MF-300 的运输。"
+      ],
+      "mechanistic_comparison": {
+        "synovial_clearance": "IA 药物先受滑液体积、滑膜/关节周围血管与淋巴清除影响；停留在滑液不等于进入软骨。滑膜炎和 OA 组织重塑可能改变通透与清除，但个体方向/量级需实测。",
+        "matrix_entry": "软骨胶原网孔、致密性与带负电聚集蛋白聚糖限制大分子扩散；深层覆盖取决于尺寸、净电荷、结合/解离、扩散及加载/卸载条件。",
+        "sprifermin": "约 24 kDa 蛋白。现有人体临床没有软骨深度浓度；仅凭蛋白质量不能推出进入/滞留，也没有足够的临床分子电荷/基质结合参数可作预测。",
+        "lorecivivint": "IA 小分子。小尺寸可能利于基质扩散，但滑液到滑膜/血管清除也可能更快；具体电离、疏水性、蛋白结合、基质亲和与释放速率需对该化合物单独测量。临床试验未测人体软骨浓度。",
+        "binding_tradeoff": "正电吸附可增加初始摄取/保留，也可能形成浅层结合位点屏障而减慢深层移动；过强结合不自动等于均匀全层药效。",
+        "interpretation_boundary": "大鼠 Avidin 与牛离体软骨只支持“电荷和结合可改变尺寸直觉”的设计原则。不可按蛋白/小分子类别泛化穿透、关节清除或人体疗效。"
+      },
+      "model_assessment_of_letter": {
+        "geometry": "提出从滑液/滑膜边界、软骨表面边界层到软骨 ECM 的串联传质阻力；比较 mouse 与 adult human cartilage 的尺度。",
+        "assumptions": "用一般性扩散系数约 10^-6 cm²/s 和时间尺度 L²/D 解释软骨厚度增加可能延长均衡时间；讨论压缩下孔隙/扩散下降、动态加载对对流和清除的双向影响。",
+        "direct_measurement_vs_model": "该 letter 没有直接测患者、尸体、动物或临床药物浓度；它没有建立或拟合可复算的定量模型。所写内容为基于既有动物/离体文献的概念性外推和评论。",
+        "outputs_and_uncertainty": "未报告患者关节几何、区域扩散参数、边界条件、求解器、数值预测、参数敏感性或置信区间/不确定性。所谓小分子可能赶不上滑液停留时间是条件性推论，不是人体 PK 结论。"
+      },
+      "evidence_type_and_coverage": "直接运输数据来自大鼠关节与先前牛软骨 explant；人类证据限于评论中的既有背景与 E09 所述离体 OA 软骨实验。没有人体关节软骨药物浓度、深度覆盖或 clearance PK。"
+    }
+  ],
+  "endpoint_interpretation": {
+    "qMRI_thickness": "三维厚度/形态指标；厚度增加可以反映组织形态变化，但不能单独判定透明软骨成分、胶原 II/聚集蛋白聚糖比例、组织整合、疲劳性能或承重能力。",
+    "radiographic_JSW": "二维负重影像的骨间距，受半月板、膝位、负重、采集与软骨影响；不是软骨厚度或组织组成的直接量。",
+    "composition_and_histology": "本组成人 OA 临床试验未通过组织取材证明 hyaline matrix；没有验证胶原 II/聚集蛋白聚糖、肥大/纤维化组织、潮线或软骨下骨整合的临床组织学证据。",
+    "mechanical_function": "没有上述临床方案在停药后展示局部 indentation modulus、剪切/疲劳强度、加载保持或与宿主软骨整合。",
+    "pain_and_function": "疼痛/功能是患者重要终点，但不与软骨厚度或 JSW 一一对应；感觉神经、滑膜炎、骨髓病变、半月板、康复、对照注射和回归均值都可改变 PRO。厚度增加不推导止痛，疼痛改善也不证明软骨再生。",
+    "persistence": "停药数年仍存在的 qMRI 差是药效/组织状态的持久性；不能解释为药物还滞留在关节，也不能单独证明组织质量或机械负载恢复。"
+  },
+  "cross_modality_translation": {
+    "human_intracartilage_pk_measured": false,
+    "sprifermin": "约 24 kDa IA 生长因子蛋白；FORWARD 多次给药产生长期厚度信号，但无人体软骨分层浓度或结合/清除时程。分子尺寸可能增加 ECM 排斥，真实进入还取决于电荷与配体/基质结合。",
+    "lorecivivint": "IA 小分子；Phase II 多为一次注射，Phase III 也以单次给药试验为主。临床结果没有人体软骨浓度。小分子理论扩散优势可能与滑液/滑膜清除竞争，具体需 molecule-specific PK。",
+    "not_class_generalizable": "净电荷、pKa、分子尺寸、游离比例、基质结合、载体释放、滑膜通透和加载循环共同决定软骨暴露；不能从大/小分子类别直接推断持留时间或深层覆盖。"
+  },
+  "next_experiments_and_gates": [
+    {
+      "gate": "人体相关软骨暴露",
+      "experiment": "对实际候选药物测定人 OA 软骨 explant 表层/中层/深层浓度和游离/基质结合分数；使用可验证不改变化学/电荷的定量法，同时测滑液模拟清除、滑膜跨膜损失和时间曲线。设置新鲜与轻度 GAG 损失组织，并在大动物 IA PK 中验证关节空间分布。",
+      "pass_condition": "在可行 IA 给药间隔内，靶细胞有效浓度覆盖软骨深层，且滑液/血浆暴露可分开量化；若仅表层滞留，停止将其称为全层修复 modality。"
+    },
+    {
+      "gate": "停药后组织质量与承重",
+      "experiment": "在有对照的 OA 大动物模型中采用预设停药 washout；盲态读取组织学、胶原 II/聚集蛋白聚糖、胶原 I/肥大标志、软骨下骨/整合，并测 indentation modulus、压缩/剪切疲劳和步态负重；MRI 厚度与组成参数作为并列而非替代终点。",
+      "pass_condition": "停药后新生基质仍有透明软骨样组成、整合和接近邻近原生软骨的机械表现，而不只增加厚度或短期细胞标记。"
+    },
+    {
+      "gate": "局部间歇与系统持续 PGE2 暴露",
+      "experiment": "在可逆工具化合物和 OA 模型中平行比较局部间歇、局部持续、系统间歇、系统持续四种暴露；匹配关节与系统 PD 暴露后测 joint/blood/urine prostanoid markers、痛敏行为、步态、软骨质量、骨/血管/胃肠和生殖安全指标；记录洗脱及回归基线的时间。",
+      "pass_condition": "局部给药能维持软骨目标组织效应并降低血/尿系统 PD，疼痛敏化不增加，停药后 PD 与安全信号按预设时间可逆。"
+    }
+  ],
+  "selection_changing_findings": [
+    {
+      "finding_id": 1,
+      "result_that_changes_choice": "若实际候选的小分子在成人 OA 人软骨深层达不到靶点有效暴露，而带电/基质结合型构建能跨全层并保持可逆释放，则优先转向具备实测全层递送的局部载体或结合型 modality；不再凭小分子身份推定进入软骨。"
+    },
+    {
+      "finding_id": 2,
+      "result_that_changes_choice": "若停药 washout 后的受控动物研究证明新生组织具透明软骨样组成、整合和耐疲劳承重，且 MRI 厚度与机械质量一致，则把该再生路线升为主要目标；若厚度差没有相应组织/力学质量，就降低结构增厚路线优先级。"
+    },
+    {
+      "finding_id": 3,
+      "result_that_changes_choice": "若局部间歇 HPGD/PGDHi 可在维持软骨内药效时把血浆/尿系统 PGE2 PD 压低、疼痛敏化不升且洗脱可逆，则支持局部间歇 modality；若只有持续系统暴露才能达到软骨有效浓度，或系统/疼痛信号不可逆，则放弃全身 HPGD 抑制路线。"
+    }
+  ],
+  "limitations": [
+    "临床论文与官方注册结果是疗效判断主证据；Sponsor 新闻稿/会议海报仅用于补足 MF-300 Phase I 的未发表安全、PK 和 PD 情况。",
+    "指定 transport letter 是评论，不是数据集或校准模型；没有把 heuristic scaling 当作人体药代数据。",
+    "本审阅没有执行湿实验；候选 target/modality 的机制效力、结构质量、人的软骨穿透与耐久负载都尚需实验验证。"
+  ]
+}

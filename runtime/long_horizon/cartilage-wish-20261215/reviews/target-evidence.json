@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "case_id": "cartilage-wish-20261215",
+  "question": "Restore durable load-bearing articular cartilage in adult knee osteoarthritis while minimizing repeated administration; no target was preselected.",
+  "scope": {
+    "evidence_types": [
+      "human genetics and tissue-specific colocalization",
+      "cross-sectional human tissue evidence",
+      "animal intervention",
+      "human cartilage explant intervention"
+    ],
+    "excluded": [
+      "clinical-trial review",
+      "bulk RNA-seq reanalysis by this reader"
+    ],
+    "primary_target_comparisons": ["GDF5", "ALDH1A2", "FGF18", "HPGD", "CLK2", "ADAMTS5"],
+    "additional_exploratory_comparator": "BMP7",
+    "primary_studies_included": 12,
+    "open_targets_context": "User-supplied MONDO_0005178 snapshot: 6171 associations; leading targets GDF5, PTGS2, NGF, NR3C1, FTO. Treated as mixed target-discovery evidence, not cartilage-regeneration evidence."
+  },
+  "provenance": {
+    "execution": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "configuration_source": "user-supplied invocation context",
+      "nested_agents_or_codex": 0,
+      "model_tests": 0
+    },
+    "current_run": {
+      "started_at_utc": "2026-12-15T05:01:10Z",
+      "ended_at_utc": "2026-12-15T05:37:17Z",
+      "web_tool_invocations": 16,
+      "search_invocations": 3,
+      "search_query_entries": 12,
+      "counting_rule": "Search invocation means one web.run call containing search_query. Query entries are counted separately. Open/find/click calls are web-tool invocations but not search invocations.",
+      "waves": [
+        {
+          "name": "initial_pass",
+          "search_invocations": 1,
+          "query_entries": 4,
+          "focus": [
+            "designated 2026 primary-tissue eQTL paper and reported 136/45 counts",
+            "HPGD 15-PGDH Science paper and human cartilage evidence",
+            "largest public OA GWAS and colocalization",
+            "GDF5, ALDH1A2, BMP7/FGF18 functional evidence"
+          ]
+        },
+        {
+          "name": "expansion_wave_1",
+          "search_invocations": 1,
+          "query_entries": 4,
+          "focus": [
+            "HPGD human explant, activity and spatial findings",
+            "2026 eQTL full-text 45-gene list and methods",
+            "2025 OA GWAS authors, scale and effector-gene results",
+            "GDF5 and ALDH1A2 human genetic/functional studies"
+          ]
+        },
+        {
+          "name": "expansion_wave_2",
+          "search_invocations": 1,
+          "query_entries": 4,
+          "focus": [
+            "biallelic HPGD loss-of-function and primary hypertrophic osteoarthropathy",
+            "15-PGDH article metadata and human tissue bridge",
+            "GDF5/ALDH1A2 target-direction evidence",
+            "BMP7/FGF18 human cartilage explant intervention"
+          ]
+        }
+      ],
+      "stop_reason": "Two planned expansion waves completed. Subsequent searches were user-directed retrieval of the Science full-text body, its supplement, the HPGD counterabstract, and missing primary-six target records."
+    },
+    "prior_interrupted_run": {
+      "observed_search_invocations": 6,
+      "observed_from_utc": "2026-12-15T04:57:16Z",
+      "observed_through_utc": "2026-12-15T04:59:09Z",
+      "interrupted_at_utc": "2026-12-15T04:59:39.956Z",
+      "retained_source_summaries": 0,
+      "query_entries": null,
+      "note": "Interrupted before deliverables; contributes no retained source summaries. Search-call count is known, query-entry count is not."
+    },
+    "targeted_followups": {
+      "science_body_and_supplement": {
+        "web_tool_invocations": 11,
+        "search_invocations": 3,
+        "search_query_entries": 8,
+        "note": "Includes the six source-access calls, later targeted Science indexed-body searches, and direct-source crosschecks/find calls; a separate direct Europe PMC XML request timed out and wrote no file."
+      },
+      "counterabstract_and_missing_primary_targets": {
+        "web_tool_invocations": 4,
+        "search_invocations": 2,
+        "search_query_entries": 6,
+        "note": "Targeted retrieval for the HPGD conference abstract and CLK2/ADAMTS5 primary records."
+      },
+      "latest_observed_at_utc": "2026-12-15T06:16:06Z"
+    },
+    "total_observed_web_tool_invocations": 37,
+    "cumulative_search_invocations": 14,
+    "cumulative_search_query_entries_known": 26,
+    "cumulative_counting": "Observed total: 6 interrupted-run + 3 original-run + 3 Science/source follow-up + 2 target-scope search calls = 14; 37 total web-tool invocations include opens/find/click. Known query entries total 26, excluding unrecorded query-entry counts from the interrupted run."
+  },
+  "executive_judgment": {
+    "primary_candidate": "HPGD/15-PGDH inhibition is the leading adult-cartilage regeneration hypothesis and the first falsification experiment, based on adult-mouse intervention and short human OA explant target engagement, matrix and stiffness signals. The Science study used local intra-articular dosing twice weekly for four weeks in mice and refreshed human explant inhibitor every other day for one week; it does not establish infrequent dosing or durable human load-bearing repair after washout.",
+    "genetics_update": "The 2025 1.96-million-participant OA GWAS gives ALDH1A2 the highest effector-gene evidence score, and the 2026 primary-tissue eQTL study reports 136 colocalized genes and prioritizes 45, including ALDH1A2 and GDF5. These are OA-risk and effector-prioritization results, not adult cartilage-regeneration evidence.",
+    "human_expression_context": "Main-computed public GEO results do not establish robust HPGD overexpression: the adjusted GSE114007 contrast is positive but q=0.1314, paired GSE57218 is near zero and nonsignificant, and GSE104782 detects HPGD in 8/1464 accepted cells. These are Main-run results and were not independently reanalyzed by this reader. The Science human bridge is cell-resolved HPGD mRNA/PGE2 in sorted OA chondrocytes plus ex vivo enzyme activity and tissue response; protein localization was shown in mouse cartilage, not established here as human protein imaging.",
+    "priority_boundary": "The primary comparison set is GDF5, ALDH1A2, FGF18, HPGD, CLK2 and ADAMTS5. FGF18's cross-target priority remains deferred to the clinical reader's RCT synthesis; the acute-impact explant signal is retained as mechanism-specific counterevidence. BMP7 is an additional exploratory comparator, not a substitute for CLK2 or ADAMTS5.",
+    "safety_update": "Biallelic HPGD loss causes human primary hypertrophic osteoarthropathy with chronically elevated PGE2. This supports joint-local, reversible and exposure-limited experiments with serum PGE2 and periosteal monitoring; lifelong systemic genetic deficiency does not quantify the risk of brief local exposure."
+  },
+  "ranked_judgment": [
+    {
+      "rank": 1,
+      "target_or_mechanism": "HPGD/15-PGDH inhibition",
+      "desired_perturbation": "Local, reversible inhibition; first test a brief pulse against the published repeat schedule and define target-engagement decay before any interval claim.",
+      "rationale": "Strongest direct repair evidence among the primary six: aged and post-traumatic mouse intervention plus human OA explant activity, matrix and stiffness readouts. Human results are functional tissue evidence, not a human regenerative treatment result.",
+      "main_limit": "The local mouse regimen was twice weekly for four weeks; human explants received 10 µM PGDHi for seven days with medium refreshed every other day. Neither establishes sparse dosing or durable mechanical repair after withdrawal. Main-run public GEO expression results are mixed and are not independent confirmation of HPGD overexpression."
+    },
+    {
+      "rank": 2,
+      "target_or_mechanism": "ALDH1A2 restoration",
+      "desired_perturbation": "Restore physiological ALDH1A2/retinoic-acid signaling, with dose titration rather than unbounded activation.",
+      "rationale": "Strongest OA genetic prioritization in the 2025 GWAS (highest-scoring effector gene, 11 evidence lines); also present in the 2026 high-confidence list. Human OA cartilage shows reduced expression, the risk allele is lower-expressed, and knockdown in primary human chondrocytes changes SOX9 and other chondrogenic markers.",
+      "main_limit": "The causal OA locus is strongest for hand OA; retinoic-acid biology is dosage-sensitive and no adult load-bearing cartilage regeneration or administration interval was tested."
+    },
+    {
+      "rank": 3,
+      "target_or_mechanism": "GDF5 restoration",
+      "desired_perturbation": "Tissue- and stage-restricted restoration of the OA-risk-associated lower-expression direction.",
+      "rationale": "Human OA genetic association and functional 5-prime UTR evidence, reinforced by inclusion in the 2026 45-gene prioritization and the 2025 GWAS pathway evidence.",
+      "main_limit": "Much of the signal can act through joint development and geometry. Direct adult OA repair, load-bearing durability, and dose interval were not tested."
+    },
+    {
+      "rank": 4,
+      "target_or_mechanism": "ADAMTS5 inhibition",
+      "desired_perturbation": "Selective, local inhibition as a cartilage-preservation adjunct; require separate evidence before calling it regenerative.",
+      "rationale": "A selective nanobody reduced aggrecan and type-II collagen degradation markers in human OA cartilage explants, with no change in type-II collagen formation. This is direct human tissue anti-catabolic evidence.",
+      "main_limit": "The explant study supports slowing breakdown rather than rebuilding matrix. A 2715-case/1185-control human genetic study did not replicate its ADAMTS5 susceptibility signal."
+    },
+    {
+      "rank": 5,
+      "target_or_mechanism": "CLK2 inhibition",
+      "desired_perturbation": "Selective CLK2 inhibition, with human cartilage target engagement and matrix-function testing required before prioritization for regeneration.",
+      "rationale": "A target-directed inhibitor study reports nanomolar biochemical potency, CLK2/CLK3 selectivity and anti-OA effects in vitro and in vivo, including cartilage and catabolic-pathway readouts.",
+      "main_limit": "Only abstract/metadata and supplementary record were accessible here; no human causal genetics or human OA explant evidence was verified."
+    }
+  ],
+  "fgf18_deferred_comparator": {
+    "global_rank": null,
+    "reason": "Await the clinical reader's randomized-trial evidence before assigning FGF18 a cross-target priority. The reviewed acute-impact explant supplies a context-specific mechanistic counter-signal and cannot settle priority against human RCT evidence.",
+    "desired_perturbation": "Activation is the reported Main-run expression direction; evaluate dose and tissue state against anabolic and catabolic endpoints.",
+    "mechanistic_counterevidence": "In impacted adult human OA cartilage explants, FGF18 suppressed ACAN/COL2A1; in unimpacted explants it induced catabolic genes and COL1A1. The model was acute impact injury and growth factors were refreshed every 2–3 days."
+  },
+  "exploratory_comparator_bmp7": {
+    "status": "Additional exploratory anabolic comparator; outside the primary six-target comparison.",
+    "desired_perturbation": "Local bounded activation.",
+    "evidence": "The human acute-impact OA explant study reported improved ACAN/COL2A1 with BMP7 and the strongest, though moderate, seven-day recovery among tested growth factors.",
+    "limit": "Growth factor was refreshed every 2–3 days; durable load-bearing repair after washout was not measured. BMP7 does not replace CLK2 or ADAMTS5 in the primary comparison."
+  },
+  "main_run_public_geo_results_not_independently_reanalyzed": {
+    "gse114007": {
+      "description": "38 bulk cartilage samples; normal mean age 36.61 years and OA mean age 66.20 years; each platform included both conditions.",
+      "hpgd": "Selected 19-gene HC3 OLS logCPM model adjusting age, sex and platform: unadjusted OA-control +0.0378; adjusted +0.7127, q=0.1314. Pseudocount 1 gave +0.4623."
+    },
+    "gse57218": {
+      "description": "RAAK paired GSE57218; 33 OA-versus-preserved same-joint pairs.",
+      "hpgd": "VST difference -0.03368; 95% CI [-0.08675, 0.01938]; q=0.260."
+    },
+    "gse104782": {
+      "description": "1600 cells; 1464 publisher-cluster-accepted cells; 10 OA donors.",
+      "hpgd": "Detected in 8/1464 cells."
+    },
+    "interpretation": "These public GEO analyses were computed by Main. This reader did not independently reanalyze them. The adjusted GSE114007 HPGD contrast is positive but q=0.1314; paired GSE57218 is near zero and nonsignificant; GSE104782 detection is sparse. They do not establish robust HPGD overexpression. The Science human bridge is cell-resolved HPGD mRNA/PGE2, human explant enzyme activity and tissue response; 15-PGDH protein localization was demonstrated in mouse cartilage.",
+    "fgf18": "Main-run paired expression was positive; desired direction is activation. Not independently reanalyzed here."
+  },
+  "source_records": [
+    {
+      "id": "oa_gwas_1962069_2025",
+      "title": "Translational genomics of osteoarthritis in 1,962,069 individuals",
+      "authors": "Konstantinos Hatzikotoulas, Lorraine Southam, Lilja Stefansdottir, Cindy G. Boer, Merry-Lynn McDonald, J. Patrick Pett, et al.; consortium authors.",
+      "year": "2025",
+      "identifiers": {
+        "doi": "10.1038/s41586-025-08771-z",
+        "pmid": null,
+        "pmcid": null
+      },
+      "stable_urls": [
+        "https://doi.org/10.1038/s41586-025-08771-z",
+        "https://www.pure.ed.ac.uk/ws/portalfiles/portal/498387282/GO2_paper_1738061965.pdf"
+      ],
+      "access_status": "Full peer-reviewed author manuscript PDF was publicly accessible through the University of Edinburgh repository; relevant main-text sections and selected Methods were read. No PMID/PMCID was confirmed from the accessible record.",
+      "full_text_sections_or_materials_read": [
+        "Abstract and Study overview",
+        "Genetic architecture of osteoarthritis",
+        "Fine-mapping credible sets",
+        "Identification of effector genes",
+        "Retinoic acid, TGF-beta, BMP, Wnt and FGF pathway sections",
+        "Selected Methods and Data Availability"
+      ],
+      "evidence_class": [
+        "human genetics",
+        "fine mapping",
+        "functional-genomics effector-gene integration"
+      ],
+      "findings": "87 datasets; 489,975 cases and 1,472,094 controls; 1,962,069 participants overall; 286 loci and 962 independent associations; 700 effector genes supported by at least three evidence lines. ALDH1A2 was the highest-scoring effector gene, with 11 lines of evidence. The cohort was 87.31% European ancestry.",
+      "desired_perturbation": "No single intervention direction is established by the GWAS alone. ALDH1A2 direction is informed by the separate human functional study.",
+      "strength_and_limits": "Largest public multi-ancestry OA GWAS located in this bounded review and broad functional integration. Phenotypes span joints and replacement outcomes; effector prioritization is disease-risk evidence, not regenerative efficacy or dose-interval evidence."
+    },
+    {
+      "id": "oa_primary_tissue_eqtl_2026",
+      "title": "Transcriptome analysis in osteoarthritis primary tissues identifies high-confidence effector genes",
+      "authors": "Georgia Katsoula, Ana Luiza Arruda, Mauro Tutino, Ene Reimann, Norbert Bittner, Peter Kreitmaier, Karan M. Shah, Diane Swift, Lorraine Southam, Siim Suutre, Galadriel Lucía Velázquez Silva, Kaspar Tootsi, Aare Märston, Reedik Mägi, J. Mark Wilkinson, Eleftheria Zeggini.",
+      "year": "2026",
+      "identifiers": {
+        "doi": "10.1038/s41467-026-74993-y",
+        "pmid": "42373672",
+        "pmcid": "PMC13458226"
+      },
+      "stable_urls": [
+        "https://doi.org/10.1038/s41467-026-74993-y",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13458226/",
+        "https://www.nature.com/articles/s41467-026-74993-y"
+      ],
+      "access_status": "Full main-text PDF was accessible from the Nature article reference PDF and read. PMC HTML open was blocked by a browser CAPTCHA. Supplementary Data tables were not downloaded or independently inspected.",
+      "full_text_sections_or_materials_read": [
+        "Abstract and Introduction",
+        "Results: cartilage-grade-dependent eQTLs",
+        "Results: resolution of OA GWAS signals and 45-gene prioritization",
+        "Figure 4 and Figure 5 legends",
+        "Spatial expression findings",
+        "Methods: cohort, colocalization and Mendelian-randomization criteria",
+        "Discussion limitations and Data Availability"
+      ],
+      "evidence_class": [
+        "human tissue-specific eQTL",
+        "human OA-GWAS colocalization",
+        "Mendelian-randomization prioritization",
+        "cross-sectional tissue expression"
+      ],
+      "findings": "320 European-ancestry OA patients contributed low-grade cartilage n=261, high-grade cartilage n=212, synovium n=277 and fat pad n=92. Of 211 GWAS loci, 74 (34.1%) colocalized with primary-tissue cis-eQTLs, spanning 136 genes; 99 had matching-tissue/phenotype MR evidence; 45 were prioritized using colocalization plus at least two orthogonal evidence lines. ALDH1A2 and GDF5 are in the 45-gene figure list; ALDH1A2 is spatially detected in middle and deep cartilage. HPGD is not named in the main-text 45-gene list. Colocalization used PP4 >=0.8 or PP4 >0.6 with PP4/PP3 >2.",
+      "desired_perturbation": "Use the gene- and tissue-specific risk direction shown in the paper; do not infer that all chondrogenic genes should be activated. The study does not assay HPGD inhibition or cartilage regeneration.",
+      "strength_and_limits": "Large primary-tissue regulatory map with grade-specific context and multiple orthogonal evidence layers. All molecular samples were European ancestry; genetic OA susceptibility and MR do not establish adult cartilage repair, loading performance or treatment duration. HPGD not appearing in the 45-gene main-text list is not proof that it was absent from every underlying result table."
+    },
+    {
+      "id": "gdf5_functional_variant_2007",
+      "title": "A functional polymorphism in the 5′ UTR of GDF5 is associated with susceptibility to osteoarthritis",
+      "authors": "Yukio Miyamoto et al.",
+      "year": "2007",
+      "identifiers": {
+        "doi": "10.1038/ng2005",
+        "pmid": null,
+        "pmcid": null
+      },
+      "stable_urls": [
+        "https://doi.org/10.1038/ng2005",
+        "https://www.nature.com/articles/ng2005"
+      ],
+      "access_status": "Publisher title and abstract/search-index extracts were accessible; full article was not accessible through the web reader. PMID/PMCID were not confirmed.",
+      "full_text_sections_or_materials_read": [
+        "Publisher bibliographic record",
+        "Abstract excerpt only"
+      ],
+      "evidence_class": [
+        "human genetic association",
+        "functional cis-regulatory variant"
+      ],
+      "findings": "The paper identifies a functional 5′-UTR polymorphism at GDF5 associated with OA susceptibility and reports that decreased GDF5 expression is involved in risk.",
+      "desired_perturbation": "A carefully localized restoration of lower-expression GDF5 is a testable direction, not an established adult repair treatment.",
+      "strength_and_limits": "Direct human OA risk plus allele-function evidence. The outcome is susceptibility, with substantial developmental/joint-morphology plausibility; no adult knee OA repair, mechanical durability or dosing interval was measured."
+    },
+    {
+      "id": "aldh1a2_functional_2018",
+      "title": "Functional Characterization of the Osteoarthritis Genetic Risk Residing at ALDH1A2 Identifies rs12915901 as a Key Target Variant",
+      "authors": "Colin Shepherd, Dongxing Zhu, Andrew J. Skelton, Jennifer Combe, Harrison Threadgold, Linyi Zhu, Tonia L. Vincent, Paul Stuart, Louise N. Reynard, John Loughlin.",
+      "year": "2018",
+      "identifiers": {
+        "doi": "10.1002/art.40545",
+        "pmid": "29732726",
+        "pmcid": "PMC6175168"
+      },
+      "stable_urls": [
+        "https://doi.org/10.1002/art.40545",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6175168/"
+      ],
+      "access_status": "Open-access full-text PDF was accessible and read; PubMed metadata and abstract were also accessible.",
+      "full_text_sections_or_materials_read": [
+        "Abstract and Introduction",
+        "Patients and Methods",
+        "Results on joint-tissue expression, allelic expression imbalance, siRNA knockdown, reporter assays and EMSA",
+        "Figures 1–6 and Discussion"
+      ],
+      "evidence_class": [
+        "human OA genetic risk and allele-specific expression",
+        "cross-sectional human cartilage expression",
+        "primary human chondrocyte perturbation"
+      ],
+      "findings": "Across 247 surgical patients, ALDH1A2 was lower in OA cartilage than non-OA controls; the risk C allele showed 28% lower expression in heterozygous cartilage. Knockdown in primary OA chondrocytes from three patients changed SOX9 and other chondrogenic markers. rs12915901 recapitulated allelic activity differences.",
+      "desired_perturbation": "Restore physiological ALDH1A2/retinoic-acid signaling and monitor retinoid pathway output; avoid unbounded activation.",
+      "strength_and_limits": "Mechanistic human tissue and primary-chondrocyte evidence linked to a functional risk variant. The primary locus is strongest for hand OA, knockdown n=3, and altered retinoic-acid levels can be harmful in either direction. No matrix restoration under load or durable repair was tested."
+    },
+    {
+      "id": "hpgd_science_cartilage_2025_2026",
+      "title": "Inhibition of 15-hydroxy prostaglandin dehydrogenase promotes cartilage regeneration",
+      "authors": "Mamta Singla, Yu Xin Wang, Elena Monti, Yudhishtar Bedi, Pranay Agarwal, Shiqi Su, Sara Ancel, Maiko Hermsmeier, Nitya Devisetti, Akshay Pandey, Mohsen Afshar Bakooshli, Adelaida R. Palla, Stuart Goodman, Helen M. Blau, Nidhi Bhutani.",
+      "year": "Online 2025; journal issue 2026",
+      "identifiers": {
+        "doi": "10.1126/science.adx6649",
+        "pmid": "41308124",
+        "pmcid": "PMC13127300"
+      },
+      "stable_urls": [
+        "https://doi.org/10.1126/science.adx6649",
+        "https://pubmed.ncbi.nlm.nih.gov/41308124/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13127300/",
+        "https://www.science.org/doi/suppl/10.1126/science.adx6649/suppl_file/science.adx6649_sm.pdf",
+        "https://scienzamagia.eu/wp-content/uploads/2026/01/science.adx6649_sm.pdf"
+      ],
+      "access_status": "The primary article body was read through a PMC-indexed full-text extraction returned by targeted search; direct PMC HTML open was CAPTCHA-blocked and Science publisher full text was paywalled. The official supplement link redirected to cookieAbsent. The user-specified nonofficial mirror PDF was opened and its relevant Methods and figure/table material read. Europe PMC fullTextXML direct retrieval timed out. The source body was not obtained as a publisher PDF.",
+      "full_text_sections_or_materials_read": [
+        "PMC-indexed primary body: Abstract and Introduction, including dose/context-dependent PGE2 framing",
+        "Results: 15-PGDH localization and systemic inhibition in aged mouse joints",
+        "Results: local inhibition after tibial-compression ACL injury and post-traumatic OA",
+        "Results: single-cell/CODEX chondrocyte-subpopulation changes",
+        "Results: human OA TKA cartilage CD200+ cell subset, HPGD mRNA and PGE2, plus explant intervention",
+        "Figure 5 caption: human cell-subset and explant sample sizes, activity, GAG and stiffness readouts",
+        "Discussion and main-text Materials and Methods summary",
+        "Official Science supplement link attempt; redirected to cookieAbsent",
+        "Nonofficial mirror PDF: Materials and Methods for mouse schedules, human explant treatment, mechanical testing and 15-PGDH activity assay; supplementary figure/table titles and legends for Figs. S1–S14 and Tables S1–S2; relevant references"
+      ],
+      "evidence_class": [
+        "animal intervention in aged and post-traumatic OA",
+        "mouse protein localization and single-cell response",
+        "human OA cartilage cross-sectional cell-subset evidence",
+        "human OA cartilage explant intervention"
+      ],
+      "findings": "In aged mice, systemic SW033291 5 mg/kg was given daily for one month. In young mice with tibial-compression ACL tear, local 7–10 µL 0.15 mM intra-articular treatment began one week after injury and was given twice weekly for four weeks; joints were evaluated six weeks after injury and pain at eight weeks. Mouse cartilage showed age/injury-associated 15-PGDH protein localization and shifts from hypertrophic-like/fibro-chondrocyte states toward ECM-producing chondrocytes; the authors report hyaline matrix markers. In 11 human OA TKA donors aged 55–75, sorted CD200+ chondrocytes averaged 36.5% of cells, expressed 10-fold more HPGD mRNA than CD200− chondrocytes (p=.038), and had one-fifth the PGE2 (p=.002). In human OA explants, one week of 10 µM inhibitor with media refreshed every other day reduced specific 15-PGDH activity (n=4, p=.048), increased sulfated GAG (n=5, p=.017) and stiffness (n=5, p=.034), and reduced the CD200+ fraction (n=3, p=.037). The human cell-resolved bridge is HPGD mRNA/PGE2 and enzyme activity; protein localization was demonstrated in mouse cartilage. Main-run public GEO HPGD expression analyses are separate and mixed. Authors report patent/licensing interests.",
+      "desired_perturbation": "Local, reversible HPGD inhibition; test a brief pulse against the published repeated regimen and track PGE2 and enzyme-activity recovery before proposing any low-frequency schedule.",
+      "strength_and_limits": "The strongest direct adult-cartilage regeneration signal among these targets, with mouse in vivo intervention and human OA explant enzyme, matrix and stiffness endpoints. Local mouse exposure was repeated twice weekly for four weeks; human explants were refreshed every other day for one week. Structural assessment was six weeks after injury, about two weeks after the four-week dosing course ended, so durable post-withdrawal repair was not shown. Human donor/sample numbers are small. The article body was read as PMC-indexed text and the relevant supplement Methods via a nonofficial mirror, not as the publisher PDF; supplement figures were not independently reanalyzed."
+    },
+    {
+      "id": "hpgd_human_loss_of_function_2008",
+      "title": "Mutations in 15-hydroxyprostaglandin dehydrogenase cause primary hypertrophic osteoarthropathy",
+      "authors": "Sandeep Uppal, Christine P. Diggle, Ian M. Carr, Colin W. G. Fishwick, Mushtaq Ahmed, Gamal H. Ibrahim, Philip S. Helliwell, Anna Latos-Bieleńska, Simon E. V. Phillips, Alexander F. Markham, Christopher P. Bennett, David T. Bonthron.",
+      "year": "2008",
+      "identifiers": {
+        "doi": "10.1038/ng.153",
+        "pmid": "18500342",
+        "pmcid": null
+      },
+      "stable_urls": [
+        "https://doi.org/10.1038/ng.153",
+        "https://pubmed.ncbi.nlm.nih.gov/18500342/"
+      ],
+      "access_status": "PubMed metadata and abstract were accessible. Full Nature article was not accessible; no PMCID was shown in the accessible record.",
+      "full_text_sections_or_materials_read": [
+        "PubMed bibliographic record",
+        "Abstract"
+      ],
+      "evidence_class": [
+        "human causal genetics",
+        "human chronic pathway-perturbation safety evidence"
+      ],
+      "findings": "Autozygosity mapping identified homozygous HPGD mutations; homozygous individuals developed primary hypertrophic osteoarthropathy secondary to chronically elevated PGE2, and heterozygous relatives had milder biochemical/clinical manifestations.",
+      "desired_perturbation": "Supports limiting total HPGD inhibition and avoiding persistent systemic PGE2 elevation; local intermittent inhibition remains mechanistically distinct from lifelong biallelic deficiency.",
+      "strength_and_limits": "Strong human gene-to-phenotype causal evidence for chronic HPGD loss. It is not an OA treatment study and does not quantify risk from brief, joint-restricted pharmacology."
+    },
+    {
+      "id": "human_cartilage_growth_factor_explant_2018",
+      "title": "Striking a new path in reducing cartilage breakdown: combination of antioxidative therapy and chondroanabolic stimulation after blunt cartilage trauma",
+      "authors": "Jana Riegger, Helga Joos, Hans-Georg Palm, Benedikt Friemert, Heiko Reichel, Anita Ignatius, Rolf E. Brenner.",
+      "year": "2018 (accepted 2017)",
+      "identifiers": {
+        "doi": "10.1111/jcmm.13295",
+        "pmid": null,
+        "pmcid": "PMC5742720"
+      },
+      "stable_urls": [
+        "https://doi.org/10.1111/jcmm.13295",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5742720/"
+      ],
+      "access_status": "Open-access full-text PDF was accessible and read.",
+      "full_text_sections_or_materials_read": [
+        "Abstract",
+        "Materials and Methods: specimen preparation, impact loading and treatment, biomarker and histology methods",
+        "Results on BMP7/IGF-1/FGF18 gene-expression directions and growth-factor treatment",
+        "Discussion and figure captions"
+      ],
+      "evidence_class": [
+        "human OA cartilage explant intervention",
+        "acute post-traumatic explant model"
+      ],
+      "findings": "Full-thickness cartilage explants from 24 knee-replacement patients (mean age 70) received 0.59-J impact and were cultured up to 14 days. BMP7 increased ACAN and COL2A1 after impact; seven-day treatment produced only moderate recovery, with BMP7 best. FGF18 induced multiple catabolic genes and COL1A1 in unimpacted tissue and suppressed ACAN/COL2A1 in impacted explants. Growth factors were refreshed every 2–3 days.",
+      "desired_perturbation": "BMP7: local, bounded activation. FGF18: activation requires direct dose/state-specific falsification before prioritization.",
+      "strength_and_limits": "Direct functional human tissue, matrix biomarkers and histology. Acute impact rather than chronic OA, no full joint mechanics, modest short follow-up and repeated culture dosing; no evidence for infrequent durable administration."
+    },
+    {
+      "id": "hpgd_cartilage_expression_conference_2024",
+      "title": "Role and Expression of 15-Prostaglandin Dehydrogenase in Cartilage tissue",
+      "authors": "Sami Alsabri, Mehdi Najar, Mohamed Benderdour, Jean-Pierre Pelletier, Johanne Martel-Pelletier, Frédéric Lavoie, Detlev Grabs, Hassan Fahmi.",
+      "year": "2024",
+      "identifiers": {"doi": "10.1016/j.jacl.2024.04.109", "pmid": null, "pmcid": null},
+      "stable_urls": [
+        "https://doi.org/10.1016/j.jacl.2024.04.109",
+        "https://www.sciencedirect.com/science/article/pii/S1933287424001569"
+      ],
+      "access_status": "Conference-supplement abstract and program metadata only; the full ScienceDirect record was not accessible. No full paper or supplementary methods were located.",
+      "full_text_sections_or_materials_read": ["Abstract text and bibliographic record", "Conference program author listing"],
+      "evidence_class": ["human OA versus healthy cartilage cross-sectional expression", "IL-1β-treated human OA chondrocyte expression", "in vitro inhibitor perturbation reported in a conference abstract"],
+      "findings": "The abstract reports lower 15-PGDH in OA than healthy human and murine cartilage, and IL-1β-mediated downregulation in human OA chondrocytes. It reports that treatment with 18β-glycyrrhetinic acid (18β-GA), used as a 15-PGDH inhibitor, increased iNOS, COX-2/PTGS2 and mPGES1 while reducing COL2 and aggrecan. Sample sizes, inhibitor target engagement, dose-response and selectivity are not given in the abstract.",
+      "desired_perturbation": "This is directional counterevidence to HPGD inhibition; repeat with a selective inhibitor, direct enzyme/PGE2 pharmacodynamics and genetic perturbation before using it to reverse target direction.",
+      "strength_and_limits": "Human tissue and human chondrocyte context is relevant, but the evidence is abstract-only with no sample sizes or specificity data. 18β-GA has pharmacology beyond HPGD, so the reported catabolic response cannot be assigned confidently to on-target inhibition."
+    },
+    {
+      "id": "clk2_inhibitor_knee_oa_2024",
+      "title": "Structure-Guided Discovery of Potent and Selective CLK2 Inhibitors for the Treatment of Knee Osteoarthritis",
+      "authors": "Yongqiang Sun, Tianxing Hu, Mengdi Zhang, Jiaxing Song, Zhen Qin, Mai Liu, Jinliang Ji, Zhiyu Li, Zhixia Qiu, Jinlei Bian.",
+      "year": "2024",
+      "identifiers": {"doi": "10.1021/acs.jmedchem.3c02092", "pmid": "38500250", "pmcid": null},
+      "stable_urls": [
+        "https://doi.org/10.1021/acs.jmedchem.3c02092",
+        "https://pubmed.ncbi.nlm.nih.gov/38500250/",
+        "https://pubs.acs.org/doi/10.1021/acs.jmedchem.3c02092"
+      ],
+      "access_status": "Primary abstract, bibliographic metadata and supplementary-information listing were accessible; full article was not open-access in this review and was not read.",
+      "full_text_sections_or_materials_read": ["PubMed/ACS abstract and bibliographic metadata", "Supplementary-information record only"],
+      "evidence_class": ["target-directed medicinal chemistry and biochemical inhibition", "in vitro OA-related chondrocyte intervention", "animal OA intervention"],
+      "findings": "The authors report the indazole inhibitor LQ23 with CLK2 IC50 1.4 nM and greater than 70-fold selectivity over CLK3, alongside in vitro and in vivo anti-OA effects, reduced inflammatory cytokines and cartilage-degradation enzymes, and improved cartilage readouts with CLK2/Wnt-pathway changes.",
+      "desired_perturbation": "CLK2 inhibition, with direct human OA cartilage target-engagement and matrix-function validation as the next discriminator.",
+      "strength_and_limits": "Mechanistically directed pharmacology and animal intervention are useful preclinical target evidence. Full text was not reviewed; no human OA causal genetics, human explant response or durable post-washout load-bearing repair was verified."
+    },
+    {
+      "id": "adamts5_nanobody_human_explant_2020",
+      "title": "The Anti-ADAMTS-5 Nanobody M6495 Protects Cartilage Degradation Ex Vivo",
+      "authors": "Anne Sofie Siebuhr, Daniela Werkmann, Anne-C. Bay-Jensen, Christian S. Thudium, Morten Asser Karsdal, Benedikte Serruys, Christoph Ladel, Martin Michaelis, Sven Lindemann.",
+      "year": "2020",
+      "identifiers": {"doi": "10.3390/ijms21175992", "pmid": "32825512", "pmcid": "PMC7503673"},
+      "stable_urls": [
+        "https://doi.org/10.3390/ijms21175992",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503673/",
+        "https://www.mdpi.com/1422-0067/21/17/5992"
+      ],
+      "access_status": "Full open-access publisher text read, including abstract, specificity/results, Discussion and Methods.",
+      "full_text_sections_or_materials_read": ["Abstract and Introduction", "Results: M6495 specificity, human OA/bovine/healthy cartilage turnover and co-culture", "Discussion and limitations", "Materials and Methods"],
+      "evidence_class": ["selective target pharmacology", "human OA cartilage explant intervention", "bovine cartilage/synovium co-culture intervention"],
+      "findings": "Human OA cartilage explants (n=8; healthy human n=1) and bovine explants were cultured up to 21 days under cytokine stimulation with M6495. In human OA explants it dose-dependently reduced huARGS; exAGNxI showed a general lowering trend rather than a clearly significant dose response. Cytokine-induced GAG release decreased. Human OA type-II collagen degradation C2M fell with dose, while formation PRO-C2 was unchanged. The authors characterize the mechanism as anti-catabolic preservation.",
+      "desired_perturbation": "Selective ADAMTS5 inhibition to limit aggrecan loss; test as a preservation/complement mechanism, not as a stand-alone matrix-regeneration claim.",
+      "strength_and_limits": "Direct human OA explant functional pharmacology and defined selectivity. The study did not show increased collagen formation, load-bearing mechanical recovery or durable repair after washout. Multiple authors were affiliated with Nordic Bioscience, Merck or Ablynx."
+    },
+    {
+      "id": "adamts5_human_genetics_null_2008",
+      "title": "Genetic variation including nonsynonymous polymorphisms of a major aggrecanase, ADAMTS-5, in susceptibility to osteoarthritis",
+      "authors": "Julio Rodriguez-Lopez et al.",
+      "year": "2008",
+      "identifiers": {"doi": "10.1002/art.23201", "pmid": "18240210", "pmcid": null},
+      "stable_urls": ["https://doi.org/10.1002/art.23201", "https://pubmed.ncbi.nlm.nih.gov/18240210/"],
+      "access_status": "PubMed abstract and bibliographic record read; full article was not accessed.",
+      "full_text_sections_or_materials_read": ["Abstract and bibliographic record"],
+      "evidence_class": ["human OA susceptibility genetics", "replication/counterevidence for target-level genetic causality"],
+      "findings": "Across four European case-control collections (2715 OA cases and 1185 controls), an initial rs226794 trend did not replicate; the reported analyses found no association with hip or hand OA or with the tested SNP/haplotype set. The authors interpret the results as evidence against ADAMTS5 sequence variation as an OA susceptibility determinant.",
+      "desired_perturbation": "No genetic direction is supported by this study. It weakens human inherited-risk evidence for ADAMTS5 but does not test whether enzyme inhibition protects cartilage after disease begins.",
+      "strength_and_limits": "Large historical human genetic comparator with explicit null/failed replication; susceptibility association does not directly measure disease-stage protease activity or therapeutic target validity."
+    },
+    {
+      "id": "pge2_low_dose_human_cartilage_2007",
+      "title": "Prostaglandin PGE2 at very low concentrations suppresses collagen cleavage in cultured human osteoarthritic articular cartilage: This involves a decrease in expression of proinflammatory genes, collagenases and COL10A1, a gene linked to chondrocyte hypertrophy",
+      "authors": "E. V. Tchetina, J. A. Di Battista, D. J. Zukor, J. Antoniou, A. R. Poole.",
+      "year": "2007",
+      "identifiers": {
+        "doi": null,
+        "pmid": "17683641",
+        "pmcid": null
+      },
+      "stable_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/17683641/"
+      ],
+      "access_status": "Bibliographic citation and title were available in the HPGD Science paper reference list. PubMed/PMC full-text retrieval was blocked in this session; article sections and detailed methods were not read. DOI/PMCID were not verified.",
+      "full_text_sections_or_materials_read": [
+        "Citation in the Science HPGD paper reference list",
+        "Title-level result only"
+      ],
+      "evidence_class": [
+        "human OA cartilage explant pharmacology",
+        "PGE2 concentration-response context"
+      ],
+      "findings": "The title reports that very low PGE2 concentrations suppress collagen cleavage in cultured human OA cartilage, supporting a non-monotonic exposure model. No quantitative dose range is asserted here because the full text was not accessible.",
+      "desired_perturbation": "Measure local PGE2 exposure over time and define a therapeutic window for HPGD inhibition rather than maximizing PGE2.",
+      "strength_and_limits": "Relevant human cartilage dose-context signal, but only title/citation-level material was accessible in this run; it is not used as decisive efficacy evidence."
+    }
+  ],
+  "prioritized_falsification_experiments": [
+    {
+      "rank": 1,
+      "question": "Can a brief local HPGD-inhibitor pulse create mechanically durable adult human OA cartilage after washout?",
+      "design": "Paired human OA osteochondral explants in a cyclic-compression bioreactor; compare vehicle, a brief selective PGDHi pulse, the published repeat schedule, 18β-GA, and an orthogonal HPGD genetic perturbation in matched chondrocytes. Track 15-PGDH protein/activity and PGE2 through washout, plus iNOS, COX-2/PTGS2, mPGES1, sulfated GAG, ACAN/COL2A1, collagen I/X, inflammatory/catabolic mediators and compressive stiffness for at least four weeks.",
+      "falsifier": "Selective pharmacologic and genetic HPGD suppression fails to reproduce matrix/mechanical benefit, or matches the abstract's inflammatory/catabolic response; alternatively, the benefit disappears after washout or requires persistent PGE2 elevation."
+    },
+    {
+      "rank": 2,
+      "question": "Does local intermittent inhibition remain effective and safe in adult OA under long post-dose observation?",
+      "design": "Aged and post-traumatic OA mice; compare brief intra-articular pulse with repeated local dosing at matched target engagement. Stop treatment and follow cartilage histology, type-II collagen, GAG, compressive mechanics, gait/pain, serum PGE2 and periosteal/whole-joint changes for 8–12 weeks after washout.",
+      "falsifier": "No lasting structural/mechanical effect after washout, or systemic/periosteal harm emerges at the exposure needed for repair."
+    },
+    {
+      "rank": 3,
+      "question": "Do genetic and growth-factor candidates repair adult cartilage rather than only alter OA risk markers?",
+      "design": "Use matched adult human OA explants to test ALDH1A2 restoration, GDF5 restoration, CLK2 inhibition and ADAMTS5 inhibition as separate arms under cyclic compression; include BMP7 as an exploratory comparator. Measure matrix synthesis and cleavage, tissue stiffness, hypertrophy/fibrosis, retinoic-acid output and post-washout persistence. Revisit FGF18 after the clinical reader integrates randomized-trial evidence.",
+      "falsifier": "A candidate's predicted perturbation fails to improve loaded matrix function after washout, drives hypertrophy/fibrosis, or only suppresses degradation without evidence of repair when the goal requires regeneration."
+    }
+  ],
+  "caveats": [
+    "The newest GWAS and tissue-eQTL results prioritize OA disease risk and effector genes; they do not by themselves establish cartilage regeneration.",
+    "Open Targets MONDO_0005178 counts and leaders were supplied by the user and were not independently refreshed; target rankings are not regeneration-specific.",
+    "GSE114007, GSE57218 and GSE104782 summaries are public GEO analyses computed by Main; this reader did not independently reanalyze them. The HPGD results do not establish robust overexpression. Main's paired FGF18 expression result is positive; activation is the stated direction.",
+    "Science primary-body Results/Discussion/Methods-summary text was read from a PMC-indexed full-text extraction. The official supplement download failed; relevant supplementary Methods were read from the user-specified nonofficial mirror PDF. The publisher main-text PDF was not obtained.",
+    "The HPGD 2024 counterevidence is a conference abstract with no visible sample sizes or demonstrated 18β-GA target selectivity.",
+    "FGF18 cross-target priority awaits the clinical reader's randomized-trial evidence; the acute-impact explant result is mechanism-specific counterevidence only.",
+    "No clinical-trial review was performed."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-14T10:43:06.446099+00:00",
+  "seeds": [
+    20261221,
+    20261222,
+    20261223
+  ],
+  "exhaustiveness": 32,
+  "structures": [
+    "6SWQ",
+    "6SWO"
+  ],
+  "compounds": [
+    "GSK778",
+    "gsk778_hydroxymethyl",
+    "r1_hydroxymethyl_para_aza"
+  ],
+  "selection_reason": "Confirm the lower-mass hydroxymethyl hypothesis and its lower-cLogP aza refinement with matched parent controls; retain the unmodified pyrrolidine network motif. The beta-CF2 design has worse solubility/hERG model signals and remains a negative design result.",
+  "scope": "Independent receptor conformations and seeds test pose robustness; failed domain-selectivity calibration prevents numerical selectivity claims."
+}

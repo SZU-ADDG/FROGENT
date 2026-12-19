@@ -1,0 +1,104 @@
+[
+  {
+    "structure": "6SWN",
+    "compound": "GSK778",
+    "seed": 20261214,
+    "policy": "First Vina-ranked pose with a PLIP hydrogen bond to conserved ASN140/ASN429",
+    "checked_poses": [
+      {
+        "rank": 1,
+        "anchor_hbond": true
+      }
+    ],
+    "selected_rank": 1,
+    "selected_native_rmsd_angstrom": 1.0018593807365852,
+    "pass_2A": true
+  },
+  {
+    "structure": "6SWN",
+    "compound": "GSK778",
+    "seed": 20261215,
+    "policy": "First Vina-ranked pose with a PLIP hydrogen bond to conserved ASN140/ASN429",
+    "checked_poses": [
+      {
+        "rank": 1,
+        "anchor_hbond": true
+      }
+    ],
+    "selected_rank": 1,
+    "selected_native_rmsd_angstrom": 1.0831511633234066,
+    "pass_2A": true
+  },
+  {
+    "structure": "6SWN",
+    "compound": "GSK778",
+    "seed": 20261216,
+    "policy": "First Vina-ranked pose with a PLIP hydrogen bond to conserved ASN140/ASN429",
+    "checked_poses": [
+      {
+        "rank": 1,
+        "anchor_hbond": true
+      }
+    ],
+    "selected_rank": 1,
+    "selected_native_rmsd_angstrom": 1.0200889716575845,
+    "pass_2A": true
+  },
+  {
+    "structure": "6SWP",
+    "compound": "GSK046",
+    "seed": 20261214,
+    "policy": "First Vina-ranked pose with a PLIP hydrogen bond to conserved ASN140/ASN429",
+    "checked_poses": [
+      {
+        "rank": 1,
+        "anchor_hbond": false
+      },
+      {
+        "rank": 2,
+        "anchor_hbond": true
+      }
+    ],
+    "selected_rank": 2,
+    "selected_native_rmsd_angstrom": 8.82026239342644,
+    "pass_2A": false
+  },
+  {
+    "structure": "6SWP",
+    "compound": "GSK046",
+    "seed": 20261215,
+    "policy": "First Vina-ranked pose with a PLIP hydrogen bond to conserved ASN140/ASN429",
+    "checked_poses": [
+      {
+        "rank": 1,
+        "anchor_hbond": false
+      },
+      {
+        "rank": 2,
+        "anchor_hbond": true
+      }
+    ],
+    "selected_rank": 2,
+    "selected_native_rmsd_angstrom": 7.538865132734793,
+    "pass_2A": false
+  },
+  {
+    "structure": "6SWP",
+    "compound": "GSK046",
+    "seed": 20261216,
+    "policy": "First Vina-ranked pose with a PLIP hydrogen bond to conserved ASN140/ASN429",
+    "checked_poses": [
+      {
+        "rank": 1,
+        "anchor_hbond": false
+      },
+      {
+        "rank": 2,
+        "anchor_hbond": true
+      }
+    ],
+    "selected_rank": 2,
+    "selected_native_rmsd_angstrom": 7.63052165970998,
+    "pass_2A": false
+  }
+]

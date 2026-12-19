@@ -204,7 +204,7 @@ def _first_text(item, names):
 
 
 def _ligand_feature(item):
-    direct = _first_text(item, ("ligcarbonidx", "ligatomidx", "lig_idx", "ligandidx"))
+    direct = _first_text(item, ("ligcarbonidx", "ligatomidx", "lig_idx", "ligandidx", "don_idx"))
     if direct:
         return direct
     indexes = tuple(value.text.strip() for value in item.findall("./lig_idx_list/idx")

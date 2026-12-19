@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-12-14T10:37:30.063978+00:00",
+  "advanced": [
+    "fraggen_01",
+    "fraggen_03"
+  ],
+  "rationale": "The carboxylate and primary-amide growth vectors lower the hERG model signal and cLogP; both preserve the parent graph and stereochemistry. Test the carboxylate as a plausible zwitterion and compare model sensitivity to chemical form before nomination.",
+  "deprioritized": {
+    "fraggen_02": "Added basic amine, high hERG signal and a permeability tradeoff despite a favorable solubility signal.",
+    "fraggen_04": "Adds mass with little hERG signal change; the smaller core hydroxymethyl hypothesis already tests polarity.",
+    "fraggen_05": "Largest generated structure with little hERG signal change."
+  },
+  "scope": "Knowledge-guided ranking of computational hypotheses; no measured pKa, solubility, potency or safety."
+}

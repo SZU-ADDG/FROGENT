@@ -145,12 +145,11 @@ def _hydrogen_pairs(text, atoms, mapping):
     if len(tokens) % 2 or any(not item.isdigit() for item in tokens):
         raise ValueError("pose hydrogen-parent mapping is malformed")
     pairs = tuple(zip(map(int, tokens[::2]), map(int, tokens[1::2])))
-    parents = {serial: index for index, serial in mapping.items()}
     if (len({item[1] for item in pairs}) != len(pairs)
             or {item[1] for item in pairs} != hydrogen_serials
-            or any(parent not in parents for parent, _ in pairs)):
+            or any(parent not in mapping for parent, _ in pairs)):
         raise ValueError("pose hydrogen-parent mapping does not match pose atoms")
-    return tuple((parents[parent], atoms[hydrogen]) for parent, hydrogen in pairs)
+    return tuple((parent, atoms[hydrogen]) for parent, hydrogen in pairs)
 
 
 def _atom_record(serial, atom, source, residue, chain, number):
@@ -181,6 +180,9 @@ def _pdb_atom_identity(serial, symbol, index):
 
 
 def _conect(molecule, start):
+    chem, _ = _rdkit()
+    molecule = chem.Mol(molecule)
+    chem.Kekulize(molecule, clearAromaticFlags=True)
     values = []
     for bond in molecule.GetBonds():
         left, right = start + bond.GetBeginAtomIdx(), start + bond.GetEndAtomIdx()

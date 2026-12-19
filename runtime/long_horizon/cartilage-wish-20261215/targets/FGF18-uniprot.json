@@ -1,0 +1,2568 @@
+{
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "O76093",
+  "secondaryAccessions": [
+    "D3DQL7",
+    "Q6UWF1"
+  ],
+  "uniProtkbId": "FGF18_HUMAN",
+  "entryAudit": {
+    "firstPublicDate": "1999-07-15",
+    "lastAnnotationUpdateDate": "2026-11-04",
+    "lastSequenceUpdateDate": "1998-11-01",
+    "entryVersion": 194,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 5.0,
+  "organism": {
+    "scientificName": "Homo sapiens",
+    "commonName": "Human",
+    "taxonId": 9606,
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Chordata",
+      "Craniata",
+      "Vertebrata",
+      "Euteleostomi",
+      "Mammalia",
+      "Eutheria",
+      "Euarchontoglires",
+      "Primates",
+      "Haplorrhini",
+      "Catarrhini",
+      "Hominidae",
+      "Homo"
+    ]
+  },
+  "proteinExistence": "1: Evidence at protein level",
+  "proteinDescription": {
+    "recommendedName": {
+      "fullName": {
+        "value": "Fibroblast growth factor 18"
+      },
+      "shortNames": [
+        {
+          "value": "FGF-18"
+        }
+      ]
+    },
+    "alternativeNames": [
+      {
+        "fullName": {
+          "value": "zFGF5"
+        }
+      }
+    ],
+    "flag": "Precursor"
+  },
+  "genes": [
+    {
+      "geneName": {
+        "value": "FGF18"
+      },
+      "orfNames": [
+        {
+          "value": "UNQ420/PRO856"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16597617"
+            }
+          ],
+          "value": "Plays an important role in the regulation of cell proliferation, cell differentiation and cell migration. Required for normal ossification and bone development. Stimulates hepatic and intestinal proliferation"
+        }
+      ],
+      "commentType": "FUNCTION"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16597617"
+            }
+          ],
+          "value": "Interacts with FGFR3 and FGFR4"
+        }
+      ],
+      "commentType": "SUBUNIT"
+    },
+    {
+      "commentType": "SUBCELLULAR LOCATION",
+      "subcellularLocations": [
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ],
+            "value": "Secreted",
+            "id": "SL-0243"
+          }
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Belongs to the heparin-binding growth factors family"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    }
+  ],
+  "features": [
+    {
+      "type": "Signal",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 27,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ]
+    },
+    {
+      "type": "Chain",
+      "location": {
+        "start": {
+          "value": 28,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 207,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Fibroblast growth factor 18",
+      "featureId": "PRO_0000008990"
+    },
+    {
+      "type": "Region",
+      "location": {
+        "start": {
+          "value": 157,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 186,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Disordered",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "SAM",
+          "id": "MobiDB-lite"
+        }
+      ]
+    },
+    {
+      "type": "Compositional bias",
+      "location": {
+        "start": {
+          "value": 164,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 174,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Basic and acidic residues",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "SAM",
+          "id": "MobiDB-lite"
+        }
+      ]
+    },
+    {
+      "type": "Glycosylation",
+      "location": {
+        "start": {
+          "value": 39,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 39,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "N-linked (GlcNAc...) asparagine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ],
+      "featureId": ""
+    },
+    {
+      "type": "Glycosylation",
+      "location": {
+        "start": {
+          "value": 137,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 137,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "N-linked (GlcNAc...) asparagine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ],
+      "featureId": ""
+    },
+    {
+      "type": "Disulfide bond",
+      "location": {
+        "start": {
+          "value": 109,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 127,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "Reference",
+          "id": "Ref.9"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 52,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 59,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 60,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 62,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 63,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 68,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 73,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 77,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 82,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 84,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 86,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 90,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 94,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 101,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 102,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 104,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 107,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 110,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 116,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 120,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 125,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 127,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 129,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 133,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 139,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 146,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 162,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 164,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 170,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 172,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 174,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 177,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4CJM"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "id": "KW-0002",
+      "category": "Technical term",
+      "name": "3D-structure"
+    },
+    {
+      "id": "KW-1015",
+      "category": "PTM",
+      "name": "Disulfide bond"
+    },
+    {
+      "id": "KW-0325",
+      "category": "PTM",
+      "name": "Glycoprotein"
+    },
+    {
+      "id": "KW-0339",
+      "category": "Molecular function",
+      "name": "Growth factor"
+    },
+    {
+      "id": "KW-1267",
+      "category": "Technical term",
+      "name": "Proteomics identification"
+    },
+    {
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    },
+    {
+      "id": "KW-0964",
+      "category": "Cellular component",
+      "name": "Secreted"
+    },
+    {
+      "id": "KW-0732",
+      "category": "Domain",
+      "name": "Signal"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "9742123",
+        "citationType": "journal article",
+        "authors": [
+          "Hu M.C.-T.",
+          "Qiu W.R.",
+          "Wang Y.-P.",
+          "Hill D.",
+          "Ring B.D.",
+          "Scully S.",
+          "Bolon B.",
+          "Derose M.",
+          "Luethy R.",
+          "Simonet W.S.",
+          "Arakawa T.",
+          "Danilenko D.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "9742123"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1128/mcb.18.10.6063"
+          }
+        ],
+        "title": "FGF-18, a novel member of the fibroblast growth factor family, stimulates hepatic and intestinal proliferation.",
+        "publicationDate": "1998",
+        "journal": "Mol. Cell. Biol.",
+        "firstPage": "6063",
+        "lastPage": "6074",
+        "volume": "18"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]"
+      ]
+    },
+    {
+      "referenceNumber": 2,
+      "citation": {
+        "id": "9660775",
+        "citationType": "journal article",
+        "authors": [
+          "Ohbayashi N.",
+          "Hoshikawa M.",
+          "Kimura S.",
+          "Yamasaki M.",
+          "Fukui S.",
+          "Ito N."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "9660775"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1074/jbc.273.29.18161"
+          }
+        ],
+        "title": "Structure and expression of the mRNA encoding a novel fibroblast growth factor, FGF-18.",
+        "publicationDate": "1998",
+        "journal": "J. Biol. Chem.",
+        "firstPage": "18161",
+        "lastPage": "18164",
+        "volume": "273"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]"
+      ],
+      "referenceComments": [
+        {
+          "value": "Lung",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 3,
+      "citation": {
+        "id": "CI-3HBD0F7OD7Q6",
+        "citationType": "submission",
+        "authors": [
+          "Deisher T.",
+          "Conklin D.",
+          "Raymond F.",
+          "Bukowski T.",
+          "Holderman S.",
+          "Hansen B.",
+          "Sheppard P.",
+          "O'Hara P."
+        ],
+        "title": "Homo sapiens homologue of fibroblast growth factor.",
+        "publicationDate": "DEC-1999",
+        "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]"
+      ]
+    },
+    {
+      "referenceNumber": 4,
+      "citation": {
+        "id": "CI-54UTT6AFSFO1R",
+        "citationType": "submission",
+        "authors": [
+          "Kalnine N.",
+          "Chen X.",
+          "Rolfs A.",
+          "Halleck A.",
+          "Hines L.",
+          "Eisenstein S.",
+          "Koundinya M.",
+          "Raphael J.",
+          "Moreira D.",
+          "Kelley T.",
+          "LaBaer J.",
+          "Lin Y.",
+          "Phelan M.",
+          "Farmer A."
+        ],
+        "title": "Cloning of human full-length CDSs in BD Creator(TM) system donor vector.",
+        "publicationDate": "OCT-2004",
+        "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+      ]
+    },
+    {
+      "referenceNumber": 5,
+      "citation": {
+        "id": "CI-5GBD0VIIJ7C63",
+        "citationType": "submission",
+        "authors": [
+          "Mural R.J.",
+          "Istrail S.",
+          "Sutton G.G.",
+          "Florea L.",
+          "Halpern A.L.",
+          "Mobarry C.M.",
+          "Lippert R.",
+          "Walenz B.",
+          "Shatkay H.",
+          "Dew I.",
+          "Miller J.R.",
+          "Flanigan M.J.",
+          "Edwards N.J.",
+          "Bolanos R.",
+          "Fasulo D.",
+          "Halldorsson B.V.",
+          "Hannenhalli S.",
+          "Turner R.",
+          "Yooseph S.",
+          "Lu F.",
+          "Nusskern D.R.",
+          "Shue B.C.",
+          "Zheng X.H.",
+          "Zhong F.",
+          "Delcher A.L.",
+          "Huson D.H.",
+          "Kravitz S.A.",
+          "Mouchard L.",
+          "Reinert K.",
+          "Remington K.A.",
+          "Clark A.G.",
+          "Waterman M.S.",
+          "Eichler E.E.",
+          "Adams M.D.",
+          "Hunkapiller M.W.",
+          "Myers E.W.",
+          "Venter J.C."
+        ],
+        "publicationDate": "SEP-2005",
+        "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+      ]
+    },
+    {
+      "referenceNumber": 6,
+      "citation": {
+        "id": "15489334",
+        "citationType": "journal article",
+        "authoringGroup": [
+          "The MGC Project Team"
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15489334"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1101/gr.2596504"
+          }
+        ],
+        "title": "The status, quality, and expansion of the NIH full-length cDNA project: the Mammalian Gene Collection (MGC).",
+        "publicationDate": "2004",
+        "journal": "Genome Res.",
+        "firstPage": "2121",
+        "lastPage": "2127",
+        "volume": "14"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+      ],
+      "referenceComments": [
+        {
+          "value": "Ovary",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 7,
+      "citation": {
+        "id": "12975309",
+        "citationType": "journal article",
+        "authors": [
+          "Clark H.F.",
+          "Gurney A.L.",
+          "Abaya E.",
+          "Baker K.",
+          "Baldwin D.T.",
+          "Brush J.",
+          "Chen J.",
+          "Chow B.",
+          "Chui C.",
+          "Crowley C.",
+          "Currell B.",
+          "Deuel B.",
+          "Dowd P.",
+          "Eaton D.",
+          "Foster J.S.",
+          "Grimaldi C.",
+          "Gu Q.",
+          "Hass P.E.",
+          "Heldens S.",
+          "Huang A.",
+          "Kim H.S.",
+          "Klimowski L.",
+          "Jin Y.",
+          "Johnson S.",
+          "Lee J.",
+          "Lewis L.",
+          "Liao D.",
+          "Mark M.R.",
+          "Robbie E.",
+          "Sanchez C.",
+          "Schoenfeld J.",
+          "Seshagiri S.",
+          "Simmons L.",
+          "Singh J.",
+          "Smith V.",
+          "Stinson J.",
+          "Vagts A.",
+          "Vandlen R.L.",
+          "Watanabe C.",
+          "Wieand D.",
+          "Woods K.",
+          "Xie M.-H.",
+          "Yansura D.G.",
+          "Yi S.",
+          "Yu G.",
+          "Yuan J.",
+          "Zhang M.",
+          "Zhang Z.",
+          "Goddard A.D.",
+          "Wood W.I.",
+          "Godowski P.J.",
+          "Gray A.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "12975309"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1101/gr.1293003"
+          }
+        ],
+        "title": "The secreted protein discovery initiative (SPDI), a large-scale effort to identify novel human secreted and transmembrane proteins: a bioinformatics assessment.",
+        "publicationDate": "2003",
+        "journal": "Genome Res.",
+        "firstPage": "2265",
+        "lastPage": "2270",
+        "volume": "13"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA] OF 1-156"
+      ]
+    },
+    {
+      "referenceNumber": 8,
+      "citation": {
+        "id": "16597617",
+        "citationType": "journal article",
+        "authors": [
+          "Zhang X.",
+          "Ibrahimi O.A.",
+          "Olsen S.K.",
+          "Umemori H.",
+          "Mohammadi M.",
+          "Ornitz D.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "16597617"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1074/jbc.m601252200"
+          }
+        ],
+        "title": "Receptor specificity of the fibroblast growth factor family. The complete mammalian FGF family.",
+        "publicationDate": "2006",
+        "journal": "J. Biol. Chem.",
+        "firstPage": "15694",
+        "lastPage": "15700",
+        "volume": "281"
+      },
+      "referencePositions": [
+        "INTERACTION WITH FGFR3 AND FGFR4",
+        "FUNCTION IN STIMULATION OF CELL PROLIFERATION"
+      ]
+    },
+    {
+      "referenceNumber": 9,
+      "citation": {
+        "id": "CI-C63C1LPB7KCBE",
+        "citationType": "submission",
+        "authors": [
+          "Vilbois F."
+        ],
+        "publicationDate": "MAR-2010",
+        "submissionDatabase": "UniProtKB"
+      },
+      "referencePositions": [
+        "IDENTIFICATION BY MASS SPECTROMETRY",
+        "DISULFIDE BOND"
+      ]
+    },
+    {
+      "referenceNumber": 10,
+      "citation": {
+        "id": "20094046",
+        "citationType": "journal article",
+        "authors": [
+          "Turner N.",
+          "Grose R."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "20094046"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/nrc2780"
+          }
+        ],
+        "title": "Fibroblast growth factor signalling: from development to cancer.",
+        "publicationDate": "2010",
+        "journal": "Nat. Rev. Cancer",
+        "firstPage": "116",
+        "lastPage": "129",
+        "volume": "10"
+      },
+      "referencePositions": [
+        "REVIEW"
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "AF075292",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAC62240.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AB007422",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "BAA31986.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AF211188",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAF22977.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "BT019570",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAV38377.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "BT019571",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAV38378.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "CH471062",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "EAW61441.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "Genomic_DNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "CH471062",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "EAW61442.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "Genomic_DNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "BC006245",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAH06245.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AY358811",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAQ89954.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "CCDS",
+      "id": "CCDS4378.1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_003853.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_003862.3"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "4CJM",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.70 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=50-190"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SMR",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioGRID",
+      "id": "114344",
+      "properties": [
+        {
+          "key": "Interactions",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "database": "FunCoup",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Number of interactors",
+          "value": "968"
+        }
+      ]
+    },
+    {
+      "database": "IntAct",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Interactions",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "NDEx",
+      "id": "IQUERY-CP-FGF18",
+      "properties": [
+        {
+          "key": "Evidences",
+          "value": "15 NDEx IQuery Curated Pathways"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "9606.ENSP00000274625",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GlyCosmos",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "glycosylation",
+          "value": "2 sites, No reported glycans"
+        }
+      ]
+    },
+    {
+      "database": "GlyGen",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "glycosylation",
+          "value": "3 sites, 1 O-linked glycan (1 site)"
+        }
+      ]
+    },
+    {
+      "database": "iPTMnet",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PhosphoSitePlus",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioMuta",
+      "id": "FGF18",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MassIVE",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PaxDb",
+      "id": "9606-ENSP00000274625",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PeptideAtlas",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Antibodypedia",
+      "id": "16955",
+      "properties": [
+        {
+          "key": "antibodies",
+          "value": "241 antibodies from 33 providers"
+        }
+      ]
+    },
+    {
+      "database": "DNASU",
+      "id": "8817",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000274625.6",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000274625.5"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000156427.9"
+        }
+      ]
+    },
+    {
+      "database": "GeneID",
+      "id": "8817",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "KEGG",
+      "id": "hsa:8817",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MANE-Select",
+      "id": "ENST00000274625.6",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000274625.5"
+        },
+        {
+          "key": "RefSeqNucleotideId",
+          "value": "NM_003862.3"
+        },
+        {
+          "key": "RefSeqProteinId",
+          "value": "NP_003853.1"
+        }
+      ]
+    },
+    {
+      "database": "UCSC",
+      "id": "uc003mbk.4",
+      "properties": [
+        {
+          "key": "OrganismName",
+          "value": "human"
+        }
+      ]
+    },
+    {
+      "database": "AGR",
+      "id": "HGNC:3674",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "ClinPGx",
+      "id": "PA28113",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CTD",
+      "id": "8817",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DisGeNET",
+      "id": "8817",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GeneCards",
+      "id": "FGF18",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "HGNC",
+      "id": "HGNC:3674",
+      "properties": [
+        {
+          "key": "GeneName",
+          "value": "FGF18"
+        }
+      ]
+    },
+    {
+      "database": "HPA",
+      "id": "ENSG00000156427",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "Tissue enhanced (heart)"
+        }
+      ]
+    },
+    {
+      "database": "MIM",
+      "id": "603726",
+      "properties": [
+        {
+          "key": "Type",
+          "value": "gene"
+        }
+      ]
+    },
+    {
+      "database": "OpenTargets",
+      "id": "ENSG00000156427",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "VEuPathDB",
+      "id": "HostDB:ENSG00000156427",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "eggNOG",
+      "id": "KOG3885",
+      "properties": [
+        {
+          "key": "ToxonomicScope",
+          "value": "Eukaryota"
+        }
+      ]
+    },
+    {
+      "database": "GeneTree",
+      "id": "ENSGT00940000159553",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "HOGENOM",
+      "id": "CLU_090682_1_0_1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "InParanoid",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OMA",
+      "id": "ACKRNRG",
+      "properties": [
+        {
+          "key": "Fingerprint",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OrthoDB",
+      "id": "5988014at2759",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PAN-GO",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Number of GO annotations",
+          "value": "10 GO annotations based on evolutionary models"
+        }
+      ]
+    },
+    {
+      "database": "PhylomeDB",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PathwayCommons",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-109704",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "PI3K Cascade"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-1257604",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "PIP3 activates AKT signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-1839130",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Signaling by activated point mutants of FGFR3"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-190322",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FGFR4 ligand binding and activation"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-190371",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FGFR3b ligand binding and activation"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-190372",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FGFR3c ligand binding and activation"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-190375",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FGFR2c ligand binding and activation"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-2033519",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Activated point mutants of FGFR2"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-2219530",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Constitutive Signaling by Aberrant PI3K in Cancer"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654221",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Phospholipase C-mediated cascade, FGFR2"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654227",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Phospholipase C-mediated cascade, FGFR3"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654228",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Phospholipase C-mediated cascade, FGFR4"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654695",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "PI-3K cascade:FGFR2"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654699",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "SHC-mediated cascade:FGFR2"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654700",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FRS-mediated FGFR2 signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654704",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "SHC-mediated cascade:FGFR3"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654706",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FRS-mediated FGFR3 signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654710",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "PI-3K cascade:FGFR3"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654712",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FRS-mediated FGFR4 signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654719",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "SHC-mediated cascade:FGFR4"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654720",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "PI-3K cascade:FGFR4"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654727",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Negative regulation of FGFR2 signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654732",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Negative regulation of FGFR3 signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5654733",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Negative regulation of FGFR4 signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5655253",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Signaling by FGFR2 in disease"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5655332",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Signaling by FGFR3 in disease"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5658623",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "FGFRL1 modulation of FGFR1 signaling"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-5673001",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "RAF/MAP kinase cascade"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-6811558",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling"
+        }
+      ]
+    },
+    {
+      "database": "SignaLink",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SIGNOR",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Agora",
+      "id": "ENSG00000156427",
+      "properties": [
+        {
+          "key": "NominatedTarget",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioGRID-ORCS",
+      "id": "8817",
+      "properties": [
+        {
+          "key": "hits",
+          "value": "9 hits in 1146 CRISPR screens"
+        }
+      ]
+    },
+    {
+      "database": "ChiTaRS",
+      "id": "FGF18",
+      "properties": [
+        {
+          "key": "OrganismName",
+          "value": "human"
+        }
+      ]
+    },
+    {
+      "database": "EvolutionaryTrace",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GeneWiki",
+      "id": "FGF18",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GenomeRNAi",
+      "id": "8817",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Pharos",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "DevelopmentLevel",
+          "value": "Tbio"
+        }
+      ]
+    },
+    {
+      "database": "PRO",
+      "id": "PR:O76093",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000005640",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Chromosome 5"
+        }
+      ]
+    },
+    {
+      "database": "RNAct",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "moleculeType",
+          "value": "protein"
+        }
+      ]
+    },
+    {
+      "database": "Bgee",
+      "id": "ENSG00000156427",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "Expressed in tendon of biceps brachii and 116 other cell types or tissues"
+        }
+      ]
+    },
+    {
+      "database": "ExpressionAtlas",
+      "id": "O76093",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "baseline and differential"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005737",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:cytoplasm"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005576",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:extracellular region"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005730",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:nucleolus"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:LIFEdb"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0008083",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:growth factor activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005105",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:type 1 fibroblast growth factor receptor binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "16384934"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005111",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:type 2 fibroblast growth factor receptor binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "16384934"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0009653",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:anatomical structure morphogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "TAS:ProtInc"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000304",
+          "source": "PubMed",
+          "id": "9742123"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0007267",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:cell-cell signaling"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "TAS:ProtInc"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000304",
+          "source": "PubMed",
+          "id": "9742123"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0008543",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:fibroblast growth factor receptor signaling pathway"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0022008",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:neurogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0045766",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of angiogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IGI:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000316",
+          "source": "PubMed",
+          "id": "25449503"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0043536",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of blood vessel endothelial cell migration"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IGI:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000316",
+          "source": "PubMed",
+          "id": "25449503"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0008284",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of cell population proliferation"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:2000546",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of endothelial cell chemotaxis to fibroblast growth factor"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "16756958"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0043406",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of MAP kinase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "16756958"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0043410",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of MAPK cascade"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0030334",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:regulation of cell migration"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0007165",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:signal transduction"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "TAS:ProtInc"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000304",
+          "source": "PubMed",
+          "id": "9742123"
+        }
+      ]
+    },
+    {
+      "database": "CDD",
+      "id": "cd23324",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "beta-trefoil_FGF18"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "2.80.10.50:FF:000007",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Fibroblast growth factor"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "2.80.10.50",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "-"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR002209",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Fibroblast_GF_fam"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR008996",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "IL1/FGF"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR11486",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "FIBROBLAST GROWTH FACTOR"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF00167",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "FGF"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PRINTS",
+      "id": "PR00262",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "IL1HBGF"
+        }
+      ]
+    },
+    {
+      "database": "SMART",
+      "id": "SM00442",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "FGF"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF50353",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Cytokine"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS00247",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "HBGF_FGF"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "MYSAPSACTCLCLHFLLLCFQVQVLVAEENVDFRIHVENQTRARDDVSRKQLRLYQLYSRTSGKHIQVLGRRISARGEDGDKYAQLLVETDTFGSQVRIKGKETEFYLCMNRKGKLVGKPDGTSKECVFIEKVLENNYTALMSAKYSGWYVGFTKKGRPRKGPKTRENQQDVHFMKRYPKGQPELQKPFKYTTVTKRSRRIRPTHPA",
+    "length": 207,
+    "molWeight": 23989,
+    "crc64": "57F69E7B30181500",
+    "md5": "7867B38EC2C29AA1AF022B44D3577B51"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "FUNCTION": 1,
+      "SUBUNIT": 1,
+      "SUBCELLULAR LOCATION": 1,
+      "SIMILARITY": 1
+    },
+    "countByFeatureType": {
+      "Signal": 1,
+      "Chain": 1,
+      "Region": 1,
+      "Compositional bias": 1,
+      "Glycosylation": 2,
+      "Disulfide bond": 1,
+      "Beta strand": 10,
+      "Turn": 2,
+      "Helix": 4
+    },
+    "uniParcId": "UPI000003C116"
+  }
+}

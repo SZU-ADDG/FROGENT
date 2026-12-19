@@ -1,0 +1,49 @@
+{
+  "rigid_cofactor_real_tests": {
+    "schema_version": "rigid-cofactor-test-result-v1",
+    "case_target": "9PFL",
+    "cofactor_residue": "NAD:A:302",
+    "cofactor_inchikey": "BAWFJGJZGIEFAR-NNYOXOHSSA-N",
+    "cofactor_formal_charge": 0,
+    "test_command": "PYTHONDONTWRITEBYTECODE=1 TMPDIR=runtime/long_horizon/cartilage-wish-20261215/cofactor-dev/tmp runtime/long_horizon/brd4-bd1-20261214/venv/bin/python -m unittest discover -s tests -p test_rigid_cofactor.py -v",
+    "test_result": "3 passed",
+    "vina_version": "1.2.7",
+    "vina_validation": "score_only accepted the merged rigid receptor with the real 9PFL native ligand; exit code 0",
+    "scope": "format and engine-read validation only; no affinity claim"
+  },
+  "existing_dynamic_vina_regression": {
+    "command": "python -m unittest discover -s tests -p test_dynamic_vina.py -q",
+    "tests": 8,
+    "result": "passed"
+  },
+  "existing_dynamic_plip_regression": {
+    "command": "python -m unittest discover -s tests -p test_dynamic_plip.py -q",
+    "tests": 6,
+    "result": "passed"
+  },
+  "real_scientific_verification": {
+    "docking_results": 120,
+    "pose_graph_and_stereo": {
+      "pose_count": 1077,
+      "all_exact_canonical_smiles_and_inchikey_pass": true,
+      "all_defined_stereocenters_match_3D": true,
+      "standard_inchikey_alone_used": false,
+      "scope": "All independently restored output poses; unspecified stereocenters remain unspecified. Exact canonical SMILES additionally distinguishes protonation sites merged by Standard InChI."
+    },
+    "native_redocking": "6/6 top1 below2A",
+    "confirmed_top1_severe_clashes": 0,
+    "PLIP": 24,
+    "ADMET_forms": 19,
+    "excluded_property_values": 9,
+    "exposure_scenarios": 72,
+    "precursor_repairs": 2
+  },
+  "new_product_behavior": "FROGENT can retain an identity- and coordinate-verified rigid native cofactor through real Vina preparation. Target-discovery skill now starts from an outcome and preserves conflicting expression/causal evidence.",
+  "not_measured": [
+    "wet efficacy",
+    "new compound affinity",
+    "clinical injection interval",
+    "autonomous FROGENT success rate",
+    "head-to-head agent performance"
+  ]
+}

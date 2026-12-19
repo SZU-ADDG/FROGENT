@@ -1,0 +1,13 @@
+PRIMARY ABSTRACT NOTES — Watson et al., GSK789
+
+Citation
+Robert J. Watson et al. “GSK789: A Selective Inhibitor of the First Bromodomains (BD1) of the Bromo and Extra Terminal Domain (BET) Proteins.” Journal of Medicinal Chemistry. 2020;63(17):9045–9069. DOI: 10.1021/acs.jmedchem.0c00614. PMID: 32691589.
+Identified abstract: https://pubmed.ncbi.nlm.nih.gov/32691589/
+DOI: https://doi.org/10.1021/acs.jmedchem.0c00614
+
+Access boundary
+The PubMed record and its abstract were accessible. The ACS full-text route returned an internal error, so this source's exact abstract-level claim is limited to characterization of GSK789 as a potent, cell-permeable, highly selective BET BD1 inhibitor with in-vitro and cellular activity profiles. The abstract does not state numeric domain potencies.
+
+Numeric values used in the JSON are attributed to the full-text literature discussion in Modukuri et al. 2022, which cites this paper: BROMOscan Kd 16–20 nM across BET BD1 domains, 1,000–6,000-fold preference over BET BD2 domains, and off-family TAF1 BD2 / TAF1L BD2 Kd values of 50 nM / 398 nM. These are not presented as values extracted from the inaccessible Watson et al. text.
+
+No GSK789 synthetic route or detailed SAR is claimed from the abstract-only access in this task.

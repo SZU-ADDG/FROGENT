@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-14T13:08:03.682566+00:00",
+  "reason": "Resolve the formal-charge difference between the earlier CCD auxiliary form and the neutral PubChem (+)-JQ1 reference. Add its opposite enantiomer as a published stereochemical discrimination control.",
+  "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3010259/",
+  "pubchem_cid": 46907787,
+  "structures": [
+    "6SWN",
+    "6SWP"
+  ],
+  "seeds": [
+    20261214,
+    20261215,
+    20261216
+  ],
+  "exhaustiveness": 16,
+  "comparison": "Report paired seed scores and conserved-Asn contacts. Do not convert score differences into potency or claim a native-pose RMSD without an experimental JQ1 pose in the evaluated receptor structure.",
+  "scope": "Reference-form correction and a calibration loop; no third candidate-refinement round. The earlier charged CCD measurements remain preserved separately."
+}

@@ -1,0 +1,332 @@
+[
+  {
+    "pdb": "9PFL",
+    "id": "compound1",
+    "seed": 20261215,
+    "poses": [
+      {
+        "rank": 1,
+        "score": -13.183,
+        "heavy_atom_rmsd_angstrom": 1.0312747032098604
+      },
+      {
+        "rank": 2,
+        "score": -11.354,
+        "heavy_atom_rmsd_angstrom": 4.359003956039788
+      },
+      {
+        "rank": 3,
+        "score": -9.345,
+        "heavy_atom_rmsd_angstrom": 5.806245002040534
+      },
+      {
+        "rank": 4,
+        "score": -9.059,
+        "heavy_atom_rmsd_angstrom": 9.672285666064834
+      },
+      {
+        "rank": 5,
+        "score": -8.982,
+        "heavy_atom_rmsd_angstrom": 11.050496885832343
+      },
+      {
+        "rank": 6,
+        "score": -8.861,
+        "heavy_atom_rmsd_angstrom": 11.388686138697203
+      },
+      {
+        "rank": 7,
+        "score": -7.919,
+        "heavy_atom_rmsd_angstrom": 8.793059282415363
+      },
+      {
+        "rank": 8,
+        "score": -7.236,
+        "heavy_atom_rmsd_angstrom": 7.428655043645444
+      },
+      {
+        "rank": 9,
+        "score": -6.615,
+        "heavy_atom_rmsd_angstrom": 10.992322472159229
+      }
+    ],
+    "method": "Symmetry-aware heavy-atom CalcRMS in the deposited receptor frame, no ligand fitting.",
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "pdb": "9PFL",
+    "id": "compound1",
+    "seed": 20261216,
+    "poses": [
+      {
+        "rank": 1,
+        "score": -12.835,
+        "heavy_atom_rmsd_angstrom": 0.7685071617032369
+      },
+      {
+        "rank": 2,
+        "score": -10.644,
+        "heavy_atom_rmsd_angstrom": 4.4710892749007405
+      },
+      {
+        "rank": 3,
+        "score": -10.611,
+        "heavy_atom_rmsd_angstrom": 5.694872890673581
+      },
+      {
+        "rank": 4,
+        "score": -8.938,
+        "heavy_atom_rmsd_angstrom": 11.465863331007018
+      },
+      {
+        "rank": 5,
+        "score": -8.901,
+        "heavy_atom_rmsd_angstrom": 9.752231412649143
+      },
+      {
+        "rank": 6,
+        "score": -8.857,
+        "heavy_atom_rmsd_angstrom": 11.080192590504684
+      },
+      {
+        "rank": 7,
+        "score": -7.82,
+        "heavy_atom_rmsd_angstrom": 7.905728627401797
+      },
+      {
+        "rank": 8,
+        "score": -7.657,
+        "heavy_atom_rmsd_angstrom": 9.227442497680522
+      },
+      {
+        "rank": 9,
+        "score": -7.429,
+        "heavy_atom_rmsd_angstrom": 8.4934586063051
+      }
+    ],
+    "method": "Symmetry-aware heavy-atom CalcRMS in the deposited receptor frame, no ligand fitting.",
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "pdb": "9PFL",
+    "id": "compound1",
+    "seed": 20261217,
+    "poses": [
+      {
+        "rank": 1,
+        "score": -13.521,
+        "heavy_atom_rmsd_angstrom": 0.6655772794636233
+      },
+      {
+        "rank": 2,
+        "score": -10.915,
+        "heavy_atom_rmsd_angstrom": 4.459647485871975
+      },
+      {
+        "rank": 3,
+        "score": -9.994,
+        "heavy_atom_rmsd_angstrom": 6.015108591531114
+      },
+      {
+        "rank": 4,
+        "score": -9.401,
+        "heavy_atom_rmsd_angstrom": 9.779571864935441
+      },
+      {
+        "rank": 5,
+        "score": -9.398,
+        "heavy_atom_rmsd_angstrom": 6.182771745809133
+      },
+      {
+        "rank": 6,
+        "score": -8.321,
+        "heavy_atom_rmsd_angstrom": 11.741667525577244
+      },
+      {
+        "rank": 7,
+        "score": -7.731,
+        "heavy_atom_rmsd_angstrom": 11.19594312433429
+      },
+      {
+        "rank": 8,
+        "score": -7.512,
+        "heavy_atom_rmsd_angstrom": 8.418554760090508
+      },
+      {
+        "rank": 9,
+        "score": -7.402,
+        "heavy_atom_rmsd_angstrom": 5.455629821940304
+      }
+    ],
+    "method": "Symmetry-aware heavy-atom CalcRMS in the deposited receptor frame, no ligand fitting.",
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "pdb": "9PFM",
+    "id": "SW209415",
+    "seed": 20261215,
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.63,
+        "heavy_atom_rmsd_angstrom": 0.7029376718858013
+      },
+      {
+        "rank": 2,
+        "score": -6.278,
+        "heavy_atom_rmsd_angstrom": 8.662487558014414
+      },
+      {
+        "rank": 3,
+        "score": -6.214,
+        "heavy_atom_rmsd_angstrom": 8.561903125174808
+      },
+      {
+        "rank": 4,
+        "score": -6.047,
+        "heavy_atom_rmsd_angstrom": 7.122299929784422
+      },
+      {
+        "rank": 5,
+        "score": -5.769,
+        "heavy_atom_rmsd_angstrom": 7.442142434377933
+      },
+      {
+        "rank": 6,
+        "score": -5.65,
+        "heavy_atom_rmsd_angstrom": 7.288160529535323
+      },
+      {
+        "rank": 7,
+        "score": -5.572,
+        "heavy_atom_rmsd_angstrom": 10.0932595724823
+      },
+      {
+        "rank": 8,
+        "score": -5.564,
+        "heavy_atom_rmsd_angstrom": 8.47917465544196
+      },
+      {
+        "rank": 9,
+        "score": -5.186,
+        "heavy_atom_rmsd_angstrom": 8.848166214086085
+      }
+    ],
+    "method": "Symmetry-aware heavy-atom CalcRMS in the deposited receptor frame, no ligand fitting.",
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "pdb": "9PFM",
+    "id": "SW209415",
+    "seed": 20261216,
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.734,
+        "heavy_atom_rmsd_angstrom": 0.6624596189485011
+      },
+      {
+        "rank": 2,
+        "score": -6.251,
+        "heavy_atom_rmsd_angstrom": 8.782748171978382
+      },
+      {
+        "rank": 3,
+        "score": -6.205,
+        "heavy_atom_rmsd_angstrom": 8.566740452007538
+      },
+      {
+        "rank": 4,
+        "score": -5.961,
+        "heavy_atom_rmsd_angstrom": 7.086951112454024
+      },
+      {
+        "rank": 5,
+        "score": -5.682,
+        "heavy_atom_rmsd_angstrom": 6.601045367561809
+      },
+      {
+        "rank": 6,
+        "score": -5.642,
+        "heavy_atom_rmsd_angstrom": 8.405760923253808
+      },
+      {
+        "rank": 7,
+        "score": -5.607,
+        "heavy_atom_rmsd_angstrom": 5.123055858439223
+      },
+      {
+        "rank": 8,
+        "score": -5.032,
+        "heavy_atom_rmsd_angstrom": 8.86587567541523
+      },
+      {
+        "rank": 9,
+        "score": -4.965,
+        "heavy_atom_rmsd_angstrom": 9.812092136801594
+      }
+    ],
+    "method": "Symmetry-aware heavy-atom CalcRMS in the deposited receptor frame, no ligand fitting.",
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "pdb": "9PFM",
+    "id": "SW209415",
+    "seed": 20261217,
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.679,
+        "heavy_atom_rmsd_angstrom": 0.694565240593588
+      },
+      {
+        "rank": 2,
+        "score": -6.303,
+        "heavy_atom_rmsd_angstrom": 8.689800056360378
+      },
+      {
+        "rank": 3,
+        "score": -6.296,
+        "heavy_atom_rmsd_angstrom": 8.623261057807397
+      },
+      {
+        "rank": 4,
+        "score": -6.072,
+        "heavy_atom_rmsd_angstrom": 7.1308697783315615
+      },
+      {
+        "rank": 5,
+        "score": -5.877,
+        "heavy_atom_rmsd_angstrom": 5.044013861740182
+      },
+      {
+        "rank": 6,
+        "score": -5.821,
+        "heavy_atom_rmsd_angstrom": 7.446879311778512
+      },
+      {
+        "rank": 7,
+        "score": -5.758,
+        "heavy_atom_rmsd_angstrom": 7.287640327198085
+      },
+      {
+        "rank": 8,
+        "score": -5.665,
+        "heavy_atom_rmsd_angstrom": 8.42728053988401
+      },
+      {
+        "rank": 9,
+        "score": -5.196,
+        "heavy_atom_rmsd_angstrom": 9.079540793217724
+      }
+    ],
+    "method": "Symmetry-aware heavy-atom CalcRMS in the deposited receptor frame, no ligand fitting.",
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  }
+]

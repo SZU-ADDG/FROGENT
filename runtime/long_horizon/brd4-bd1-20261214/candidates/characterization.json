@@ -1,0 +1,265 @@
+[
+  {
+    "id": "GSK778",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+    "inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-N",
+    "source": "Official 6SWN reference",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+      "molecular_weight": 511.6260000000003,
+      "exact_mass": 511.25833991600007,
+      "clogp": 5.600340000000005,
+      "tpsa": 87.23000000000002,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 8,
+      "fraction_csp3": 0.36666666666666664,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.29011256461158264,
+      "lipinski_violations": [
+        "molecular_weight>500",
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 1.0,
+    "formal_charge": 0,
+    "heavy_atoms": 38,
+    "synthetic_accessibility_score": 3.7538214804147465,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured."
+  },
+  {
+    "id": "gsk778_hydroxymethyl",
+    "smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCNC1",
+    "inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-N",
+    "source": "Independent medicinal-chemistry hypothesis worker",
+    "properties": {
+      "input_smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+      "canonical_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCNC1",
+      "molecular_weight": 497.5990000000003,
+      "exact_mass": 497.24268985200007,
+      "clogp": 4.946240000000004,
+      "tpsa": 98.23000000000002,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 7,
+      "fraction_csp3": 0.3448275862068966,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.3284018015475919,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        20,
+        "S"
+      ],
+      [
+        29,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.8571428571428571,
+    "formal_charge": 0,
+    "heavy_atoms": 37,
+    "synthetic_accessibility_score": 3.7545270212480713,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "hypothesis": {
+      "rank": 1,
+      "id": "gsk778_hydroxymethyl",
+      "role": "property hypothesis",
+      "parent": "GSK778",
+      "atom_level_edit": "Remove the terminal methyl carbon from the core Ar-CH2-O-CH3 substituent, giving Ar-CH2-OH. One substituent edit; pyrrolidine site, anchor, core, and both stereocentres remain unchanged.",
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+      "expected_benefit": "Tests whether a smaller, less lipophilic core substituent improves aqueous handling while retaining the BD1 water-network motif. RDKit neutral-form estimates versus GSK778: MW -14.027, Crippen cLogP -0.654, TPSA +11.00 A2, HBD +1.",
+      "failure_mode": "The extra donor and polar surface may reduce permeability; the benzylic alcohol may undergo oxidation or conjugation; binding may depend on the methoxy substituent.",
+      "synthetic_feasibility": "Moderate. Proposal: introduce an Ar-CH2OH-bearing core building block; assess late-stage O-demethylation only for compatibility. No established route is asserted.",
+      "falsifying_assay": "Matched BRD4 BD1/BD2 binding curves plus kinetic solubility at pH 6.5 and 7.4. Reject the property hypothesis if solubility does not improve or BD1 binding/selectivity falls outside the project's prespecified margin. Check microsomal metabolite formation if the compound advances."
+    },
+    "round": 0
+  },
+  {
+    "id": "gsk778_para_fluoro",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(F)cc1",
+    "inchikey": "UTUXPCYLODZBBG-QUCCMNQESA-N",
+    "source": "Independent medicinal-chemistry hypothesis worker",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(F)cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(F)cc1",
+      "molecular_weight": 529.6160000000003,
+      "exact_mass": 529.248918104,
+      "clogp": 5.739440000000006,
+      "tpsa": 87.23000000000002,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 8,
+      "fraction_csp3": 0.36666666666666664,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.2742945465945648,
+      "lipinski_violations": [
+        "molecular_weight>500",
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.8831168831168831,
+    "formal_charge": 0,
+    "heavy_atoms": 39,
+    "synthetic_accessibility_score": 3.8062046341886315,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "hypothesis": {
+      "rank": 2,
+      "id": "gsk778_para_fluoro",
+      "role": "metabolic-soft-spot hypothesis",
+      "parent": "GSK778",
+      "atom_level_edit": "Replace the para phenyl C-H of the 1-phenylethyl group with C-F. One H-to-F substitution; pyrrolidine site, anchor, core, and both stereocentres remain unchanged.",
+      "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccc(F)cc1",
+      "expected_benefit": "Tests whether blocking para aromatic oxidation improves metabolic stability while keeping the phenylethyl geometry. RDKit neutral-form estimates versus GSK778: MW +17.990, Crippen cLogP +0.139, TPSA unchanged. Benefit depends on para oxidation being a relevant clearance route.",
+      "failure_mode": "The para position may not be metabolized; fluorination may not improve clearance and can alter hydrophobic contacts. Added mass is not offset by a predicted polarity gain.",
+      "synthetic_feasibility": "Moderate to high. Proposal: use a 1-(4-fluorophenyl)ethyl precursor in assembly and control the existing stereocentre. No established route is asserted.",
+      "falsifying_assay": "Matched BRD4 BD1/BD2 binding curves and human liver microsome stability with metabolite identification. Reject if aromatic oxidation/clearance is unchanged or binding/selectivity is materially worse."
+    },
+    "round": 0
+  },
+  {
+    "id": "gsk778_para_aza",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccncc1",
+    "inchikey": "LOTJGXVFNLATBA-QUCCMNQESA-N",
+    "source": "Independent medicinal-chemistry hypothesis worker",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccncc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccncc1",
+      "molecular_weight": 512.6140000000004,
+      "exact_mass": 512.2535888840001,
+      "clogp": 4.995340000000005,
+      "tpsa": 100.12000000000002,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 8,
+      "rotatable_bonds": 8,
+      "fraction_csp3": 0.3793103448275862,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.3102248305609237,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.8831168831168831,
+    "formal_charge": 0,
+    "heavy_atoms": 38,
+    "synthetic_accessibility_score": 3.888915886009153,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "hypothesis": {
+      "rank": 3,
+      "id": "gsk778_para_aza",
+      "role": "lipophilicity and solubility hypothesis",
+      "parent": "GSK778",
+      "atom_level_edit": "Replace the para phenyl C-H of the 1-phenylethyl group with ring nitrogen, giving the 4-pyridyl analogue. One aromatic C-to-N substitution; pyrrolidine site, anchor, core, and both stereocentres remain unchanged.",
+      "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccncc1",
+      "expected_benefit": "Tests a para aza scan to reduce hydrophobic character and increase polarity without changing the stereocentre. RDKit neutral-form estimates versus GSK778: MW +0.988, Crippen cLogP -0.605, TPSA +12.89 A2, HBA +1.",
+      "failure_mode": "The additional ring acceptor and polarity may reduce permeability or disrupt hydrophobic binding; pyridine protonation and solubility must be measured rather than inferred from neutral-form descriptors.",
+      "synthetic_feasibility": "Moderate. Proposal: use a 1-(pyridin-4-yl)ethyl precursor in assembly and control the existing stereocentre. No established route is asserted.",
+      "falsifying_assay": "Matched BRD4 BD1/BD2 binding curves, measured pKa/logD, and kinetic solubility. Reject if the polarity change fails to improve solubility or erodes BD1 binding/selectivity beyond the project's prespecified margin."
+    },
+    "round": 0
+  },
+  {
+    "id": "gsk778_n_acetyl_control",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(C)=O)C4)cc3c2n1[C@H](C)c1ccccc1",
+    "inchikey": "SRLCJQCXVOARLX-OFNKIYASSA-N",
+    "source": "Independent medicinal-chemistry hypothesis worker",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)C)C4)cc3c2n1[C@H](C)c1ccccc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(C)=O)C4)cc3c2n1[C@H](C)c1ccccc1",
+      "molecular_weight": 553.6630000000005,
+      "exact_mass": 553.2689045999999,
+      "clogp": 5.859240000000007,
+      "tpsa": 95.51000000000002,
+      "hydrogen_bond_donors": 0,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 8,
+      "fraction_csp3": 0.375,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.23751587085152376,
+      "lipinski_violations": [
+        "molecular_weight>500",
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        33,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.7647058823529411,
+    "formal_charge": 0,
+    "heavy_atoms": 41,
+    "synthetic_accessibility_score": 3.7661831315303917,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "hypothesis": {
+      "rank": 4,
+      "id": "gsk778_n_acetyl_control",
+      "role": "mechanistic counterexample/control; not a lead recommendation",
+      "parent": "GSK778",
+      "atom_level_edit": "Replace pyrrolidine N-H with N-C(=O)CH3. This changes the basic secondary amine and its water-network chemistry; retain the imidazoquinoline core, dimethylisoxazole, and both carbon stereocentres.",
+      "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCN(C(=O)C)C4)cc3c2n1[C@H](C)c1ccccc1",
+      "expected_benefit": "Diagnostic only: tests whether neutralizing/acylating the pyrrolidine nitrogen disrupts the reported Asp144/Asp145 water-network contribution. Do not treat it as a confidently superior selectivity candidate. RDKit neutral-form estimates versus GSK778: MW +42.037, Crippen cLogP +0.259, TPSA +8.28 A2, HBD -1.",
+      "failure_mode": "The edit is expected to perturb the site-specific motif and may sharply weaken BD1 binding or selectivity; increased size and polarity may also worsen exposure properties.",
+      "synthetic_feasibility": "High to moderate. Proposal: selective acylation of the parent side-chain secondary amine, followed by site-identity and product-stability confirmation. No established route is asserted.",
+      "falsifying_assay": "Run matched BRD4 BD1/BD2 binding curves with GSK778 controls. Retained affinity and selectivity would weaken the hypothesis that the free pyrrolidine nitrogen is required for the BD1 water-network effect; loss of binding/selectivity supports dependence but does not make this a lead."
+    },
+    "round": 0
+  }
+]

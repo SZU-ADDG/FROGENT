@@ -1,0 +1,137 @@
+[
+  {
+    "id": "GSK778_cation",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.349,
+    "core_rmsd_angstrom": 1.9243817840962014,
+    "pyrrolidine_n_displacement_angstrom": 0.9032323464095904
+  },
+  {
+    "id": "GSK778_cation",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.428,
+    "core_rmsd_angstrom": 0.5971432232338337,
+    "pyrrolidine_n_displacement_angstrom": 1.3847285501955715
+  },
+  {
+    "id": "GSK778_cation",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.48,
+    "core_rmsd_angstrom": 1.894935761573043,
+    "pyrrolidine_n_displacement_angstrom": 2.0599893577060757
+  },
+  {
+    "id": "gsk778_hydroxymethyl_cation",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.16,
+    "core_rmsd_angstrom": 1.9246301698918327,
+    "pyrrolidine_n_displacement_angstrom": 1.374808743756509
+  },
+  {
+    "id": "gsk778_hydroxymethyl_cation",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.628,
+    "core_rmsd_angstrom": 0.8020930659353422,
+    "pyrrolidine_n_displacement_angstrom": 1.1498641023849445
+  },
+  {
+    "id": "gsk778_hydroxymethyl_cation",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.537,
+    "core_rmsd_angstrom": 0.6998561544847844,
+    "pyrrolidine_n_displacement_angstrom": 1.7237189003079976
+  },
+  {
+    "id": "gsk778_para_aza_cation",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.027,
+    "core_rmsd_angstrom": 0.5850113111421439,
+    "pyrrolidine_n_displacement_angstrom": 2.437843917976364
+  },
+  {
+    "id": "gsk778_para_aza_cation",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.669,
+    "core_rmsd_angstrom": 0.5276789899170728,
+    "pyrrolidine_n_displacement_angstrom": 1.0832725003422532
+  },
+  {
+    "id": "gsk778_para_aza_cation",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.184,
+    "core_rmsd_angstrom": 0.6664937574321552,
+    "pyrrolidine_n_displacement_angstrom": 1.7374968551717298
+  },
+  {
+    "id": "fraggen_01_zwitterion",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.637,
+    "core_rmsd_angstrom": 1.8786490146906856,
+    "pyrrolidine_n_displacement_angstrom": 1.1521169379028628
+  },
+  {
+    "id": "fraggen_01_zwitterion",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "rank": 1,
+    "score": -7.313,
+    "core_rmsd_angstrom": 8.20769755526332,
+    "pyrrolidine_n_displacement_angstrom": 8.392876258423712
+  },
+  {
+    "id": "fraggen_01_zwitterion",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.632,
+    "core_rmsd_angstrom": 1.8811277463979224,
+    "pyrrolidine_n_displacement_angstrom": 0.9577712109995332
+  },
+  {
+    "id": "fraggen_03_cation",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.786,
+    "core_rmsd_angstrom": 0.5787017234131223,
+    "pyrrolidine_n_displacement_angstrom": 1.7319094570040638
+  },
+  {
+    "id": "fraggen_03_cation",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.886,
+    "core_rmsd_angstrom": 0.771697292736442,
+    "pyrrolidine_n_displacement_angstrom": 1.0962174821509247
+  },
+  {
+    "id": "fraggen_03_cation",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.123,
+    "core_rmsd_angstrom": 0.6815995728686894,
+    "pyrrolidine_n_displacement_angstrom": 1.9391269455635105
+  }
+]

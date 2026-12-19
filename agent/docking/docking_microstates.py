@@ -216,6 +216,8 @@ def _graph_ranks(chem, molecule):
         atom.SetFormalCharge(0)
         atom.SetChiralTag(chem.ChiralType.CHI_UNSPECIFIED)
         atom.SetIsAromatic(False)
+        atom.SetNumExplicitHs(0)
+        atom.SetNoImplicit(True)
     for bond in graph.GetBonds():
         bond.SetBondType(chem.BondType.SINGLE)
         bond.SetIsAromatic(False)

@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-12-14T10:12:16.657746+00:00",
+  "reason": "Primary-paper BD2 structure is BRD2, not BRD4; multi-letter auth chains require explicit mapped PDB files.",
+  "primary_structure": "6SWN",
+  "counter_structure": "6SWP",
+  "counter_target": "BRD2_BD2",
+  "interpretation": "Cross-protein BET BD2 stress test; cannot isolate BRD4 BD1-versus-BD2 selectivity.",
+  "coordinate_policy": "Retain original official mmCIF; record auth chain AAA to local A mapping; remove alternative conformations explicitly.",
+  "reference_identity": "CCD atom/bond graph with crystallographic coordinates and verified absolute stereochemistry."
+}

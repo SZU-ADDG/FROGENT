@@ -1,0 +1,87 @@
+[
+  {
+    "id": "GSK778",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+    "inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-N",
+    "source": "Experimental reference from official crystal CCD graph",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccccc1",
+      "molecular_weight": 511.6260000000003,
+      "exact_mass": 511.25833991600007,
+      "clogp": 5.600340000000005,
+      "tpsa": 87.23000000000002,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 8,
+      "fraction_csp3": 0.36666666666666664,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.29011256461158264,
+      "lipinski_violations": [
+        "molecular_weight>500",
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 1.0,
+    "formal_charge": 0,
+    "heavy_atoms": 38,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured."
+  },
+  {
+    "id": "GSK046",
+    "smiles": "CC(=O)Nc1c(F)cc(C(=O)N[C@H]2CC[C@H](O)CC2)cc1O[C@@H](C)c1ccccc1",
+    "inchikey": "FRBRZGLUFOZRGD-JVPBZIDWSA-N",
+    "source": "Experimental reference from official crystal CCD graph",
+    "properties": {
+      "input_smiles": "CC(=O)Nc1c(F)cc(C(=O)N[C@H]2CC[C@H](O)CC2)cc1O[C@@H](C)c1ccccc1",
+      "canonical_smiles": "CC(=O)Nc1c(F)cc(C(=O)N[C@H]2CC[C@H](O)CC2)cc1O[C@@H](C)c1ccccc1",
+      "molecular_weight": 414.47700000000015,
+      "exact_mass": 414.195485564,
+      "clogp": 3.9574000000000034,
+      "tpsa": 87.66000000000001,
+      "hydrogen_bond_donors": 3,
+      "hydrogen_bond_acceptors": 4,
+      "rotatable_bonds": 6,
+      "fraction_csp3": 0.391304347826087,
+      "aromatic_rings": 2,
+      "aliphatic_rings": 1,
+      "qed": 0.6677769620224572,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        12,
+        "r"
+      ],
+      [
+        15,
+        "S"
+      ],
+      [
+        22,
+        "S"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.1574074074074074,
+    "formal_charge": 0,
+    "heavy_atoms": 30,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured."
+  }
+]

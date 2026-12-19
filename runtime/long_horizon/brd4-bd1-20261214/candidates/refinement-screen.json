@@ -1,0 +1,86 @@
+[
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "score": -8.063,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "score": -7.978,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "score": -7.957,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "score": -8.168,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "score": -8.001,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "score": -7.84,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "score": -8.659,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "score": -8.777,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "score": -8.834,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "score": -7.201,
+    "anchor_hbond": false
+  },
+  {
+    "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "score": -8.694,
+    "anchor_hbond": true
+  },
+  {
+    "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "score": -8.739,
+    "anchor_hbond": true
+  }
+]

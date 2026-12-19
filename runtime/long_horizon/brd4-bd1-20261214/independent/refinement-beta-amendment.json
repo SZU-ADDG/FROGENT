@@ -1,0 +1,45 @@
+{
+  "case_id": "brd4-bd1-20261214",
+  "amends": {
+    "file": "runtime/long_horizon/brd4-bd1-20261214/independent/refinement-hypotheses.json",
+    "proposal_id": "r1_hydroxymethyl_alpha_gem_difluoropyrrolidine",
+    "disposition": "Keep the alpha-CF2 proposal unexecuted; this beta-CF2 structure is the replacement proposal. The original file is unchanged."
+  },
+  "design": {
+    "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "parent_id": "gsk778_hydroxymethyl",
+    "edit": "Replace the pyrrolidine beta carbon relative to N, on the linker-bearing side, with CF2: OC[C@H]4CCNC4 -> OC[C@H]4C(F)(F)CNC4.",
+    "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4C(F)(F)CNC4)cc3c2n1[C@H](C)c1ccccc1",
+    "inchikey": "BDKIJOPEFDPJPP-XLIONFOSSA-N",
+    "CIP": {
+      "pyrrolidine_linker_stereocentre": {
+        "parent_CIP": "S",
+        "beta_CIP": "S",
+        "parent_input_atom_index": 20,
+        "beta_input_atom_index": 20
+      },
+      "1_phenylethyl_stereocentre": {
+        "parent_CIP": "R",
+        "beta_CIP": "R",
+        "parent_input_atom_index": 29,
+        "beta_input_atom_index": 31
+      },
+      "mapping_note": "Labels are RDKit results for the mapped centers; they were measured after the edit rather than imposed as a constraint."
+    },
+    "formula": "C29H29F2N5O3",
+    "MW_g_mol": 533.579,
+    "cLogP_RDKit_neutral": 5.191,
+    "N_to_CF2_shortest_graph_distance_bonds": 2,
+    "shortest_path_atom_indices": [25, 24, 21]
+  },
+  "verification": {
+    "tool": "RDKit",
+    "version": "2026.03.3",
+    "python": "/Users/dongxu/miniconda3/bin/python3.13",
+    "result": "SMILES parsed and sanitized; InChIKey, formula, MW, neutral-form Crippen cLogP, mapped CIP labels, and N-to-CF2 shortest path verified."
+  },
+  "model_parameters": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max"
+  }
+}

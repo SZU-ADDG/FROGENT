@@ -1,0 +1,54 @@
+{
+  "recorded_at": "2026-12-15T06:49:01.927757+00:00",
+  "decision_owner": "Codex scientific judgment based on completed initial docking, identity checks and property outputs",
+  "design_priority_provisional": [
+    {
+      "rank": 1,
+      "id": "r1_Nhydroxyethyl",
+      "benefit": "Small neutral polar change with all three sub-0.7A 9PFL cores; tests aqueous compatibility without introducing a strongly basic group.",
+      "tradeoff": "Predicted solubility difference from parent is below provider MAE; 9PFM poses shift and cellular entry is unknown."
+    },
+    {
+      "rank": 2,
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "benefit": "Short neutral amide alternative with two of three 9PFM cores below 1A and all 9PFL cores below 0.75A.",
+      "tradeoff": "TPSA101 and added amide can impair cell entry or increase lattice energy; predicted logS gain is only 0.205."
+    },
+    {
+      "rank": 3,
+      "id": "r2_Nhydroxypropyl",
+      "benefit": "Matched alcohol-length probe predicts logS -2.867 versus parent -3.623 and preserves all three primary core poses.",
+      "tradeoff": "Extra rotor, unverified alcohol metabolism and an invalid negative predicted hepatocyte clearance; 9PFM sensitivity remains."
+    },
+    {
+      "rank": 4,
+      "id": "r2_Ndimethylaminoethyl_Hplus",
+      "benefit": "Explicit +1 comparator tests charge-sensitive poses and measured matrix/free-drug partition against the neutral parent.",
+      "tradeoff": "Charge changes model outputs without establishing solubility or retention; both predicted clearance outputs are physically invalid and excluded."
+    }
+  ],
+  "reference": "Published compound1 remains the known-potency chemical baseline. None of the designs has measured activity or established superiority.",
+  "confirmation": {
+    "structures": [
+      "9PFL",
+      "9PFM"
+    ],
+    "seeds": [
+      20261222,
+      20261223,
+      20261224
+    ],
+    "exhaustiveness": 32,
+    "purpose": "Check search stability and use parent cross-docking to interpret receptor-state shifts; do not turn Vina into a potency discriminator."
+  },
+  "synthesis_charge_policy": "Synthesize the exact neutral dimethylaminoethyl connectivity, then characterize protonation and any chosen salt. The +1 docking form is not an invented synthesis product.",
+  "deprioritized": {
+    "r1_NH": "Poorer predicted solubility despite lower cLogP.",
+    "r1_Ndifluoroethyl": "Poorer predicted solubility without a verified compensating benefit.",
+    "r1_Nethyl": "No aqueous-delivery advantage; retained as a first-round control.",
+    "r1_Nmethoxyethyl": "Small modeled aqueous gain and larger flexible side chain.",
+    "r2_Ncarbamoylmethyl": "TPSA115 with no clear modeled solubility gain; retain only as primary-amide comparator.",
+    "r2_Nhydroxyethyl_monoF": "Almost identical modeled logS to difluoro analogue; buried-group perturbation adds an unverified activity cost.",
+    "r2_Nmethylaminoethyl_Hplus": "No verified advantage over the matched tertiary-amine pair; exposed donor and charge remain assay questions."
+  }
+}

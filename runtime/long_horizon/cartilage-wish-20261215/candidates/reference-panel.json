@@ -1,0 +1,41 @@
+[
+  {
+    "id": "SW033291",
+    "smiles": "CCCCS(=O)c1sc2nc(-c3cccs3)cc(-c3ccccc3)c2c1N",
+    "inchikey": "LCYAYKSMOVLVRL-UHFFFAOYSA-N",
+    "cid": 3337839,
+    "identity_source": "PubChem PUG REST",
+    "role": "published reference"
+  },
+  {
+    "id": "SW209415",
+    "smiles": "CCCC[S@@](=O)c1sc2nc(-c3nccs3)cc(-c3cnc(C)n3C)c2c1N",
+    "inchikey": "LKPKDKDBZLBUIC-MUUNZHRXSA-N",
+    "cid": 129281194,
+    "identity_source": "PubChem PUG REST",
+    "role": "published reference"
+  },
+  {
+    "id": "SW222746",
+    "smiles": "Cn1ccc2cc(-c3cnc4ccc(C(=O)N5CCCCC5)cc4n3)ccc2c1=O",
+    "inchikey": "URHPFANOQLIROT-UHFFFAOYSA-N",
+    "cid": 135300446,
+    "identity_source": "PubChem PUG REST",
+    "role": "published reference"
+  },
+  {
+    "id": "ML148",
+    "smiles": "Cc1cccc(-n2cnc3cc(C(=O)N4CCCCC4)ccc32)c1",
+    "inchikey": "YQNOQZALLOQMPY-UHFFFAOYSA-N",
+    "cid": 3243760,
+    "identity_source": "PubChem PUG REST",
+    "role": "published reference"
+  },
+  {
+    "id": "compound1",
+    "smiles": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+    "identity_source": "official 9PFL CCD graph and native coordinates",
+    "role": "published reference"
+  }
+]

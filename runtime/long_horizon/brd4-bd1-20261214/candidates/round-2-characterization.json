@@ -1,0 +1,106 @@
+[
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)C4CC4)c3c2cc1OC[C@H]1CCNC1",
+    "inchikey": "FYMADBXFGICCSI-WBVHZDCISA-N",
+    "source": "Evidence-driven refinement round 2",
+    "properties": {
+      "input_smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)C1CC1",
+      "canonical_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)C4CC4)c3c2cc1OC[C@H]1CCNC1",
+      "molecular_weight": 461.5660000000003,
+      "exact_mass": 461.24268985200007,
+      "clogp": 4.307940000000003,
+      "tpsa": 98.23000000000002,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 7,
+      "fraction_csp3": 0.5,
+      "aromatic_rings": 4,
+      "aliphatic_rings": 2,
+      "qed": 0.4231679381719302,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        20,
+        "S"
+      ],
+      [
+        29,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.6867469879518072,
+    "formal_charge": 0,
+    "heavy_atoms": 34,
+    "synthetic_accessibility_score": 3.8929464459048013,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "hypothesis": {
+      "id": "r2_hydroxymethyl_cyclopropylethyl",
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)C1CC1",
+      "parent_id": "gsk778_hydroxymethyl",
+      "edit": "Replace phenyl in the N-1-(1-phenylethyl) substituent with cyclopropyl while retaining the encoded stereocenter and parent pyrrolidine substituent.",
+      "expected_benefit": "Reduce molecular mass and aromatic hydrophobic surface; test whether the property predictor changes its hERG signal while retaining a compact hydrophobic substituent. No safety improvement is presumed.",
+      "failure_mode": "Loss of aromatic contacts may weaken BD1 binding; the new group can change the orientation of the N-1 alkyl group. The retained basic pyrrolidine may leave the liability unresolved.",
+      "falsification": "Matched BRD4 BD1/BD2 binding and hERG concentration-response measurements; discard the modification if binding loss exceeds the proposed project margin even when the property model improves.",
+      "synthesis_hypothesis": "Use the appropriately configured 1-cyclopropylethylamine in an upstream fused-core construction; the required advanced core and conditions remain unestablished."
+    },
+    "round": 2
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCOC1",
+    "inchikey": "LRYYRNBTYIDPTD-QUCCMNQESA-N",
+    "source": "Evidence-driven refinement round 2",
+    "properties": {
+      "input_smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCOC4)cc3c2n1[C@H](C)c1ccccc1",
+      "canonical_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCOC1",
+      "molecular_weight": 498.5830000000003,
+      "exact_mass": 498.22670544,
+      "clogp": 5.373240000000005,
+      "tpsa": 95.43,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 7,
+      "fraction_csp3": 0.3448275862068966,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.3221234899685311,
+      "lipinski_violations": [
+        "clogp>5"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        20,
+        "S"
+      ],
+      [
+        29,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.6941176470588235,
+    "formal_charge": 0,
+    "heavy_atoms": 37,
+    "synthetic_accessibility_score": 3.736370443246633,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "hypothesis": {
+      "id": "r2_hydroxymethyl_oxolane",
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCOC4)cc3c2n1[C@H](C)c1ccccc1",
+      "parent_id": "gsk778_hydroxymethyl",
+      "edit": "Replace the saturated pyrrolidine ring nitrogen with oxygen while retaining the five-membered ring and encoded linker geometry.",
+      "expected_benefit": "Remove the basic secondary amine and test a distinct property mechanism. Treat ring oxygen versus native ring nitrogen displacement as a geometric comparison only.",
+      "failure_mode": "Loss of amine basicity and donor capability can disrupt the experimentally described water network and domain preference. A retained Asn anchor cannot establish preservation of selectivity.",
+      "falsification": "Matched BRD4 BD1/BD2 binding curves and hERG measurements, with GSK778 and the hydroxymethyl parent. Loss of domain preference rejects this replacement even if the model hERG output falls.",
+      "synthesis_hypothesis": "Install an appropriately configured oxolan-3-ylmethyl ether on the fused core; preparation of the advanced phenolic or halogenated core and protecting-group compatibility are not established."
+    },
+    "round": 2
+  }
+]

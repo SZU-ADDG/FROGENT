@@ -1,0 +1,3266 @@
+[
+  {
+    "gsm": "GSM2807808",
+    "title": [
+      "P9 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807808"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767684",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266885"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807808/suppl/GSM2807808_P9_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807809",
+    "title": [
+      "P10 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807809"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767683",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266886"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807809/suppl/GSM2807809_P10_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807810",
+    "title": [
+      "P11 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807810"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767682",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266887"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807810/suppl/GSM2807810_P11_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807811",
+    "title": [
+      "P12 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807811"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767681",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266888"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807811/suppl/GSM2807811_P12_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807812",
+    "title": [
+      "P13 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807812"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767680",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266889"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807812/suppl/GSM2807812_P13_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807813",
+    "title": [
+      "P14 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807813"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767685",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266890"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807813/suppl/GSM2807813_P14_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807814",
+    "title": [
+      "P15 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807814"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767679",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266891"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807814/suppl/GSM2807814_P15_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807815",
+    "title": [
+      "P16 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807815"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767678",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266892"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807815/suppl/GSM2807815_P16_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807816",
+    "title": [
+      "P17 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807816"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767677",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266893"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807816/suppl/GSM2807816_P17_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807817",
+    "title": [
+      "P18 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807817"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767676",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266894"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807817/suppl/GSM2807817_P18_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807818",
+    "title": [
+      "P19 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807818"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767675",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266895"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807818/suppl/GSM2807818_P19_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807819",
+    "title": [
+      "P20 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807819"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767674",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266896"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807819/suppl/GSM2807819_P20_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807820",
+    "title": [
+      "P21 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807820"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767673",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266897"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807820/suppl/GSM2807820_P21_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807821",
+    "title": [
+      "P22 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807821"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767672",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266898"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807821/suppl/GSM2807821_P22_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807822",
+    "title": [
+      "P23 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807822"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767671",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266899"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807822/suppl/GSM2807822_P23_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807823",
+    "title": [
+      "P24 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807823"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767670",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266900"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807823/suppl/GSM2807823_P24_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807824",
+    "title": [
+      "P25 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807824"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767669",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266901"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807824/suppl/GSM2807824_P25_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807825",
+    "title": [
+      "P26 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807825"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767668",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266902"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807825/suppl/GSM2807825_P26_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807826",
+    "title": [
+      "P27 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807826"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767667",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266903"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807826/suppl/GSM2807826_P27_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807827",
+    "title": [
+      "P28 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807827"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767666",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266904"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807827/suppl/GSM2807827_P28_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807828",
+    "title": [
+      "P29 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807828"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767665",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266905"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807828/suppl/GSM2807828_P29_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807829",
+    "title": [
+      "P30 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807829"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767664",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266906"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807829/suppl/GSM2807829_P30_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807830",
+    "title": [
+      "P31 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807830"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767663",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266907"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807830/suppl/GSM2807830_P31_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807831",
+    "title": [
+      "P32 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807831"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767662",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266908"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807831/suppl/GSM2807831_P32_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807832",
+    "title": [
+      "P33 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807832"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767661",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266909"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807832/suppl/GSM2807832_P33_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807833",
+    "title": [
+      "P34 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807833"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767660",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266910"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807833/suppl/GSM2807833_P34_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807834",
+    "title": [
+      "P35 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807834"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767659",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266911"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807834/suppl/GSM2807834_P35_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807835",
+    "title": [
+      "P36 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807835"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767658",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266912"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807835/suppl/GSM2807835_P36_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807836",
+    "title": [
+      "P37 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807836"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767657",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266913"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807836/suppl/GSM2807836_P37_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807837",
+    "title": [
+      "P38 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807837"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767656",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266914"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807837/suppl/GSM2807837_P38_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807838",
+    "title": [
+      "P39 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807838"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767655",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266915"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807838/suppl/GSM2807838_P39_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807839",
+    "title": [
+      "P40 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807839"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767706",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266916"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807839/suppl/GSM2807839_P40_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807840",
+    "title": [
+      "P41 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807840"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767705",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266917"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807840/suppl/GSM2807840_P41_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  },
+  {
+    "gsm": "GSM2807841",
+    "title": [
+      "P42 single cell RNA-seq"
+    ],
+    "geo_accession": [
+      "GSM2807841"
+    ],
+    "status": [
+      "Public on Jul 20 2018"
+    ],
+    "submission_date": [
+      "Oct 10 2017"
+    ],
+    "last_update_date": [
+      "May 15 2019"
+    ],
+    "type": [
+      "SRA"
+    ],
+    "channel_count": [
+      "1"
+    ],
+    "source_name_ch1": [
+      "Articular cartilage cells"
+    ],
+    "organism_ch1": [
+      "Homo sapiens"
+    ],
+    "taxid_ch1": [
+      "9606"
+    ],
+    "characteristics_ch1": [
+      "tissue: Articular cartilage",
+      "cell type: Chondrocyte"
+    ],
+    "molecule_ch1": [
+      "polyA RNA"
+    ],
+    "extract_protocol_ch1": [
+      "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+    ],
+    "data_processing": [
+      "Illumina CASAVA version 1.8 were used to the basecalling.",
+      "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+      "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+      "Genome_build: hg19",
+      "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+    ],
+    "platform_id": [
+      "GPL20301"
+    ],
+    "contact_name": [
+      "Yuxuan,,Zheng"
+    ],
+    "contact_institute": [
+      "Fudan University"
+    ],
+    "contact_address": [
+      "825 Zhangheng Rd."
+    ],
+    "contact_city": [
+      "Shanghai"
+    ],
+    "contact_zip/postal_code": [
+      "201203"
+    ],
+    "contact_country": [
+      "China"
+    ],
+    "instrument_model": [
+      "Illumina HiSeq 4000"
+    ],
+    "library_selection": [
+      "cDNA"
+    ],
+    "library_source": [
+      "transcriptomic"
+    ],
+    "library_strategy": [
+      "RNA-Seq"
+    ],
+    "relation": [
+      "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767704",
+      "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266918"
+    ],
+    "supplementary_file_1": [
+      "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807841/suppl/GSM2807841_P42_TPM.txt.gz"
+    ],
+    "series_id": [
+      "GSE104782"
+    ],
+    "data_row_count": [
+      "0"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "artifact_id": "artifact-056375e5a6a7ba823bb5",
+  "filename": "memory_full_sample_8.pdb",
+  "byte_size": 16184,
+  "sha256": "4aaf1718a113a4252595feab742c9a1ee4b21a95229970e96be9a779a398daf9",
+  "local_path": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-056375e5a6a7ba823bb5/memory_full_sample_8.pdb",
+  "content_type": "chemical/x-pdb"
+}

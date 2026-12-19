@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-12-14T10:17:41.637563+00:00",
+  "identity": "One connected molecule with exact canonical isomeric SMILES and InChIKey; unassigned stereocenters require explicit review before final nomination.",
+  "binding": "Use first score-ranked pose with conserved Asn hydrogen bond only if this criterion recovers both native references. Otherwise retain sampling/pose uncertainty explicitly and withhold a computational binding pass.",
+  "selectivity": "Do not rank numerical domain selectivity from a scorer that fails known probe directionality; retain counter-receptor results as a stress test.",
+  "properties": "Prefer lower molecular mass and cLogP while retaining the validated anchor and known selective substituent. PAINS/Brenk matches prompt motif-specific review, not automatic deletion.",
+  "ranking": "Prioritize confirmed contact retention and medicinal-chemistry hypothesis over raw score improvement. Experimental potency and selectivity remain unmeasured.",
+  "calibration_pass": false
+}

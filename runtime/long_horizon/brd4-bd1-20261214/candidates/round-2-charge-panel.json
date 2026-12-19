@@ -1,0 +1,67 @@
+[
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)C4CC4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+    "inchikey": "FYMADBXFGICCSI-WBVHZDCISA-O",
+    "source": "Round-2 protonation sensitivity; no population estimate",
+    "properties": {
+      "input_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)C4CC4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+      "canonical_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)C4CC4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+      "molecular_weight": 462.5740000000004,
+      "exact_mass": 462.24996630409,
+      "clogp": 3.281740000000001,
+      "tpsa": 102.81,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 6,
+      "rotatable_bonds": 7,
+      "fraction_csp3": 0.5,
+      "aromatic_rings": 4,
+      "aliphatic_rings": 2,
+      "qed": 0.43696187924637264,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        18,
+        "R"
+      ],
+      [
+        29,
+        "S"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.532608695652174,
+    "formal_charge": 1,
+    "heavy_atoms": 34,
+    "synthetic_accessibility_score": 4.465694740908766,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "round": 2,
+    "state_record": {
+      "state_id": "microstate-0e5db3b9eb80ee15",
+      "protomer_id": "protomer-0e5db3b9eb80ee15",
+      "canonical_isomeric_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)C4CC4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+      "inchikey": "FYMADBXFGICCSI-WBVHZDCISA-O",
+      "formal_charge": 1,
+      "parent_connectivity_key": "34:CC1NOC(C)C1C1CC2NCC3NC(CO)N([C@H](C)C4CC4)C3C2CC1OC[C@H]1CCNC1",
+      "ph_min": 6.8,
+      "ph_max": 7.8,
+      "precision": 1.0,
+      "protomer_tool": "dimorphite-dl",
+      "protomer_version": "2.0.2",
+      "tautomer_tool": "rdkit-tautomer-enumerator",
+      "tautomer_version": "2026.03.3",
+      "source_inchikey": "FYMADBXFGICCSI-WBVHZDCISA-N",
+      "source_artifact": {
+        "id": "09c0e44e8e5942edbcc4f8623a002652-protomers",
+        "name": "dimorphite-output.json",
+        "media_type": "application/json",
+        "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/microstate-runs/09c0e44e8e5942edbcc4f8623a002652/dimorphite-output.json"
+      },
+      "warnings": []
+    }
+  }
+]

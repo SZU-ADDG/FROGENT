@@ -1,0 +1,484 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "TITLE:\"A second-generation 15-PGDH inhibitor\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 5,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "29472361",
+        "source": "MED",
+        "pmid": "29472361",
+        "pmcid": "PMC6058768",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6058768"
+          ]
+        },
+        "doi": "10.3324/haematol.2017.178376",
+        "title": "A second-generation 15-PGDH inhibitor promotes bone marrow transplant recovery independently of age, transplant dose and granulocyte colony-stimulating factor support.",
+        "authorString": "Desai A, Zhang Y, Park Y, Dawson DM, Larusch GA, Kasturi L, Wald D, Ready JM, Gerson SL, Markowitz SD.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Desai A",
+              "lastName": "Desai",
+              "firstName": "Amar",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang Y",
+              "lastName": "Zhang",
+              "firstName": "Yongyou",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2413-9106"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Park Y",
+              "lastName": "Park",
+              "firstName": "Youngsoo",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Ulsan University College of Medicine, Asan Medical Center, Seoul, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dawson DM",
+              "lastName": "Dawson",
+              "firstName": "Dawn M",
+              "initials": "DM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Larusch GA",
+              "lastName": "Larusch",
+              "firstName": "Gretchen A",
+              "initials": "GA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kasturi L",
+              "lastName": "Kasturi",
+              "firstName": "Lakshmi",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wald D",
+              "lastName": "Wald",
+              "firstName": "David",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+                  },
+                  {
+                    "affiliation": "University Hospitals Seidman Cancer Center, Cleveland, OH, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ready JM",
+              "lastName": "Ready",
+              "firstName": "Joseph M",
+              "initials": "JM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX, USA."
+                  },
+                  {
+                    "affiliation": "Simmons Cancer Center, University of Texas Southwestern Medical Center, Dallas, TX, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gerson SL",
+              "lastName": "Gerson",
+              "firstName": "Stanton L",
+              "initials": "SL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+                  },
+                  {
+                    "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Markowitz SD",
+              "lastName": "Markowitz",
+              "firstName": "Sanford D",
+              "initials": "SD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA sxm10@case.edu."
+                  },
+                  {
+                    "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+                  },
+                  {
+                    "affiliation": "University Hospitals Seidman Cancer Center, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2413-9106"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "6",
+          "volume": "103",
+          "journalIssueId": 2692557,
+          "dateOfPublication": "2018 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Haematologica",
+            "title": "Haematologica",
+            "essn": "1592-8721",
+            "issn": "0390-6078",
+            "nlmid": "0417435",
+            "isoabbreviation": "Haematologica"
+          },
+          "printPublicationDate": "2018-06-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "1054-1064",
+        "abstractText": "Hematopoietic stem cell transplantation following myeloablative chemotherapy is a curative treatment for many hematopoietic malignancies. However, profound granulocytopenia during the interval between transplantation and marrow recovery exposes recipients to risks of fatal infection, a significant source of transplant-associated morbidity and mortality. We have previously described the discovery of a small molecule, SW033291, that potently inhibits the prostaglandin degrading enzyme 15-PGDH, increases bone marrow prostaglandin E2, and accelerates hematopoietic recovery following murine transplant. Here we describe the efficacy of (+)-SW209415, a second-generation 15-PGDH inhibitor, in an expanded range of models relevant to human transplantation. (+)-SW209415 is 10,000-fold more soluble, providing the potential for intravenous delivery, while maintaining potency in inhibiting 15-PGDH, increasing <i>in vivo</i> prostaglandin E2, and accelerating hematopoietic regeneration following transplantation. In additional models, (+)-SW209415: (i) demonstrated synergy with granulocyte colony-stimulating factor, the current standard of care; (ii) maintained efficacy as transplant cell dose was escalated; (iii) maintained efficacy when transplant donors and recipients were aged; and (iv) potentiated homing in xenotransplants using human hematopoietic stem cells. (+)-SW209415 showed no adverse effects, no potentiation of <i>in vivo</i> growth of human myeloma and leukemia xenografts, and, on chronic high-dose administration, no toxicity as assessed by weight, blood counts and serum chemistry. These studies provide independent chemical confirmation of the activity of 15-PGDH inhibitors in potentiating hematopoietic recovery, extend the range of models in which inhibiting 15-PGDH demonstrates activity, allay concerns regarding potential for adverse effects from increasing prostaglandin E2, and thereby, advance 15-PGDH as a therapeutic target for potentiating hematopoietic stem cell transplantation.",
+        "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "P50 CA150964",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "P30 CA043703",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA216863",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R00 HL135740",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R35 CA197442",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "U54 HL119810",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "K99 HL135740",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Hydroxyprostaglandin Dehydrogenases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "AI",
+                    "qualifierName": "antagonists & inhibitors"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Granulocyte Colony-Stimulating Factor",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Antineoplastic Agents",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Enzyme Inhibitors",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Bone Marrow Transplantation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Hematopoietic Stem Cell Transplantation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Age Factors"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Graft Survival",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Heterografts"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "15-hydroxyprostaglandin dehydrogenase",
+              "registryNumber": "EC 1.1.1.141"
+            },
+            {
+              "name": "Antineoplastic Agents",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Enzyme Inhibitors",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Hydroxyprostaglandin Dehydrogenases",
+              "registryNumber": "EC 1.1.1.-"
+            },
+            {
+              "name": "Granulocyte Colony-Stimulating Factor",
+              "registryNumber": "143011-72-7"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "http://www.haematologica.org/content/haematol/103/6/1054.full.pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3324/haematol.2017.178376"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6058768"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6058768?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 26,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2019-07-19",
+        "dateOfCreation": "2018-02-24",
+        "dateOfRevision": "2023-03-25",
+        "electronicPublicationDate": "2018-02-22",
+        "firstPublicationDate": "2018-02-22",
+        "firstIndexDate": "2018-02-24",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

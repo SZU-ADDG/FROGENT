@@ -1,0 +1,8 @@
+{
+  "recorded_at": "2026-12-14T11:24:40.153390+00:00",
+  "status": "second_and_final_molecular_refinement_complete",
+  "cyclopropylethyl": "Retain as an exploratory matched synthesis/binding hypothesis. Neutral primary-pocket core RMSD 0.729-0.786 A; protonation changes the pyrrolidine position in some searches. Alternative BD1 conformation has 3.673-6.455 A core RMSD and only one of three Asn anchors. Matched known-parent failure in that conformation prevents an inactivity inference. The high hERG model signal remains unresolved.",
+  "oxolane": "Deprioritize: worse solubility prediction than the hydroxymethyl parent, increased calculated cLogP, and loss of the parent basic-amine motif. Primary-pocket pose retention does not compensate for this failed property hypothesis.",
+  "synthesis": "Eight new route proposals; 17 steps; nine exact product graphs recovered with the original three declared transforms. Two explorer entries share one remote precursor stereochemical error; a corrected R precursor recovers the exact protected target graph. Advanced core preparation and reaction conditions remain unverified.",
+  "next": "No third molecular refinement round. Complete the independent external-generation branch and then organize the final ranked experiment plan and execution accounting."
+}

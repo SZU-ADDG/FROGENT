@@ -1,0 +1,340 @@
+{
+  "recorded_at": "2026-12-15T07:12:08.335820+00:00",
+  "first_functional_tool": "Known R-SW209415, with SW033291 as the published cartilage-study reference and compound1 as the structural/chemical baseline.",
+  "primary_program": "Local reversible HPGD inhibition with actual cartilage/cellular free exposure and post-washout mechanics.",
+  "independent_comparator": "FGF18 activation; keep MRI thickness, pain, tissue quality and integration separate.",
+  "new_design_experimental_priority": [
+    {
+      "rank": 1,
+      "id": "r1_Nhydroxyethyl",
+      "benefit": "Small neutral polar change with all three sub-0.7A 9PFL cores; tests aqueous compatibility without introducing a strongly basic group.",
+      "tradeoff": "Predicted solubility difference from parent is below provider MAE; 9PFM poses shift and cellular entry is unknown."
+    },
+    {
+      "rank": 2,
+      "id": "r2_Nhydroxypropyl",
+      "benefit": "Matched alcohol-length probe predicts logS -2.867 versus parent -3.623; all three new primary cores remain below0.8A and two of three secondary cores below1A.",
+      "tradeoff": "Extra rotor, unverified alcohol metabolism and an invalid negative predicted hepatocyte clearance; 9PFM sensitivity remains."
+    },
+    {
+      "rank": 3,
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "benefit": "Short neutral amide tests a distinct hydration/lattice tradeoff while retaining all three new primary cores below0.65A.",
+      "tradeoff": "TPSA101 and added amide may impair cell entry or increase lattice energy. Small logS gain0.205; all three new secondary cores shift about2.3A, so initial favorable secondary poses did not persist."
+    },
+    {
+      "rank": 4,
+      "id": "r2_Ndimethylaminoethyl_Hplus",
+      "benefit": "Explicit +1 comparator tests charge-sensitive poses and measured matrix/free-drug partition against the neutral parent.",
+      "tradeoff": "Charge changes model outputs without establishing solubility or retention; both predicted clearance outputs are physically invalid and excluded."
+    }
+  ],
+  "ranking_update_after_confirmation": "Hydroxypropyl moved from3 to2 and methylcarbamoylmethyl from2 to3 after new-seed secondary-structure geometry failed to retain the initial amide advantage. Primary alcohol remains first; measured activity and free exposure can reverse the ranking.",
+  "confirmation_summary": [
+    {
+      "id": "compound1",
+      "pdb": "9PFL",
+      "score_mean": -13.296000000000001,
+      "score_seed_sd": 0.24115555146004858,
+      "core_rmsd_angstrom": [
+        1.003661933135173,
+        0.3821964171824766,
+        0.9752106828465441
+      ],
+      "max_core_rmsd_angstrom": 1.003661933135173,
+      "core_under_1A_seeds": 2,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.623643682902759,
+          "TYR151_OH": 3.0376928323941588
+        },
+        {
+          "SER138_OG": 2.791993543414546,
+          "TYR151_OH": 2.739718210082751
+        },
+        {
+          "SER138_OG": 2.6158601889970816,
+          "TYR151_OH": 3.0457927954569755
+        }
+      ]
+    },
+    {
+      "id": "compound1",
+      "pdb": "9PFM",
+      "score_mean": -11.606333333333334,
+      "score_seed_sd": 0.0740090084606818,
+      "core_rmsd_angstrom": [
+        2.2705820795860596,
+        0.713976784822177,
+        2.308792363152985
+      ],
+      "max_core_rmsd_angstrom": 2.308792363152985,
+      "core_under_1A_seeds": 1,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.7026004604784934,
+          "TYR151_OH": 3.1512156707626287
+        },
+        {
+          "SER138_OG": 2.704446733505763,
+          "TYR151_OH": 3.0438067038492815
+        },
+        {
+          "SER138_OG": 2.6931387926466894,
+          "TYR151_OH": 3.1869391910054508
+        }
+      ]
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "pdb": "9PFL",
+      "score_mean": -12.157,
+      "score_seed_sd": 0.3133879385043392,
+      "core_rmsd_angstrom": [
+        0.6388469543219609,
+        0.6415138430400903,
+        0.6896164158587014
+      ],
+      "max_core_rmsd_angstrom": 0.6896164158587014,
+      "core_under_1A_seeds": 3,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.707773325795996,
+          "TYR151_OH": 2.882250532207339
+        },
+        {
+          "SER138_OG": 2.6979379337021125,
+          "TYR151_OH": 3.084253729767403
+        },
+        {
+          "SER138_OG": 2.6973991130923545,
+          "TYR151_OH": 2.9512224008771737
+        }
+      ]
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "pdb": "9PFM",
+      "score_mean": -10.894666666666668,
+      "score_seed_sd": 0.41588980912416434,
+      "core_rmsd_angstrom": [
+        2.310834385961599,
+        2.3838112337509934,
+        0.808029480354578
+      ],
+      "max_core_rmsd_angstrom": 2.3838112337509934,
+      "core_under_1A_seeds": 1,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.721559945327576,
+          "TYR151_OH": 2.956498910042912
+        },
+        {
+          "SER138_OG": 2.657148478692742,
+          "TYR151_OH": 3.922765191847976
+        },
+        {
+          "SER138_OG": 2.7480346453537536,
+          "TYR151_OH": 3.1211321046294502
+        }
+      ]
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "pdb": "9PFL",
+      "score_mean": -12.729333333333333,
+      "score_seed_sd": 0.4032546755256948,
+      "core_rmsd_angstrom": [
+        0.6162421253203181,
+        0.3498282702942192,
+        0.6371944249213309
+      ],
+      "max_core_rmsd_angstrom": 0.6371944249213309,
+      "core_under_1A_seeds": 3,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.70480994146194,
+          "TYR151_OH": 2.9669689885242665
+        },
+        {
+          "SER138_OG": 2.8633749253021143,
+          "TYR151_OH": 2.7664276926042892
+        },
+        {
+          "SER138_OG": 2.69380021065883,
+          "TYR151_OH": 3.1187000135217775
+        }
+      ]
+    },
+    {
+      "id": "r2_Nmethylcarbamoylmethyl",
+      "pdb": "9PFM",
+      "score_mean": -10.876333333333333,
+      "score_seed_sd": 0.14975090428218896,
+      "core_rmsd_angstrom": [
+        2.323425340892638,
+        2.3118272999419633,
+        2.3254842937776057
+      ],
+      "max_core_rmsd_angstrom": 2.3254842937776057,
+      "core_under_1A_seeds": 0,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.682000690666421,
+          "TYR151_OH": 3.592666604451663
+        },
+        {
+          "SER138_OG": 2.7053582091689625,
+          "TYR151_OH": 3.2199128446217506
+        },
+        {
+          "SER138_OG": 2.6943536399609966,
+          "TYR151_OH": 3.225138387046554
+        }
+      ]
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "pdb": "9PFL",
+      "score_mean": -11.960666666666667,
+      "score_seed_sd": 0.4174929141115257,
+      "core_rmsd_angstrom": [
+        0.4358411462202183,
+        0.7636284095368132,
+        0.5108972702417295
+      ],
+      "max_core_rmsd_angstrom": 0.7636284095368132,
+      "core_under_1A_seeds": 3,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.804941356986025,
+          "TYR151_OH": 2.7679985287247875
+        },
+        {
+          "SER138_OG": 2.7558239775526263,
+          "TYR151_OH": 3.0185304103003525
+        },
+        {
+          "SER138_OG": 2.7041440696374077,
+          "TYR151_OH": 2.9594320573820942
+        }
+      ]
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "pdb": "9PFM",
+      "score_mean": -10.39,
+      "score_seed_sd": 0.6116379648125194,
+      "core_rmsd_angstrom": [
+        0.8679188773464408,
+        0.9015629612691647,
+        2.3457079976017883
+      ],
+      "max_core_rmsd_angstrom": 2.3457079976017883,
+      "core_under_1A_seeds": 2,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.6624726092782605,
+          "TYR151_OH": 3.189578067016128
+        },
+        {
+          "SER138_OG": 2.7315907718660113,
+          "TYR151_OH": 3.24341717478358
+        },
+        {
+          "SER138_OG": 2.689684244307636,
+          "TYR151_OH": 3.52864007448179
+        }
+      ]
+    },
+    {
+      "id": "r2_Ndimethylaminoethyl_Hplus",
+      "pdb": "9PFL",
+      "score_mean": -11.253333333333334,
+      "score_seed_sd": 0.22021428957570688,
+      "core_rmsd_angstrom": [
+        0.917002312283351,
+        0.5989939263851047,
+        0.5552988230455435
+      ],
+      "max_core_rmsd_angstrom": 0.917002312283351,
+      "core_under_1A_seeds": 3,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.59141576470135,
+          "TYR151_OH": 3.0407517166029483
+        },
+        {
+          "SER138_OG": 2.6537649032832142,
+          "TYR151_OH": 2.7616967433312483
+        },
+        {
+          "SER138_OG": 2.6619097543060963,
+          "TYR151_OH": 2.733725366900638
+        }
+      ]
+    },
+    {
+      "id": "r2_Ndimethylaminoethyl_Hplus",
+      "pdb": "9PFM",
+      "score_mean": -10.420666666666667,
+      "score_seed_sd": 0.19038469826467994,
+      "core_rmsd_angstrom": [
+        2.2799202481503804,
+        2.294833406651887,
+        2.297312771976705
+      ],
+      "max_core_rmsd_angstrom": 2.297312771976705,
+      "core_under_1A_seeds": 0,
+      "anchor_distances": [
+        {
+          "SER138_OG": 2.9798886399335576,
+          "TYR151_OH": 2.802151824809332
+        },
+        {
+          "SER138_OG": 2.813313517777672,
+          "TYR151_OH": 2.6768611454026967
+        },
+        {
+          "SER138_OG": 2.8319876002160336,
+          "TYR151_OH": 2.697386639949844
+        }
+      ]
+    }
+  ],
+  "parent_secondary_reference": {
+    "id": "compound1",
+    "pdb": "9PFM",
+    "score_mean": -11.606333333333334,
+    "score_seed_sd": 0.0740090084606818,
+    "core_rmsd_angstrom": [
+      2.2705820795860596,
+      0.713976784822177,
+      2.308792363152985
+    ],
+    "max_core_rmsd_angstrom": 2.308792363152985,
+    "core_under_1A_seeds": 1,
+    "anchor_distances": [
+      {
+        "SER138_OG": 2.7026004604784934,
+        "TYR151_OH": 3.1512156707626287
+      },
+      {
+        "SER138_OG": 2.704446733505763,
+        "TYR151_OH": 3.0438067038492815
+      },
+      {
+        "SER138_OG": 2.6931387926466894,
+        "TYR151_OH": 3.1869391910054508
+      }
+    ]
+  },
+  "ranking_basis": "Expert assessment of smallest informative modifications, chemical tractability, pose compatibility and property tradeoffs. No additive Vina score ranking or potency prediction.",
+  "synthesis_decision": "Keep exact amide/coupling/ester transformations as a partial forward route. Do not use unbalanced triazolopyridone construction proposals as a complete synthesis. Published JMC main text explicitly notes limited tractability of the compound1 triazolopyridone motif and directs intermediate synthesis to SI, which was not read here. Prioritize known R-SW209415 as the first functional tool while new scaffold probes await chemical-route verification.",
+  "clinical_injection_interval": "not_established",
+  "measured_new_design_affinities": 0,
+  "experimental_cartilage_regeneration_by_this_case": "not_measured",
+  "chemical_novelty": "not_assessed",
+  "autonomous_agent_success_rate": "not_measured",
+  "final_falsification_protocol": "final/falsification-experiments.md"
+}

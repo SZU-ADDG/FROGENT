@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-12-15T06:37:53.323842+00:00",
+  "decision_owner": "Codex scientific judgment after actual first-round results",
+  "observations": [
+    "All six designs retain a sub-1A invariant-core pose in all three 9PFL seeds without severe clashes.",
+    "9PFM shifts most extended side-chain cores by about 2.3A; this exposes receptor-state sensitivity.",
+    "Hydroxyethyl predicted logS is -3.143 versus parent -3.623; the 0.480 difference is smaller than provider-reported MAE 0.674.",
+    "Dimethylaminoethyl neutral drawing predicts logS -2.646, but actual ionization, intracellular free concentration and matrix release remain unknown.",
+    "NH removal retains favorable Vina geometry while predicting logS -4.693. Lower cLogP alone does not prioritize aqueous delivery.",
+    "Difluoroethyl predicts logS -4.066 and adds no verified exposure advantage; stop this branch."
+  ],
+  "next_hypotheses": [
+    "Two short polar amides test a less flexible solvent substituent.",
+    "A longer alcohol tests solvent placement at an explicit entropy cost.",
+    "Removing one buried fluorine tests a smaller hydrophobic group while preserving the polar anchor.",
+    "A protonated secondary amine and the first-round protonated tertiary amine test charge-sensitive poses."
+  ],
+  "first_round_solubility_predictions": {
+    "r1_Nethyl": -3.674560102239087,
+    "r1_Nhydroxyethyl": -3.1427132503053,
+    "r1_Nmethoxyethyl": -3.5185397447510924,
+    "r1_Ndifluoroethyl": -4.0658887491313385,
+    "r1_Ndimethylaminoethyl": -2.6457790937064427,
+    "r1_NH": -4.692843418270954
+  },
+  "selection_limit": "Six exact molecular forms. These are evidence-driven probes, with no predicted or measured affinity improvement claim."
+}

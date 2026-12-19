@@ -1,0 +1,161 @@
+{
+  "id": "r1_Nethyl",
+  "pdb": "9PFM",
+  "seed": 20261215,
+  "exhaustiveness": 16,
+  "pose_rank": 1,
+  "interactions": [
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "VAL145",
+      "ligand_feature": "2045",
+      "distance": 3.46,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "VAL145",
+      "ligand_feature": "2025",
+      "distance": 3.96,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "LEU191",
+      "ligand_feature": "2042",
+      "distance": 3.46,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrophobic_interaction",
+      "protein_chain": "A",
+      "protein_residue": "HIS209",
+      "ligand_feature": "2020",
+      "distance": 3.68,
+      "angle": null
+    },
+    {
+      "interaction_type": "hydrogen_bond",
+      "protein_chain": "A",
+      "protein_residue": "SER138",
+      "ligand_feature": "2035",
+      "distance": 2.28,
+      "angle": 101.52
+    },
+    {
+      "interaction_type": "hydrogen_bond",
+      "protein_chain": "A",
+      "protein_residue": "PHE185",
+      "ligand_feature": "2030",
+      "distance": 3.48,
+      "angle": 118.32
+    },
+    {
+      "interaction_type": "pi_stack",
+      "protein_chain": "A",
+      "protein_residue": "PHE185",
+      "ligand_feature": "2031,2032,2033,2044,2045,2046",
+      "distance": 4.24,
+      "angle": 10.65
+    },
+    {
+      "interaction_type": "halogen_bond",
+      "protein_chain": "A",
+      "protein_residue": "ILE190",
+      "ligand_feature": "2040",
+      "distance": 2.7,
+      "angle": 151.93
+    }
+  ],
+  "catalytic_anchor_hbonds": [
+    "SER138"
+  ],
+  "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/d0614beb75914f9f8b71f2da90520b2d/plip/selected-pose-with-native-NAD_report.xml",
+  "complex": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/d0614beb75914f9f8b71f2da90520b2d/selected-pose-with-native-NAD.pdb",
+  "base_preparation": {
+    "complex_artifact": {
+      "id": "d0614beb75914f9f8b71f2da90520b2d-complex",
+      "name": "selected-pose-complex.pdb",
+      "media_type": "chemical/x-pdb",
+      "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/d0614beb75914f9f8b71f2da90520b2d/selected-pose-complex.pdb"
+    },
+    "output_directory": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/d0614beb75914f9f8b71f2da90520b2d/plip",
+    "run_id": "d0614beb75914f9f8b71f2da90520b2d",
+    "source_pose_artifact_id": "c4e1c474a3ad4534bf27f7a8c14b8cc1-pose-1",
+    "target_artifact_id": "9PFM-HPGD-chain-A",
+    "ligand_residue_identity": "LIG:Z:1",
+    "molecule_inchikey": "ORCSWLPVFZYBCD-UHFFFAOYSA-N",
+    "pocket_artifact_id": "rcsb-pocket-9PFM-HPGD",
+    "resolved_pose_id": "c4e1c474a3ad4534bf27f7a8c14b8cc1-pose-1",
+    "resolved_pose_rank": 1,
+    "preparation_provenance": [
+      {
+        "tool": "rdkit-pdbqt-pose-reconstructor",
+        "version": "2026.03.3",
+        "source_artifacts": [
+          {
+            "id": "9PFM-HPGD-chain-A",
+            "name": "9PFM-chain-A.pdb",
+            "media_type": "chemical/x-pdb",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/9PFM-chain-A.pdb"
+          },
+          {
+            "id": "rcsb-pocket-9PFM-HPGD",
+            "name": "9PFM-HPGD.json",
+            "media_type": "application/json",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/pockets/9PFM/pockets/9PFM-HPGD.json"
+          },
+          {
+            "id": "c4e1c474a3ad4534bf27f7a8c14b8cc1-pose-1",
+            "name": "c4e1c474a3ad4534bf27f7a8c14b8cc1-pose-1.pdbqt",
+            "media_type": "chemical/x-pdbqt",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/vina/c4e1c474a3ad4534bf27f7a8c14b8cc1/c4e1c474a3ad4534bf27f7a8c14b8cc1-pose-1.pdbqt"
+          }
+        ],
+        "output_artifacts": [
+          {
+            "id": "d0614beb75914f9f8b71f2da90520b2d-complex",
+            "name": "selected-pose-complex.pdb",
+            "media_type": "chemical/x-pdb",
+            "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/d0614beb75914f9f8b71f2da90520b2d/selected-pose-complex.pdb"
+          }
+        ],
+        "command_argv": [
+          "assemble-selected-pose-complex"
+        ],
+        "operation": "dynamic_plip_complex",
+        "lossless": false,
+        "moved_record_count": 0,
+        "dropped_record_count": 175,
+        "details": [
+          "pose_id=c4e1c474a3ad4534bf27f7a8c14b8cc1-pose-1",
+          "pose_rank=1",
+          "molecule_inchikey=ORCSWLPVFZYBCD-UHFFFAOYSA-N",
+          "pocket_artifact_id=rcsb-pocket-9PFM-HPGD",
+          "ligand_state_id=",
+          "receptor_state_id=",
+          "receptor_ph=",
+          "ligand_heavy_atoms=32",
+          "selected_chain=A",
+          "polymer_atom_records=1974",
+          "removed:configured_component:EDO:A:303=4",
+          "removed:configured_component:EDO:A:304=4",
+          "removed:configured_component:NAD:A:301=44",
+          "removed:reference_ligand:LIG:A:302=28",
+          "removed:waters=95"
+        ]
+      }
+    ]
+  },
+  "cofactor_context": {
+    "source": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/9PFM-chain-A.pdb",
+    "residue": "NAD:A:301",
+    "heavy_atoms": 44,
+    "coordinate_check": "exact at deposited PDB precision",
+    "sdf": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/NAD-native.sdf"
+  },
+  "scope": "PLIP geometric protein-ligand contacts include H-bond angular rules. Native NAD is retained in the input context; ligand-NAD proximity is measured independently in geometry outputs. No energy, potency or biological mechanism validation is inferred."
+}

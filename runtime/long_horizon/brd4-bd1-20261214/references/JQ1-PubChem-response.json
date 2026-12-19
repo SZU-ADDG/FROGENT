@@ -1,0 +1,13 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 46907787,
+        "MolecularFormula": "C23H25ClN4O2S",
+        "SMILES": "CC1=C(SC2=C1C(=N[C@H](C3=NN=C(N32)C)CC(=O)OC(C)(C)C)C4=CC=C(C=C4)Cl)C",
+        "InChIKey": "DNVXATUJJDPFDM-KRWDZBQOSA-N",
+        "Charge": 0
+      }
+    ]
+  }
+}

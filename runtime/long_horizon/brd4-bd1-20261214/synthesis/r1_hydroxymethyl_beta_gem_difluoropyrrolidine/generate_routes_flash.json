@@ -1,0 +1,22 @@
+{
+  "provider": "retrosynthesis",
+  "tool": "generate_routes_flash",
+  "arguments": {
+    "target": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F",
+    "starting_material": null
+  },
+  "recorded_at": "2026-12-14T10:42:03.505059+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 5,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"routes 1\": \"`[\\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F'->'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'\\\", \\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'->'Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1.C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@@H]4CN(C(=O)OC(C)(C)C)CC4(F)F)cc3c21'\\\"]`\",\n  \"routes 2\": \"`[\\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F'->'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'\\\", \\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'->'CCOC(=O)c1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@@H]4CN(C(=O)OC(C)(C)C)CC4(F)F)cc3c2n1[C@H](C)c1ccccc1'\\\"]`\",\n  \"routes 3\": \"`[\\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F'->'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'\\\", \\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'->'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1O.Cc1ccc(S(=O)(=O)OC[C@@H]2CN(C(=O)OC(C)(C)C)CC2(F)F)cc1'\\\"]`\",\n  \"routes 4\": \"`[\\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F'->'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'\\\", \\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'->'COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@@H]4CN(C(=O)OC(C)(C)C)CC4(F)F)cc3c2n1[C@H](C)c1ccccc1'\\\"]`\",\n  \"routes 5\": \"`[\\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F'->'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'\\\", \\\"'Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F'->'Cc1noc(C)c1-c1cc2ncc(N)c(N[C@H](C)c3ccccc3)c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F.CCOC(=O)CO'\\\"]`\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

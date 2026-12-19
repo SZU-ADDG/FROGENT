@@ -1,0 +1,19 @@
+{
+  "scenario_count": 72,
+  "hypothesis": "Finite, locally delivered drug must enter cartilage and cells before clearance; matched-dose release may change deep exposure.",
+  "model": "One-dimensional finite-volume diffusion coupled to a well-mixed synovial compartment, reversible linear binding retardation, synovial first-order clearance and no flux at bone. Uniform initial bolus versus equal-total-dose zero-order release.",
+  "parameter_status": "All geometry, diffusion, binding, release and clearance values are declared sensitivity scenarios, not measurements of the designed molecules or a fitted human knee. D=.36mm2/h corresponds to 1e-6cm2/s as discussed in the transport letter, not a measured HPGD-inhibitor coefficient.",
+  "source_context": "DOI10.1016/j.ocarto.2026.100794 is a transport letter; its scaling argument does not demonstrate candidate penetration.",
+  "normalization": "Each case has identical administered mass within a geometry; initial bolus synovial concentration=1 arbitrary unit. No IC50-to-dose conversion and no inferred clinical injection interval.",
+  "checks": {
+    "maximum_mass_balance_relative_error": 1.956951744068647e-06,
+    "grid_40_to_80_relative_deep_peak_difference": 0.00023964067266579736,
+    "grid_acceptance_relative_difference": 0.05,
+    "nonnegative_tolerance": 1e-07
+  },
+  "limitations_that_change_next_step": [
+    "Measure actual cartilage and intracellular unbound concentrations, diffusion, binding and synovial clearance before selecting a depot.",
+    "Matrix binding can increase total tissue drug while delaying free-drug penetration; bulk tissue concentration cannot establish cellular HPGD inhibition.",
+    "Longer exposure also lengthens PGE2 perturbation in off-target joint compartments. Select the shortest exposure that preserves post-washout mechanics."
+  ]
+}

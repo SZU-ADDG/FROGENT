@@ -1,0 +1,270 @@
+[
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T04:44:02.647126+00:00",
+      "stage": "03",
+      "call_id": "044bd7b918bd49c2a8eb4009e8d74684",
+      "tool": "literature.europe_pmc_search",
+      "category": "scientific",
+      "arguments": {
+        "query": "(osteoarthritis AND (genome-wide OR colocalization OR \"effector genes\")) FIRST_PDATE:[2024-01-01 TO 2026-12-15]",
+        "limit": 40
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T04:44:03.308629+00:00",
+      "stage": "03",
+      "call_id": "044bd7b918bd49c2a8eb4009e8d74684",
+      "tool": "literature.europe_pmc_search",
+      "elapsed_seconds": 0.6614969580000434,
+      "error_type": "HTTPError",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28osteoarthritis+AND+%28genome-wide+OR+colocalization+OR+%22effector+genes%22%29%29+FIRST_PDATE%3A%5B2024-01-01+TO+2026-12-15%5D&format=json&resultType=core&pageSize=40"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:00:18.563464+00:00",
+      "stage": "10",
+      "call_id": "a69802b6db7e4c45b2fc8e6a829b5189",
+      "tool": "literature.ncbi_primary_fulltext",
+      "category": "scientific",
+      "arguments": {
+        "pmcid": "PMC6058768"
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:00:19.888375+00:00",
+      "stage": "10",
+      "call_id": "a69802b6db7e4c45b2fc8e6a829b5189",
+      "tool": "literature.ncbi_primary_fulltext",
+      "elapsed_seconds": 1.3249050839999654,
+      "error_type": "HTTPError",
+      "error": "500 Server Error: Internal Server Error for url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6058768"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:06:28.846002+00:00",
+      "stage": "10",
+      "call_id": "8fbca7eb9c144c7cab7de8d71dcdcbd6",
+      "tool": "pubchem.reference_identity",
+      "category": "scientific",
+      "arguments": {
+        "name": "SW209415"
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:06:29.247913+00:00",
+      "stage": "10",
+      "call_id": "8fbca7eb9c144c7cab7de8d71dcdcbd6",
+      "tool": "pubchem.reference_identity",
+      "elapsed_seconds": 0.4019101250005406,
+      "error_type": "HTTPError",
+      "error": "404 Client Error: PUGREST.NotFound for url: https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/SW209415/property/CanonicalSMILES,IsomericSMILES,InChIKey,MolecularFormula/JSON"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:09:37.556742+00:00",
+      "stage": "10",
+      "call_id": "c016c5cb55d24527aac621580aa2a4bd",
+      "tool": "literature.europe_pmc_primary_fulltext",
+      "category": "scientific",
+      "arguments": {
+        "pmcid": "PMC9922282"
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:10:18.307756+00:00",
+      "stage": "10",
+      "call_id": "c016c5cb55d24527aac621580aa2a4bd",
+      "tool": "literature.europe_pmc_primary_fulltext",
+      "elapsed_seconds": 40.75084312499985,
+      "error_type": "HTTPError",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9922282/fullTextXML"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:28:54.977368+00:00",
+      "stage": "11",
+      "call_id": "fcb1d0f32e78481481e01c83de49e909",
+      "tool": "structure.verify_identity_cofactor_and_pocket",
+      "category": "scientific",
+      "arguments": {
+        "pdb": "9PFL"
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:28:57.909851+00:00",
+      "stage": "11",
+      "call_id": "fcb1d0f32e78481481e01c83de49e909",
+      "tool": "structure.verify_identity_cofactor_and_pocket",
+      "elapsed_seconds": 2.932470332999401,
+      "error_type": "ValueError",
+      "error": "pocket derivation requires an exact RCSB PDB target artifact"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:28:57.909490+00:00",
+      "stage": "11",
+      "call_id": "5268fa7031a34de2863ef139b001b156",
+      "tool": "pocket.resolve",
+      "category": "scientific",
+      "arguments": {
+        "structure": "9PFL",
+        "reference_ligand": "LIG:A:301"
+      },
+      "parent_call_id": "fcb1d0f32e78481481e01c83de49e909"
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:28:57.909763+00:00",
+      "stage": "11",
+      "call_id": "5268fa7031a34de2863ef139b001b156",
+      "tool": "pocket.resolve",
+      "elapsed_seconds": 0.00027633299941953737,
+      "error_type": "ValueError",
+      "error": "pocket derivation requires an exact RCSB PDB target artifact"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:30:45.260320+00:00",
+      "stage": "11",
+      "call_id": "d308be3ca43b4c87b48fc1cb36c06a6c",
+      "tool": "structure.verify_identity_cofactor_and_pocket",
+      "category": "scientific",
+      "arguments": {
+        "pdb": "9PFL"
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:30:45.283190+00:00",
+      "stage": "11",
+      "call_id": "d308be3ca43b4c87b48fc1cb36c06a6c",
+      "tool": "structure.verify_identity_cofactor_and_pocket",
+      "elapsed_seconds": 0.0228707910000594,
+      "error_type": "ValueError",
+      "error": "PDB coordinate identity does not match the requested entry"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:30:45.282676+00:00",
+      "stage": "11",
+      "call_id": "06ba6299ce0d47468fb1e05a736b147a",
+      "tool": "pocket.resolve",
+      "category": "scientific",
+      "arguments": {
+        "structure": "9PFL",
+        "reference_ligand": "LIG:A:301"
+      },
+      "parent_call_id": "d308be3ca43b4c87b48fc1cb36c06a6c"
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:30:45.283132+00:00",
+      "stage": "11",
+      "call_id": "06ba6299ce0d47468fb1e05a736b147a",
+      "tool": "pocket.resolve",
+      "elapsed_seconds": 0.00045812500047759386,
+      "error_type": "ValueError",
+      "error": "PDB coordinate identity does not match the requested entry"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:53:22.195198+00:00",
+      "stage": "13",
+      "call_id": "e6024cef117e460381e6c1d92e4c074c",
+      "tool": "docking.workflow_with_native_cofactor",
+      "category": "workflow",
+      "arguments": {
+        "compound": "compound1",
+        "pdb": "9PFL",
+        "seed": 20261215,
+        "exhaustiveness": 16
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:53:24.098394+00:00",
+      "stage": "13",
+      "call_id": "e6024cef117e460381e6c1d92e4c074c",
+      "tool": "docking.workflow_with_native_cofactor",
+      "elapsed_seconds": 1.9031804169999305,
+      "error_type": "AssertionError",
+      "error": ""
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T05:55:27.240665+00:00",
+      "stage": "08",
+      "call_id": "5523d5a742704dd68247e3fda355da80",
+      "tool": "clinicaltrials.current_registered_study",
+      "category": "scientific",
+      "arguments": {
+        "nct": "NCT01919164"
+      },
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T05:55:32.245003+00:00",
+      "stage": "08",
+      "call_id": "5523d5a742704dd68247e3fda355da80",
+      "tool": "clinicaltrials.current_registered_study",
+      "elapsed_seconds": 5.004317750000155,
+      "error_type": "SSLError",
+      "error": "HTTPSConnectionPool(host='clinicaltrials.gov', port=443): Max retries exceeded with url: /api/v2/studies/NCT01919164 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))"
+    }
+  },
+  {
+    "start": {
+      "event": "tool.started",
+      "at": "2026-12-15T06:17:47.725675+00:00",
+      "stage": "07",
+      "call_id": "1da8568bd9f14dfdadb30181d4d02243",
+      "tool": "research.integrate_target_and_modality_evidence",
+      "category": "agent_decision",
+      "arguments": {},
+      "parent_call_id": null
+    },
+    "failure": {
+      "event": "tool.failed",
+      "at": "2026-12-15T06:17:47.726491+00:00",
+      "stage": "07",
+      "call_id": "1da8568bd9f14dfdadb30181d4d02243",
+      "tool": "research.integrate_target_and_modality_evidence",
+      "elapsed_seconds": 0.0008155420000548474,
+      "error_type": "JSONDecodeError",
+      "error": "Illegal trailing comma before end of array: line 597 column 10 (char 32551)"
+    }
+  }
+]

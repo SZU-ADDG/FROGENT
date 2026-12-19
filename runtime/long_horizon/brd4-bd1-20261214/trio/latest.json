@@ -1,0 +1,155 @@
+{
+  "adapterVersion": "triomol2-adapter.v1",
+  "artifacts": [
+    {
+      "byteSize": 166310,
+      "contentType": "text/csv",
+      "filename": "generated_molecules.csv",
+      "id": "artifact-28e5e86e81c063f0b40b",
+      "kind": "ranked_candidates",
+      "sha256": "12a264e05f38e4037e26b79187be2afcfb001c3bb236d1e425869c3dae763008"
+    },
+    {
+      "byteSize": 19754,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_0.pdb",
+      "id": "artifact-1a9e733092ef6b199277",
+      "kind": "docked_pose",
+      "sha256": "16d1bb1d7131e98bb6fb4ab65e6dc5d49afe8f35b78021e8ab688abffce5384c"
+    },
+    {
+      "byteSize": 13372,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_1.pdb",
+      "id": "artifact-b2d0feae7e9971e5687f",
+      "kind": "docked_pose",
+      "sha256": "d3fed5b2709f34a781b01e582115b5a3e00c7cacef376ff85f10111e13cc397d"
+    },
+    {
+      "byteSize": 11312,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_2.pdb",
+      "id": "artifact-9057598dbbc0cfcf5066",
+      "kind": "docked_pose",
+      "sha256": "16096f104cd6d45ab5659966474da4d6f9570e277ecefeb3010ea76a470d4b76"
+    },
+    {
+      "byteSize": 13904,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_3.pdb",
+      "id": "artifact-2830cd784e9ff7ec913c",
+      "kind": "docked_pose",
+      "sha256": "cd3ba007ce320761d488ee064540a35341459bfb1eff30a9273b42c9dc554221"
+    },
+    {
+      "byteSize": 23604,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_4.pdb",
+      "id": "artifact-048c202bff70d99befa9",
+      "kind": "docked_pose",
+      "sha256": "bd4b26dd1e4e8913a0b007830d0b8f8f4cf281a278a876eabcae8b5a02413efc"
+    },
+    {
+      "byteSize": 20994,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_5.pdb",
+      "id": "artifact-def08186c6e102419172",
+      "kind": "docked_pose",
+      "sha256": "7c775e394ebfd09b4c03998f0d77075a37b8ff864f0450dd67afe8c811196177"
+    },
+    {
+      "byteSize": 18724,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_6.pdb",
+      "id": "artifact-ee9c5c484ed454c81125",
+      "kind": "docked_pose",
+      "sha256": "af339f397abf9a0d4a1c0888a6c307481a25801d1280547de72949cefb7540aa"
+    },
+    {
+      "byteSize": 28789,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_7.pdb",
+      "id": "artifact-85705f3d4a6eb459cc13",
+      "kind": "docked_pose",
+      "sha256": "13f29116512e18cea4b54c3dd80ea93d871a4eae13e20f4fb07720b4b6d84f84"
+    },
+    {
+      "byteSize": 16184,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_8.pdb",
+      "id": "artifact-056375e5a6a7ba823bb5",
+      "kind": "docked_pose",
+      "sha256": "4aaf1718a113a4252595feab742c9a1ee4b21a95229970e96be9a779a398daf9"
+    },
+    {
+      "byteSize": 23789,
+      "contentType": "chemical/x-pdb",
+      "filename": "memory_full_sample_9.pdb",
+      "id": "artifact-38a12d36fc65a8dc92ea",
+      "kind": "docked_pose",
+      "sha256": "a200259d929dbdf19a6cee9055c6a725f214cb690f3c3131cfc1cf7370a6a3e5"
+    },
+    {
+      "byteSize": 25828101,
+      "contentType": "application/octet-stream",
+      "filename": "search_trajectory.jsonl",
+      "id": "artifact-d042fb189e0b17ed1eba",
+      "kind": "search_trajectory",
+      "sha256": "24197f5e515ba15c25b089862be0a6dc1cfc97b76180257f9fda0d890953a0f4"
+    },
+    {
+      "byteSize": 48286,
+      "contentType": "image/png",
+      "filename": "search_trajectory_best_reward.png",
+      "id": "artifact-15bc086906f14eca801b",
+      "kind": "search_trajectory_plot",
+      "sha256": "e5dc268724e8de18b48909075f066f5591820a88ad448a51ffbfa5641d5a4936"
+    },
+    {
+      "byteSize": 413,
+      "contentType": "text/csv",
+      "filename": "selected_receptor_states.csv",
+      "id": "artifact-63e2b7f50282dd66dc86",
+      "kind": "receptor_state_selection",
+      "sha256": "3146376cc6fa279fb5a303ab8f306ad2dd2452feec65055f251699bbad294d9d"
+    },
+    {
+      "byteSize": 118,
+      "contentType": "application/json",
+      "filename": "summary.json",
+      "id": "artifact-73fde5d1d62456e579bd",
+      "kind": "scientific_summary",
+      "sha256": "a78881d8c89e3166264b5f7d2cfb61283e043e1b71bc11a806270024f75daf22"
+    },
+    {
+      "byteSize": 2608,
+      "contentType": "text/csv",
+      "filename": "template-path-log.csv",
+      "id": "artifact-16c6b2c222fe5f1e18de",
+      "kind": "supporting_evidence",
+      "sha256": "00ff68bde05c551eb3e269f95dbc7405622e9edaf095d3f000ab14b5130a9721"
+    }
+  ],
+  "completedAt": "2026-12-14T14:42:10.998042+00:00",
+  "contractVersion": "triomol2.v1",
+  "createdAt": "2026-12-14T10:10:28.432748+00:00",
+  "engine": "triomol2",
+  "id": "task-bfddef1ee209d16fe265d611",
+  "inputSummary": {
+    "candidateCount": 10,
+    "notes": "Prospective case; pocket-conditioned generation; downstream independent multiseed validation. Experimental potency not measured.",
+    "pocketMode": "center-box",
+    "targetName": "BRD4_BD1_6SWN"
+  },
+  "latestEvent": {
+    "createdAt": "2026-12-14T14:42:10.998042+00:00",
+    "progressDenominator": 5,
+    "progressNumerator": 5,
+    "publicMessage": "The private task completed and its results are ready.",
+    "state": "succeeded"
+  },
+  "startedAt": "2026-12-14T10:10:29.816163+00:00",
+  "status": "succeeded",
+  "title": "BRD4 BD1 long-horizon pocket generation",
+  "updatedAt": "2026-12-14T14:42:10.998042+00:00"
+}

@@ -1,0 +1,489 @@
+{
+  "case_id": "brd4-bd1-20261214",
+  "started_at_utc": "2026-12-14T09:53:59.133335+00:00",
+  "completed_at_utc": "2026-12-14T15:25:36.173197+00:00",
+  "observed_at_utc": "2026-12-14T15:28:50.251982+00:00",
+  "wall_seconds": 19897.039862,
+  "wall_status": "final",
+  "instrumented_tool_starts": 1574,
+  "instrumented_tools_completed": 1558,
+  "instrumented_tools_failed": 16,
+  "unmatched_tool_starts": [],
+  "calls_by_layer": {
+    "scientific": 444,
+    "workflow_wrapper": 315,
+    "external_command": 622,
+    "queue_poll": 68,
+    "mcp_transport": 79,
+    "remote_tool": 43,
+    "infrastructure": 3
+  },
+  "calls_by_tool": {
+    "europe_pmc.search": 2,
+    "rcsb.entry": 1,
+    "pubchem.identity": 1,
+    "structure.verify_and_map": 7,
+    "pocket.resolve": 4,
+    "trio.submit_mol2": 1,
+    "docking.workflow": 147,
+    "mk_prepare_ligand.py": 147,
+    "wwpdb.download": 2,
+    "mk_prepare_receptor.py": 147,
+    "vina": 147,
+    "docking.redocking_rmsd": 9,
+    "trio.get_task": 68,
+    "chemistry.describe": 49,
+    "chemistry.structural_alerts": 49,
+    "ligand.enumerate_microstates": 14,
+    "dimorphite_dl": 14,
+    "pose.assemble_verified_complex": 153,
+    "plip": 152,
+    "plip.extract_interactions": 152,
+    "structure.compare_pocket_environments": 1,
+    "chemistry.synthetic_accessibility": 42,
+    "mcp.initialize": 17,
+    "mcp.notifications/initialized": 16,
+    "mcp.tools/list": 3,
+    "admet.calculate_admet_properties": 24,
+    "mcp.tools/call": 43,
+    "fraggen.generate_smiles_from_fragments": 1,
+    "pose.compare_preserved_core": 72,
+    "admet.metadata.readonly": 1,
+    "retrosynthesis.generate_routes_flash": 9,
+    "retrosynthesis.generate_routes_explorer": 9,
+    "retrosynthesis.replay_scoped_graph_transforms": 5,
+    "structure.superpose_same_domain": 2,
+    "admet.check_endpoint_ranges": 3,
+    "structure.inspect_alternative_conformer": 2,
+    "retrosynthesis.check_precursor_stereochemical_repair": 17,
+    "trio.health": 1,
+    "resource.observe_owned_remote_process": 2,
+    "provider.inspect_readonly_implementation": 2,
+    "reference.fetch_public_source": 4,
+    "trio.read_owned_initial_seed_records": 1,
+    "calibration.compare_reference_enantiomers": 1,
+    "reference.fetch_supplement": 4,
+    "resource.observe_owned_path_log": 1,
+    "chemistry.audit_all_pose_coordinates": 2,
+    "trio.download_artifact": 17,
+    "trio.inspect_owned_backend_call_records": 1,
+    "retrosynthesis.verify_new_scaffold_transforms": 2,
+    "retrosynthesis.verify_constitutional_precursor_repair": 2,
+    "delivery.write_identity_verified_shortlist": 1
+  },
+  "distinct_recorded_tool_names": 51,
+  "external_command_attempts_by_executable": {
+    "mk_prepare_ligand.py": {
+      "completed": 147
+    },
+    "curl": {
+      "completed": 7,
+      "failed": 3
+    },
+    "mk_prepare_receptor.py": {
+      "completed": 147
+    },
+    "vina": {
+      "completed": 147
+    },
+    "dimorphite_dl": {
+      "failed": 1,
+      "completed": 13
+    },
+    "plip": {
+      "completed": 152
+    },
+    "ssh": {
+      "completed": 5
+    }
+  },
+  "scientific_executable_attempts": {
+    "vina_docking": {
+      "completed": 147
+    },
+    "plip_complex_analysis": {
+      "completed": 152
+    }
+  },
+  "instrumented_calls_by_stage": {
+    "02": {
+      "failed": 2
+    },
+    "04": {
+      "failed": 2,
+      "completed": 12
+    },
+    "06": {
+      "failed": 1,
+      "completed": 13
+    },
+    "10": {
+      "completed": 93,
+      "failed": 1
+    },
+    "08": {
+      "completed": 212,
+      "failed": 2
+    },
+    "07": {
+      "completed": 50,
+      "failed": 3
+    },
+    "setup": {
+      "completed": 21,
+      "failed": 2
+    },
+    "09": {
+      "completed": 23
+    },
+    "12": {
+      "completed": 324
+    },
+    "14": {
+      "completed": 65
+    },
+    "13": {
+      "completed": 177
+    },
+    "11": {
+      "completed": 56
+    },
+    "17": {
+      "completed": 65
+    },
+    "15": {
+      "completed": 197
+    },
+    "16": {
+      "completed": 242
+    },
+    "18": {
+      "completed": 4
+    },
+    "03": {
+      "failed": 3,
+      "completed": 4
+    }
+  },
+  "raw_http_requests": 4,
+  "raw_http_failures": 3,
+  "raw_http_non_success_responses": 0,
+  "synchronous_operation_interval_union_seconds": 2278.569424390793,
+  "successful_external_command_cpu_seconds": 8290.134838999998,
+  "max_observed_recorder_process_peak_rss_bytes": 359645184,
+  "max_observed_single_child_peak_rss_bytes": 1142915072,
+  "remote_task": {
+    "id": "task-bfddef1ee209d16fe265d611",
+    "status": "succeeded",
+    "created_at": "2026-12-14T10:10:28.432748+00:00",
+    "started_at": "2026-12-14T10:10:29.816163+00:00",
+    "completed_at": "2026-12-14T14:42:10.998042+00:00",
+    "initial_queue_seconds": 1.383415,
+    "lifecycle_seconds": 16301.181879,
+    "cpu_seconds": "not_measured",
+    "gpu_seconds": "not_measured",
+    "internal_tool_calls": "not_measured",
+    "internal_qvina_backend_call_records": 4485,
+    "internal_qvina_successful_records": 4485,
+    "internal_qvina_runtime_sum_seconds": 11744.184885025024,
+    "internal_qvina_runtime_interpretation": "Sum of backend-record elapsed runtimes; not CPU or GPU seconds, and not added to the overlapping task lifecycle.",
+    "internal_other_tool_calls": "not_measured"
+  },
+  "native_workers": {
+    "count": 2,
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "tokens": "not_measured",
+    "cost": "not_measured"
+  },
+  "measurement_notes": [
+    "Layer counts separate wrappers, executable commands, scientific operations, MCP transport and queue polling; their sum is an event count, not independent scientific experiments.",
+    "CPU sums include successful recorded external-command child deltas only; wrapper deltas are excluded to avoid duplicate accounting. Failed-command CPU and main-agent CPU are not measured.",
+    "Synchronous elapsed coverage is the union of instrumented non-polling intervals. Remote lifecycle overlaps local work; the values must not be added as serial active time.",
+    "Observed maximum RSS describes one recorder or child process, not total concurrent memory. Scientific provider and native-worker resources are not exposed.",
+    "Main-session orchestration and browser invocations are outside the scientific event recorder; no estimate is substituted for missing usage.",
+    "Raw HTTP counts cover CaseRun.get only. MCP POST requests are represented by their recorded transport calls; curl retrievals are executable commands.",
+    "Retained Vina results and current PLIP analyses are scientific artifact counts. Executable attempt counts also retain failed executions and superseded analyses.",
+    "The explicit gpt-6-luna/max configuration describes the two native workers. Main-session model and token usage are not exposed by this recorder."
+  ],
+  "remote_resource_snapshots": [
+    {
+      "observed_at_utc": "2026-12-14T12:18:32.524989+00:00",
+      "task_id": "task-bfddef1ee209d16fe265d611",
+      "measurement": "One live owned main-process snapshot; CPU is process cumulative, RSS is current; child processes, peak memory and total task GPU/CPU are not measured.",
+      "columns": [
+        "pid",
+        "elapsed",
+        "cumulative_cpu",
+        "rss_KiB",
+        "arguments"
+      ],
+      "raw_ps": " 379449    02:07:39 03:05:31 1554504 /var/lib/docker/my_workspace/doomx/TrioWorkspace/runtime/envs/triomol2/releases/65b78575f4dc5c339211dcaf6db508df31e6892531d6b8d42b8fa1f495185797/bin/python /var/lib/docker/my_workspace/doomx/TrioWorkspace/engines/triomol2/releases/6506b48cbeaec2626804813bc4ddef1e80c1d716eef5e8a155c82ee3434e234d/app/scripts/run_triomol2_mcts.py --config /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/internal/runtime-config.yaml --memory_dir /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/work/target-memory --num_molecules 10 --output_dir /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/outputs --seed 20261214\n"
+    },
+    {
+      "observed_at_utc": "2026-12-14T14:23:06.103128+00:00",
+      "task_id": "task-bfddef1ee209d16fe265d611",
+      "measurement": "One owned main-process snapshot; CPU is process cumulative and RSS is current. Child totals, peak memory and integrated task GPU/CPU remain unmeasured.",
+      "columns": [
+        "pid",
+        "elapsed",
+        "cumulative_cpu",
+        "rss_KiB",
+        "arguments"
+      ],
+      "raw_ps": " 379449    04:12:13 06:40:29 1570968 /var/lib/docker/my_workspace/doomx/TrioWorkspace/runtime/envs/triomol2/releases/65b78575f4dc5c339211dcaf6db508df31e6892531d6b8d42b8fa1f495185797/bin/python /var/lib/docker/my_workspace/doomx/TrioWorkspace/engines/triomol2/releases/6506b48cbeaec2626804813bc4ddef1e80c1d716eef5e8a155c82ee3434e234d/app/scripts/run_triomol2_mcts.py --config /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/internal/runtime-config.yaml --memory_dir /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/work/target-memory --num_molecules 10 --output_dir /work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/outputs --seed 20261214\n",
+      "path_log_stat_columns": [
+        "bytes",
+        "modified_epoch_seconds",
+        "path"
+      ],
+      "path_log_stat": "2413,1797257851,/work/doomx/TrioWorkspace/runtime/jobs/triomol2/task-bfddef1ee209d16fe265d611/outputs/template-path-log.csv\n",
+      "progress_scope": "Path-log growth indicates activity; its rows are not a completed-search counter."
+    },
+    {
+      "task_id": "task-bfddef1ee209d16fe265d611",
+      "source": "Read-only current-task process and nvidia-smi observations in the main-session tool transcript",
+      "observation_timestamp": "not_exposed_by_command_tool",
+      "task_state_at_observation": "running",
+      "generation_process": {
+        "pid": 379449,
+        "adapter_parent_pid": 375566,
+        "elapsed_display": "55:00",
+        "process_cpu_time_display": "01:11:51",
+        "resident_memory_kib": 1545564,
+        "gpu_memory_mib_in_subsequent_snapshot": 794
+      },
+      "runtime_configuration_verified": {
+        "device": "cuda:0",
+        "num_molecules": 10,
+        "search_time_per_independent_search": 200,
+        "docking_exhaustiveness": 1
+      },
+      "source_inspection": {
+        "adapter": "/work/doomx/TrioWorkspace/deployment/compute-node/triomol2/adapter.py",
+        "batch_loop": "/work/doomx/TrioWorkspace/engines/triomol2/current/app/triomol2/loop.py",
+        "search_loop": "/work/doomx/TrioWorkspace/engines/triomol2/current/app/mcts.py",
+        "finding": "The batch executes ten separate searches, each using the supplied 200-iteration budget. Search paths and ranked candidates are serialized after the complete batch. Public progress remains at stage 3 during the batch."
+      },
+      "interpretation": "These are live snapshots of the owned job. They do not measure total remote task CPU/GPU time, peak memory, or internal tool-call count. Current request/response files are transient and cannot be counted as the cumulative docking calls. No remote source, configuration or process was changed."
+    }
+  ],
+  "scientific_outputs": {
+    "vina_runs": 147,
+    "vina_poses": 1323,
+    "plip_current_analyses": 150,
+    "missing_top1_interactions": [],
+    "admet_chemical_forms": 24,
+    "admet_endpoint_outputs": 288,
+    "route_provider_calls": 18,
+    "route_graph_audit_source": "synthesis/reaction-replays-final.json",
+    "route_graph_audit": {
+      "route_count": 78,
+      "root_exact_identity_count": 78,
+      "step_count": 215,
+      "recovered_step_count": 84
+    },
+    "pose_chemical_identity_audit": {
+      "audited_poses": 1323,
+      "identity_or_stereo_failures": 0,
+      "covers_current_pose_count": true
+    },
+    "external_generation": {
+      "task_id": "task-bfddef1ee209d16fe265d611",
+      "requested_count": 10,
+      "returned_rows": 10,
+      "unique_inchikeys": 10,
+      "fully_assigned_stereochemistry": 7,
+      "initial_seed_rows": 16,
+      "unique_initial_seed_inchikeys": 15,
+      "returned_rows_matching_seed_connectivity": 0,
+      "novelty_scope": "Comparison against the owned task's observed initialization records only; global chemical novelty and experimental activity are not established.",
+      "source_csv": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-28e5e86e81c063f0b40b/generated_molecules.csv",
+      "remote_cpu_gpu_usage": "not_measured",
+      "remote_internal_tool_calls": "not_measured"
+    },
+    "admet_range_audit": {
+      "recorded_at": "2026-12-14T15:00:19.524099+00:00",
+      "valid_endpoint_outputs": 271,
+      "out_of_range": [
+        {
+          "id": "fraggen_01",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -4.3705152245600285,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "fraggen_01",
+          "endpoint": "Clearance_Microsome_AZ",
+          "value": -4.205093458788139,
+          "units": "uL/min/mg",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "fraggen_01_zwitterion",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -8.384554350888207,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "fraggen_02",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -6.253911434259616,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "fraggen_03",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -6.553632742619319,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "fraggen_03_cation",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -4.013174576390564,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "fraggen_04",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -7.712194034910103,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "fraggen_05",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -0.8142400785689631,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "gsk778_hydroxymethyl",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -3.4755243181187425,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "gsk778_hydroxymethyl_cation",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -0.2800214483567842,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "gsk778_para_aza",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -1.2164647628793517,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "gsk778_para_aza_cation",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -3.9145629751330246,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "r1_hydroxymethyl_para_aza",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -15.27300848660021,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "r1_hydroxymethyl_para_aza_cation",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -15.53436880600741,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "r2_hydroxymethyl_cyclopropylethyl",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -15.604971019280196,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+          "endpoint": "Clearance_Hepatocyte_AZ",
+          "value": -15.492283013035244,
+          "units": "uL/min/10^6 cells",
+          "allowed_range": [
+            "0",
+            "inf"
+          ]
+        },
+        {
+          "id": "trio_08_assigned",
+          "endpoint": "PPBR_AZ",
+          "value": 101.29886553224985,
+          "units": "%",
+          "allowed_range": [
+            "0",
+            "100"
+          ]
+        }
+      ],
+      "policy": "Preserve raw values; exclude out-of-range predictions from ranking. Do not clip or interpret negative clearance as biological benefit.",
+      "screening_interpretation": "Classification outputs are model screening signals, not calibrated individual risk. ADMET-AI point estimates have no case-specific uncertainty estimate. Small endpoint differences do not establish improvement."
+    },
+    "additional_scoped_route_audit": {
+      "route_count": 7,
+      "step_count": 18,
+      "recovered_step_count": 17
+    }
+  }
+}

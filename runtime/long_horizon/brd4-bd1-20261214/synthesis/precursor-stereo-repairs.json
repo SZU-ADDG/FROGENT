@@ -1,0 +1,462 @@
+{
+  "recorded_at": "2026-12-14T10:50:44.150959+00:00",
+  "unique_transforms": 8,
+  "repaired_transforms": 8,
+  "repairs": [
+    {
+      "sources": [
+        {
+          "id": "gsk778_hydroxymethyl",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 1",
+          "step": 2
+        },
+        {
+          "id": "gsk778_hydroxymethyl",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 4",
+          "step": 2
+        },
+        {
+          "id": "gsk778_hydroxymethyl",
+          "tool": "generate_routes_flash",
+          "route_id": "routes 1",
+          "step": 2
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+        "precursors": [
+          "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1",
+          "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+        ],
+        "product_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "BSGHSPWXFNKAOE-GMAHTHKFSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "BSGHSPWXFNKAOE-GMAHTHKFSA-N"
+              }
+            ]
+          },
+          {
+            "template": "Boc_deprotection_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": false,
+            "same_connectivity_different_stereochemistry": []
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+          "exact_product_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N"
+        }
+      ]
+    },
+    {
+      "sources": [
+        {
+          "id": "gsk778_hydroxymethyl",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 2",
+          "step": 2
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+        "precursors": [
+          "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Cl)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1"
+        ],
+        "product_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "BSGHSPWXFNKAOE-GMAHTHKFSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "BSGHSPWXFNKAOE-GMAHTHKFSA-N"
+              }
+            ]
+          },
+          {
+            "template": "Boc_deprotection_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": false,
+            "same_connectivity_different_stereochemistry": []
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Cl)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccccc1)n1c(CO)nc2cnc3cc(Cl)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+          "exact_product_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N"
+        }
+      ]
+    },
+    {
+      "sources": [
+        {
+          "id": "gsk778_hydroxymethyl",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 3",
+          "step": 2
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+        "precursors": [
+          "Cc1noc(C)c1B(O)O",
+          "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+        ],
+        "product_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "BSGHSPWXFNKAOE-GMAHTHKFSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "BSGHSPWXFNKAOE-GMAHTHKFSA-N"
+              }
+            ]
+          },
+          {
+            "template": "Boc_deprotection_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": false,
+            "same_connectivity_different_stereochemistry": []
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+          "exact_product_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N"
+        }
+      ]
+    },
+    {
+      "sources": [
+        {
+          "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 1",
+          "step": 1
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F",
+        "precursors": [
+          "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@@H]4CNCC4(F)F)cc3c21",
+          "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1"
+        ],
+        "product_inchikey": "BDKIJOPEFDPJPP-XLIONFOSSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F",
+                "inchikey": "BDKIJOPEFDPJPP-PXNSSMCTSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F",
+                "inchikey": "BDKIJOPEFDPJPP-PXNSSMCTSA-N"
+              }
+            ]
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@@H]4CNCC4(F)F)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@@H]4CNCC4(F)F)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CNCC1(F)F",
+          "exact_product_inchikey": "BDKIJOPEFDPJPP-XLIONFOSSA-N"
+        }
+      ]
+    },
+    {
+      "sources": [
+        {
+          "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 2",
+          "step": 2
+        },
+        {
+          "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 3",
+          "step": 2
+        },
+        {
+          "id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+          "tool": "generate_routes_flash",
+          "route_id": "routes 1",
+          "step": 2
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F",
+        "precursors": [
+          "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@@H]4CN(C(=O)OC(C)(C)C)CC4(F)F)cc3c21",
+          "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1"
+        ],
+        "product_inchikey": "AOPRFYDWBFNDSN-OFNKIYASSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F",
+                "inchikey": "AOPRFYDWBFNDSN-REWPJTCUSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F",
+                "inchikey": "AOPRFYDWBFNDSN-REWPJTCUSA-N"
+              }
+            ]
+          },
+          {
+            "template": "Boc_deprotection_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": false,
+            "same_connectivity_different_stereochemistry": []
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@@H]4CN(C(=O)OC(C)(C)C)CC4(F)F)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@@H]4CN(C(=O)OC(C)(C)C)CC4(F)F)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@@H]1CN(C(=O)OC(C)(C)C)CC1(F)F",
+          "exact_product_inchikey": "AOPRFYDWBFNDSN-OFNKIYASSA-N"
+        }
+      ]
+    },
+    {
+      "sources": [
+        {
+          "id": "r1_hydroxymethyl_para_aza",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 1",
+          "step": 2
+        },
+        {
+          "id": "r1_hydroxymethyl_para_aza",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 5",
+          "step": 2
+        },
+        {
+          "id": "r1_hydroxymethyl_para_aza",
+          "tool": "generate_routes_flash",
+          "route_id": "routes 4",
+          "step": 2
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+        "precursors": [
+          "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1",
+          "C[C@@H](c1ccncc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+        ],
+        "product_inchikey": "ASXDPZRKCCWFCW-IRLDBZIGSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "ASXDPZRKCCWFCW-UNMCSNQZSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "ASXDPZRKCCWFCW-UNMCSNQZSA-N"
+              }
+            ]
+          },
+          {
+            "template": "Boc_deprotection_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": false,
+            "same_connectivity_different_stereochemistry": []
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccncc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccncc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+          "exact_product_inchikey": "ASXDPZRKCCWFCW-IRLDBZIGSA-N"
+        }
+      ]
+    },
+    {
+      "sources": [
+        {
+          "id": "r1_hydroxymethyl_para_aza",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 2",
+          "step": 2
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+        "precursors": [
+          "Cc1noc(C)c1B(O)O",
+          "C[C@@H](c1ccncc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+        ],
+        "product_inchikey": "ASXDPZRKCCWFCW-IRLDBZIGSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "ASXDPZRKCCWFCW-UNMCSNQZSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "ASXDPZRKCCWFCW-UNMCSNQZSA-N"
+              }
+            ]
+          },
+          {
+            "template": "Boc_deprotection_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": false,
+            "same_connectivity_different_stereochemistry": []
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccncc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccncc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+          "exact_product_inchikey": "ASXDPZRKCCWFCW-IRLDBZIGSA-N"
+        }
+      ]
+    },
+    {
+      "sources": [
+        {
+          "id": "r1_hydroxymethyl_para_aza",
+          "tool": "generate_routes_explorer",
+          "route_id": "routes 3",
+          "step": 2
+        }
+      ],
+      "original_step": {
+        "product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+        "precursors": [
+          "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1",
+          "C[C@@H](c1ccncc1)n1c(CO)nc2cnc3cc(Cl)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+        ],
+        "product_inchikey": "ASXDPZRKCCWFCW-IRLDBZIGSA-N",
+        "templates_tested": [
+          {
+            "template": "Suzuki_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": true,
+            "same_connectivity_different_stereochemistry": [
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "ASXDPZRKCCWFCW-UNMCSNQZSA-N"
+              },
+              {
+                "product_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+                "inchikey": "ASXDPZRKCCWFCW-UNMCSNQZSA-N"
+              }
+            ]
+          },
+          {
+            "template": "Boc_deprotection_graph_transform",
+            "expected_product_graph_recovered": false,
+            "connectivity_recovered": false,
+            "same_connectivity_different_stereochemistry": []
+          }
+        ],
+        "expected_product_graph_recovered": false
+      },
+      "repair_proposals": [
+        {
+          "original_precursor": "C[C@@H](c1ccncc1)n1c(CO)nc2cnc3cc(Cl)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "proposed_corrected_precursor": "C[C@H](c1ccncc1)n1c(CO)nc2cnc3cc(Cl)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+          "atom_index": 1,
+          "original_CIP": "S",
+          "corrected_CIP": "R",
+          "forward_product": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccncc4)c3c2cc1OC[C@H]1CCN(C(=O)OC(C)(C)C)C1",
+          "exact_product_inchikey": "ASXDPZRKCCWFCW-IRLDBZIGSA-N"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Original model routes remain unchanged. These new graph-level proposals replace a remote precursor stereoisomer and regenerate the exact target stereochemical graph. Reaction conditions, yield and precursor preparation remain unverified."
+}

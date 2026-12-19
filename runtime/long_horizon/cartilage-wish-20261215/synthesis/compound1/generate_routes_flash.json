@@ -1,0 +1,22 @@
+{
+  "provider": "retrosynthesis",
+  "tool": "generate_routes_flash",
+  "arguments": {
+    "target": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "starting_material": null
+  },
+  "recorded_at": "2026-12-15T06:49:31.673311+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"routes 1\": \"`[\\\"'Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O.FC1(F)CCNCC1'\\\", \\\"'Cn1nc2cc(N3CCOc4cc(C(=O)O)ccc43)ccn2c1=O'->'COC(=O)c1ccc2c(c1)OCCN2c1ccn2c(=O)n(C)nc2c1'\\\"]`\",\n  \"routes 2\": \"`[\\\"'Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1.Cn1nc2cc(Br)ccn2c1=O'\\\", \\\"'Cn1nc2cc(Br)ccn2c1=O'->'CI.O=c1[nH]nc2cc(Br)ccn12'\\\"]`\",\n  \"routes 3\": \"`[\\\"'Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'Cn1nc2cc(Br)ccn2c1=O.O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1'\\\", \\\"'O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1'->'CC(C)(C)OC(=O)N1CCOc2cc(C(=O)N3CCC(F)(F)CC3)ccc21'\\\"]`\",\n  \"routes 4\": \"`[\\\"'Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O'->'Cn1nc2cc(Br)ccn2c1=O.O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1'\\\", \\\"'O=C(c1ccc2c(c1)OCCN2)N1CCC(F)(F)CC1'->'O=C(O)c1ccc2c(c1)OCCN2.FC1(F)CCNCC1'\\\"]`\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

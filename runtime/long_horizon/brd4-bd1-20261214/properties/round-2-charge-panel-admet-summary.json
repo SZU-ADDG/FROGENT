@@ -1,0 +1,20 @@
+[
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "inchikey": "FYMADBXFGICCSI-WBVHZDCISA-O",
+    "prediction": {
+      "AMES": 0.4680998921394348,
+      "CYP2D6_Veith": 0.2135375328361988,
+      "CYP3A4_Veith": 0.511326453089714,
+      "DILI": 0.422532719373703,
+      "PAMPA_NCATS": 0.7112366914749145,
+      "Pgp_Broccatelli": 0.6062538504600525,
+      "hERG": 0.9116122603416443,
+      "Caco2_Wang": -5.696824974161894,
+      "Clearance_Hepatocyte_AZ": -15.492283013035244,
+      "Clearance_Microsome_AZ": 19.66803968041438,
+      "PPBR_AZ": 76.08270808304948,
+      "Solubility_AqSolDB": -1.3922863851830145
+    }
+  }
+]

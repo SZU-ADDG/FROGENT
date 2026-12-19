@@ -1,0 +1,13 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 135300446,
+        "MolecularFormula": "C24H22N4O2",
+        "SMILES": "CN1C=CC2=C(C1=O)C=CC(=C2)C3=CN=C4C=CC(=CC4=N3)C(=O)N5CCCCC5",
+        "ConnectivitySMILES": "CN1C=CC2=C(C1=O)C=CC(=C2)C3=CN=C4C=CC(=CC4=N3)C(=O)N5CCCCC5",
+        "InChIKey": "URHPFANOQLIROT-UHFFFAOYSA-N"
+      }
+    ]
+  }
+}

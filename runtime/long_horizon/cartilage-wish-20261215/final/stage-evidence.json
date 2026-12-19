@@ -1,0 +1,134 @@
+[
+  {
+    "stage": "01",
+    "name": "愿望转为治疗目标与验收终点",
+    "artifact": "protocol.json",
+    "outcome": "将愿望限定为成人 OA、停药后承重基质与减少给药偏好。"
+  },
+  {
+    "stage": "02",
+    "name": "疾病、病程与适用患者定义",
+    "artifact": "protocol.json",
+    "outcome": "限定残留软骨患者；分别评价疼痛、功能、滑膜与骨。"
+  },
+  {
+    "stage": "03",
+    "name": "机制假设与候选靶点发现",
+    "artifact": "targets/open-targets-ranked.json",
+    "outcome": "6171 个疾病关联用于发现候选；保留提供方顺序。"
+  },
+  {
+    "stage": "04",
+    "name": "人类遗传与因果方向核查",
+    "artifact": "reviews/target-evidence.json",
+    "outcome": "独立核查人类遗传与成年期干预方向。"
+  },
+  {
+    "stage": "05",
+    "name": "人类软骨转录组独立分析",
+    "artifact": "transcriptomics/GSE114007-analysis.json",
+    "outcome": "18 正常与20 OA，校正年龄、性别、平台并做敏感性分析。"
+  },
+  {
+    "stage": "06",
+    "name": "细胞与组织定位及混杂检查",
+    "artifact": "transcriptomics/GSE104782-localization.json",
+    "outcome": "结合33对供者内比较与1464个接受细胞；不支持稳健HPGD过表达结论。"
+  },
+  {
+    "stage": "07",
+    "name": "跨证据靶点比较与优先级决定",
+    "artifact": "decisions/target-modality-decision.json",
+    "outcome": "六靶点排序；HPGD机制实验与FGF18临床结构比较方案。"
+  },
+  {
+    "stage": "08",
+    "name": "反向干预、失败机制与临床反证",
+    "artifact": "reviews/translation-evidence.json",
+    "outcome": "保留相反干预、临床阴性及运输证据范围。"
+  },
+  {
+    "stage": "09",
+    "name": "干预方式与给药约束选择",
+    "artifact": "exposure/model-and-numerical-checks.json",
+    "outcome": "先测游离深层暴露；局部短脉冲与重复暴露比较。"
+  },
+  {
+    "stage": "10",
+    "name": "靶点标准化与生化作用机制",
+    "artifact": "targets/standardized-hypotheses.json",
+    "outcome": "六个reviewed人蛋白身份与HPGD NAD依赖机制。"
+  },
+  {
+    "stage": "11",
+    "name": "结构、辅因子与口袋核查",
+    "artifact": "structures/9PFL/binding.json",
+    "outcome": "9PFL/9PFM、原生配体、NAD、CCD电荷及坐标核查。"
+  },
+  {
+    "stage": "12",
+    "name": "已知活性、弱活性与化学身份核查",
+    "artifact": "references/reference-activities.json",
+    "outcome": "786条活动记录中精确匹配16条，保留10种assay上下文。"
+  },
+  {
+    "stage": "13",
+    "name": "对接与作用机制判别器校准",
+    "artifact": "calibration/redocking.json",
+    "outcome": "两结构各三种子原生配体首位RMSD均低于2Å；打分不作活性判别器。"
+  },
+  {
+    "stage": "14",
+    "name": "第一轮候选假设生成",
+    "artifact": "candidates/round1-panel.json",
+    "outcome": "六个明确第一轮设计形式，保持已知结合母核。"
+  },
+  {
+    "stage": "15",
+    "name": "第一轮构象、相互作用与性质验证",
+    "artifact": "interactions/round1-summary.json",
+    "outcome": "36次第一轮对接、性质与14份PLIP结果交叉验证。"
+  },
+  {
+    "stage": "16",
+    "name": "反证驱动的候选淘汰与修改",
+    "artifact": "decisions/round1-review.json",
+    "outcome": "由性质反证、构象差异和具体质子化身份决定修改。"
+  },
+  {
+    "stage": "17",
+    "name": "第二轮候选假设生成与筛选",
+    "artifact": "candidates/round2-panel.json",
+    "outcome": "六个第二轮形式；排除不合理酰胺氮质子化。"
+  },
+  {
+    "stage": "18",
+    "name": "独立种子、结构与化学身份复核",
+    "artifact": "decisions/final-recommendations.json",
+    "outcome": "30次新种子、更高搜索强度复核；逐姿态图、手性、接触核查。"
+  },
+  {
+    "stage": "19",
+    "name": "软骨暴露、滞留与给药方案评估",
+    "artifact": "exposure/scenario-results.csv",
+    "outcome": "72项等总剂量扩散/清除敏感性情景，含守恒与网格收敛检查。"
+  },
+  {
+    "stage": "20",
+    "name": "合成可行性与具体前体核查",
+    "artifact": "synthesis/explicit-precursor-repairs.json",
+    "outcome": "45条提案、114步次、48种独立变换；修正两处具体前体图并正向复算。"
+  },
+  {
+    "stage": "21",
+    "name": "最终优先级与可证伪实验方案",
+    "artifact": "final/falsification-experiments.md",
+    "outcome": "先用已知工具化合物检验机制；新设计按实验信息价值排序。"
+  },
+  {
+    "stage": "22",
+    "name": "执行结束、资源统计与完整交付",
+    "artifact": "final/resource-statistics.json",
+    "outcome": "全部科研结束后按事件边界统计，分开嵌套调用及未测资源。"
+  }
+]

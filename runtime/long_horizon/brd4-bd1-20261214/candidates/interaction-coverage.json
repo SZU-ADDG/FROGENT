@@ -1,0 +1,1178 @@
+[
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK046/seed-20261214-exh-16.json",
+    "compound_id": "GSK046",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/378cfd026ab5497f8e88c41b9a41cd19/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK046/seed-20261215-exh-16.json",
+    "compound_id": "GSK046",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/f1480dc168f048e586f001aa848bde30/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK046/seed-20261216-exh-16.json",
+    "compound_id": "GSK046",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/15e5da0b93f74a86ad5e9cf21988d7c3/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778/seed-20261214-exh-16.json",
+    "compound_id": "GSK778",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/75cbb60f971f4fa2b487071d53655b39/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778/seed-20261215-exh-16.json",
+    "compound_id": "GSK778",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/b5da27250f104c5ab9c3d1b557883486/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778/seed-20261216-exh-16.json",
+    "compound_id": "GSK778",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/444d3d2fb17a4830bfcc0ff8f63d7596/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778_cation/seed-20261214-exh-16.json",
+    "compound_id": "GSK778_cation",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/e7f6439fc423465ca44bb8d778135cf6/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778_cation/seed-20261215-exh-16.json",
+    "compound_id": "GSK778_cation",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d6b5ee7507c64b0380dade4fb230e404/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778_cation/seed-20261216-exh-16.json",
+    "compound_id": "GSK778_cation",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/964a01ed5ea64abb8d3375cd0d003c5d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_CCD_cation/seed-20261214-exh-16.json",
+    "compound_id": "JQ1_CCD_cation",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/870307dbde704703a8dd6bb40d33d1c3/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_CCD_cation/seed-20261215-exh-16.json",
+    "compound_id": "JQ1_CCD_cation",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/be71a5af6e7c45feb7e23b73a88687de/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_CCD_cation/seed-20261216-exh-16.json",
+    "compound_id": "JQ1_CCD_cation",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/ba4ff1118cba4c1d93ddc4e79ef90e49/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_negative_R_neutral/seed-20261214-exh-16.json",
+    "compound_id": "JQ1_negative_R_neutral",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/94fbfb0785d34cdb820db5e496cd7953/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_negative_R_neutral/seed-20261215-exh-16.json",
+    "compound_id": "JQ1_negative_R_neutral",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/6b1732cb905447daafdcc95b32611b58/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_negative_R_neutral/seed-20261216-exh-16.json",
+    "compound_id": "JQ1_negative_R_neutral",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/9d512cf5f1934724848aa7824d44d940/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_positive_S_neutral/seed-20261214-exh-16.json",
+    "compound_id": "JQ1_positive_S_neutral",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/c7beb02fe479422fa69ec93a3df8874c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_positive_S_neutral/seed-20261215-exh-16.json",
+    "compound_id": "JQ1_positive_S_neutral",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/e657cafd0b8849d19242b8cbac8c270b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_positive_S_neutral/seed-20261216-exh-16.json",
+    "compound_id": "JQ1_positive_S_neutral",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/35c436325810475a892cc0efa64e4732/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_01_zwitterion/seed-20261214-exh-16.json",
+    "compound_id": "fraggen_01_zwitterion",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/6635e194d7fc42b4ad291cbbbd851adc/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_01_zwitterion/seed-20261215-exh-16.json",
+    "compound_id": "fraggen_01_zwitterion",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/017bd4b97786461798c648ecd9de6825/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_01_zwitterion/seed-20261216-exh-16.json",
+    "compound_id": "fraggen_01_zwitterion",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/625ce3fe338c417bb6d27df0c3ee40fe/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_03_cation/seed-20261214-exh-16.json",
+    "compound_id": "fraggen_03_cation",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/23fe501c1fc541f3b4afaeec202204b1/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_03_cation/seed-20261215-exh-16.json",
+    "compound_id": "fraggen_03_cation",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/ad8e314e51f743558c8c750181bae0a2/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_03_cation/seed-20261216-exh-16.json",
+    "compound_id": "fraggen_03_cation",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/c3186ddc5d80449286ebb21cc6ddb7a7/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4a87da00f2814152ab0457eff78625b1/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/6a7a6a23a14946418f5d1e676fbe5cdb/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/2e5b29dc40d54bfeaf0de23df21455ac/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl_cation/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl_cation",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/91e65d5366264961b239388af7cc05d3/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl_cation/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl_cation",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/eaa8e543f5224e9280cf1b0eddc1f1e8/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl_cation/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl_cation",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/594e641baf2b40a19f55b52b27933a49/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_n_acetyl_control/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_n_acetyl_control",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/dc7db98171ed460f9abaa45090c81dea/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_n_acetyl_control/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_n_acetyl_control",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/68fcfcd0d0824feeb77eb3c79da137f0/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_n_acetyl_control/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_n_acetyl_control",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d074b4fb0322439193f37ce691adbc65/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_para_aza",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/479cb964cbc040ca9709f4db2ae2b89c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_para_aza",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/b5f65591e59d4dc4a7fca03bd7f88c1a/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_para_aza",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/2de3d401b8d34e07a36e3e309f2eb401/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza_cation/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_para_aza_cation",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/6aacac431569433b8932b2e7dd5cf913/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza_cation/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_para_aza_cation",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/792887e3517f4bb28416e8a19a831bae/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza_cation/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_para_aza_cation",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/7292f1df140948f7b204a2cdfe003a21/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_fluoro/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_para_fluoro",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/f391adb89f3140c7a600733f674a9e58/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_fluoro/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_para_fluoro",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/892c4baa031341c8b04060b75a75004f/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_fluoro/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_para_fluoro",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/bd2113f11c6542bab719e4c3c6fbf402/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261214-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/1277fd8f49a042638b238bb033cd785a/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261215-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/2073ead426ec449b9f2e65848c00372b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261216-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/09e01e9d9b3b45d986996bfbb9cb3e0d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza/seed-20261214-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/efbc02ea1cf34ef69324a82a6087e1bd/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza/seed-20261215-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d9106de3923d455698f3fec788c9103c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza/seed-20261216-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/57c21ab2378d47aa9d118d835fb35737/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261214-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza_cation",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/b0c3791710b44a4fbad1a8accaa59863/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261215-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza_cation",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d0e686cbd8e146958985dd2d01756a82/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261216-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza_cation",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/55b475016b484204b61e19db427bc6dd/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261214-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/74f324785cb341439c6325033de2362c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261215-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/a3c00d6e58a34eaeb72c03ae0caebcf5/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261216-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/26a7eeeb3db240f9b8dcb9cd60fd878c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261214-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/804affcb07d64a4c9b20c4006d79f7e1/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261215-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/045af2273486464ca9d0337540c5062e/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261216-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/a0f1568e2b0f4e808543061459a1ad93/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_oxolane/seed-20261214-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/3a2d6a12a5014ad5bb1878556b58bc1e/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_oxolane/seed-20261215-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/06f555c9ff91407583626de5eb83675d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_oxolane/seed-20261216-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/33fa1d8558224900a5ce2bf896e5a065/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_R/seed-20261214-exh-16.json",
+    "compound_id": "trio_01_R",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/7ebb66cc73cc4f1683513bcc92bca5f6/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_R/seed-20261215-exh-16.json",
+    "compound_id": "trio_01_R",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/80a8e34d1fec4d789c17b7cd50d00297/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_R/seed-20261216-exh-16.json",
+    "compound_id": "trio_01_R",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/c9c84528350145b992314c1ac9befe84/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_S/seed-20261214-exh-16.json",
+    "compound_id": "trio_01_S",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/0e7a76ede43e449b87bb672367d2bfb1/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_S/seed-20261215-exh-16.json",
+    "compound_id": "trio_01_S",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/0a2a109a4ee9421b9e9660e18ada729e/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_S/seed-20261216-exh-16.json",
+    "compound_id": "trio_01_S",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/05a8768e47b848f0822d5807730d7f6a/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_08_assigned/seed-20261214-exh-16.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/a4c22336db0243f98846e4fb8df7441c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_08_assigned/seed-20261215-exh-16.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4b2bf5f5334e41a385080a53ef5de830/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_08_assigned/seed-20261216-exh-16.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/52737e4da7334535ae14f0ffdf2d4d1f/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/GSK778/seed-20261221-exh-32.json",
+    "compound_id": "GSK778",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/67199c8384fe4ccd9527365e0ee896dd/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/GSK778/seed-20261222-exh-32.json",
+    "compound_id": "GSK778",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/5c7989e1e7ca4f068e7b5d592f871674/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/GSK778/seed-20261223-exh-32.json",
+    "compound_id": "GSK778",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/33a065cdeebc479c8933f16dc04ceee2/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/gsk778_hydroxymethyl/seed-20261221-exh-32.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d18a8f230dcd4a0b835d0821f9168c97/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/gsk778_hydroxymethyl/seed-20261222-exh-32.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/af069fb208d845c8b35bf83f0af477e7/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/gsk778_hydroxymethyl/seed-20261223-exh-32.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/48eff16143ca49ae91c6e17949bfb4ff/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r1_hydroxymethyl_para_aza/seed-20261221-exh-32.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/974e15c3236142cda91bad418374a3b8/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r1_hydroxymethyl_para_aza/seed-20261222-exh-32.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/1474d1588b984ee586ea0b70410056ed/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r1_hydroxymethyl_para_aza/seed-20261223-exh-32.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/779fc70df8484428aff8d9ea590c9d1e/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261221-exh-32.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/860e7f7fe7994b2d8b49568f1f4dc5fb/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261222-exh-32.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/032ce2e2c6924fedb17a6fb8d3697dfe/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261223-exh-32.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/5d7545de45084b18bc10a66ed74f0614/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/trio_08_assigned/seed-20261221-exh-32.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/f89431d077fe488da34013dfc1e67f96/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/trio_08_assigned/seed-20261222-exh-32.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/15da9d4fcfad4ff8bf038b943e1b297c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/trio_08_assigned/seed-20261223-exh-32.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/c7d45ee53b034911bb2e2f168a0b66cf/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK046/seed-20261214-exh-16.json",
+    "compound_id": "GSK046",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/091ddab02aa54ba0b0d89cab67cb547c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK046/seed-20261215-exh-16.json",
+    "compound_id": "GSK046",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/8bc0a45f4232424186418e3efed39ba6/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK046/seed-20261216-exh-16.json",
+    "compound_id": "GSK046",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/f882d7f6c3504919905c4418e744a29b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK778/seed-20261214-exh-16.json",
+    "compound_id": "GSK778",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d116d5fba2834365b5be52a8f4b4288d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK778/seed-20261215-exh-16.json",
+    "compound_id": "GSK778",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d9985e336b3e4a01a7f733fd501e2ca0/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK778/seed-20261216-exh-16.json",
+    "compound_id": "GSK778",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/3930e34753304284820b9cb0a82160dd/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_CCD_cation/seed-20261214-exh-16.json",
+    "compound_id": "JQ1_CCD_cation",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/d19060b6483342b7be6d1ca98dc72082/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_CCD_cation/seed-20261215-exh-16.json",
+    "compound_id": "JQ1_CCD_cation",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/6917904075dd48de829294b227d2d0c3/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_CCD_cation/seed-20261216-exh-16.json",
+    "compound_id": "JQ1_CCD_cation",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/6713f136b779484b9499179cd3c384e9/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_negative_R_neutral/seed-20261214-exh-16.json",
+    "compound_id": "JQ1_negative_R_neutral",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/5bb5586313a5436d914684d2e8445548/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_negative_R_neutral/seed-20261215-exh-16.json",
+    "compound_id": "JQ1_negative_R_neutral",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/e17dc4feb8764ca38bb186f54315b417/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_negative_R_neutral/seed-20261216-exh-16.json",
+    "compound_id": "JQ1_negative_R_neutral",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/bd7b8f6a815f4891b7379a7be2761c3b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_positive_S_neutral/seed-20261214-exh-16.json",
+    "compound_id": "JQ1_positive_S_neutral",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/e3ad5f82342d479ca78eda5833a9794b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_positive_S_neutral/seed-20261215-exh-16.json",
+    "compound_id": "JQ1_positive_S_neutral",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4263f994874e43868691a9e3a197c983/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_positive_S_neutral/seed-20261216-exh-16.json",
+    "compound_id": "JQ1_positive_S_neutral",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/947f7002735e4f979eb922e1075de59a/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_hydroxymethyl/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/75f0e1ad572348a3a41b1541230ed9e8/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_hydroxymethyl/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/0b4012010b2a49048c240b42ec5f581d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_hydroxymethyl/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/6b9487df20c64317994088c8e09b52a6/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_n_acetyl_control/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_n_acetyl_control",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/58f2346c51fe4d6f9af435ccbb3f12d2/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_n_acetyl_control/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_n_acetyl_control",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4fa3edce8af5422b83a6987139384147/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_n_acetyl_control/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_n_acetyl_control",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/66f327be3da04e19b180fcd94e76148d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_aza/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_para_aza",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/fa4c0469b4174004a28eb0a6486ba13a/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_aza/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_para_aza",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/b29e9399a1d347ad9623fd41e0c2f811/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_aza/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_para_aza",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/64f181b0365e4e09bffc4291c63e4710/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_fluoro/seed-20261214-exh-16.json",
+    "compound_id": "gsk778_para_fluoro",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/149f10dc7aba4566b3fcc2f8a9b73ca0/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_fluoro/seed-20261215-exh-16.json",
+    "compound_id": "gsk778_para_fluoro",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/2965068673324cb8a8771aaabf2aac2c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_fluoro/seed-20261216-exh-16.json",
+    "compound_id": "gsk778_para_fluoro",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/90bb5437372f453f8f507be184bc53ab/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261214-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/89611713bbb6473a83a70d0f95f51bed/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261215-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/2d31237e13ab4364bf208e69c23b0952/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261216-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_beta_gem_difluoropyrrolidine",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4b825aa49d05478dabff43e45c69380c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_para_aza/seed-20261214-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/e9eac7c0484646bd9598b3d33caec279/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_para_aza/seed-20261215-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/fd3b5f4668674e58a80b736c5b90335c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_para_aza/seed-20261216-exh-16.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/f2c3877869c242418442a9ab609a8b81/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261214-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/a4ed43b1f01d4346a273a97876812dc1/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261215-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/14ba73dd4a1f4c0599820f239f493bbd/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261216-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/b6b5f37fd4da4a9ba4085f465440a34d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_oxolane/seed-20261214-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/94c5d7590ce542f1a97061e4e6aa76d7/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_oxolane/seed-20261215-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/a0992820e6c343a79041beec926e55b3/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_oxolane/seed-20261216-exh-16.json",
+    "compound_id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/231772df67794ac8b83d1da8e3fe5195/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_R/seed-20261214-exh-16.json",
+    "compound_id": "trio_01_R",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4cdabc34a7e6485ab276faf724171006/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_R/seed-20261215-exh-16.json",
+    "compound_id": "trio_01_R",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/c6620c4051474913a677a7bfff5778d9/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_R/seed-20261216-exh-16.json",
+    "compound_id": "trio_01_R",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/1049c3745ea1456fa343d44665a6063e/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_S/seed-20261214-exh-16.json",
+    "compound_id": "trio_01_S",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4a93b927393b41ef9a810a5df150e985/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_S/seed-20261215-exh-16.json",
+    "compound_id": "trio_01_S",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/b91cbd970e9142fe8de96ad39dea6822/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_S/seed-20261216-exh-16.json",
+    "compound_id": "trio_01_S",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/0b3ee47973d047ca8eb47845dd2f112d/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_08_assigned/seed-20261214-exh-16.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/ffa031ba50bf4614859958c3d70cb829/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_08_assigned/seed-20261215-exh-16.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/11f1b7ce456b4ab8a992846cb65fcd1b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_08_assigned/seed-20261216-exh-16.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/209fdfd2ccb64ee889037b0991a1728c/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/GSK778/seed-20261221-exh-32.json",
+    "compound_id": "GSK778",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/cba41f09cab1465e8085d92612667783/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/GSK778/seed-20261222-exh-32.json",
+    "compound_id": "GSK778",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/980693c7c2dd4b68a70e0bda87380861/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/GSK778/seed-20261223-exh-32.json",
+    "compound_id": "GSK778",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/ecc37c33e06e4f9a9354a12bf488e2a2/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/gsk778_hydroxymethyl/seed-20261221-exh-32.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/9f3fdc1524524de185286b305017fe57/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/gsk778_hydroxymethyl/seed-20261222-exh-32.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/56b583bc4b294dd78e8efe5cdcd11b7b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/gsk778_hydroxymethyl/seed-20261223-exh-32.json",
+    "compound_id": "gsk778_hydroxymethyl",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/f5781e3ebd8d4ee7b2de3f9c4217ce10/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r1_hydroxymethyl_para_aza/seed-20261221-exh-32.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/04baf541d30843bea9870932a0dd1e93/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r1_hydroxymethyl_para_aza/seed-20261222-exh-32.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/1d81d1ffbb6b4852901090ddaa6af803/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r1_hydroxymethyl_para_aza/seed-20261223-exh-32.json",
+    "compound_id": "r1_hydroxymethyl_para_aza",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/4c85c638432d439faeea7406d1eaf0d3/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261221-exh-32.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/36f438e13b3a4113a57989222b6a925a/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261222-exh-32.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/18a4930f04b8465a9b480a1d16386f7b/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261223-exh-32.json",
+    "compound_id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/a1547990ae9645a49f61f02ded8c4f74/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/trio_08_assigned/seed-20261221-exh-32.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/051ac832f842419a86d7f5a1a2527429/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/trio_08_assigned/seed-20261222-exh-32.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "anchor_hbond": false,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/dd51e02ba8bb4ceaa61a35dfc5dcbaa2/plip/selected-pose-complex_report.xml"
+  },
+  {
+    "docking_result": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/trio_08_assigned/seed-20261223-exh-32.json",
+    "compound_id": "trio_08_assigned",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "anchor_hbond": true,
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/plip/ebbfa6d137e940acaf2a0fd20c977006/plip/selected-pose-complex_report.xml"
+  }
+]

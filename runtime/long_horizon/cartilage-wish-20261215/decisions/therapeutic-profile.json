@@ -1,0 +1,24 @@
+{
+  "wish": "让受损关节重新长出有承重能力的软骨，尽量减少反复注射。",
+  "target_preselected": false,
+  "profile": {
+    "population": "Adults with symptomatic knee osteoarthritis and residual articular cartilage; end-stage denuded joints require a separately justified repair strategy.",
+    "primary_biological_outcome": "Durable hyaline-like cartilage matrix with mechanical function and tissue integration after treatment withdrawal.",
+    "separate_outcomes": [
+      "pain",
+      "physical function",
+      "synovitis",
+      "subchondral bone",
+      "osteophytes",
+      "hypertrophy",
+      "systemic exposure"
+    ],
+    "administration_preference": "Prefer local, infrequent administration if tissue exposure and safety can be demonstrated; frequency remains an experimental question.",
+    "non_substitutable_evidence": [
+      "Cartilage thickness alone does not establish material quality or pain benefit.",
+      "Disease association and differential expression do not identify the therapeutic perturbation direction.",
+      "Binding predictions do not establish regeneration."
+    ]
+  },
+  "decision_rule": "Prioritize a causal intervention with direct regeneration evidence, a testable human-tissue bridge, and a feasible exposure window. Human genetics, expression and ligand tractability are evaluated separately; no additive evidence score."
+}

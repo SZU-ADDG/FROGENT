@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-14T11:20:15.906788+00:00",
+  "seeds": [
+    20261221,
+    20261222,
+    20261223
+  ],
+  "exhaustiveness": 32,
+  "structures": [
+    "6SWQ",
+    "6SWO"
+  ],
+  "compounds": [
+    "r2_hydroxymethyl_cyclopropylethyl"
+  ],
+  "selection_reason": "The phenyl-to-cyclopropyl modification reduces molecular mass and calculated lipophilicity while retaining the primary-pocket core pose across three neutral and three charged searches. The pyrrolidine position varies in some runs and the hERG model signal remains high. Independent conformations and route checks determine its exploratory priority.",
+  "matched_controls": "Previously executed GSK778, hydroxymethyl and hydroxymethyl/para-aza confirmation panel uses the same structures, seeds and exhaustiveness.",
+  "stopped_direction": "Oxolane replacement has worse solubility prediction and no useful hERG-model improvement; no additional confirmation or route calls are allocated.",
+  "scope": "A final round-2 follow-up, with no third molecular refinement round. Binding, domain selectivity and safety require experiments."
+}

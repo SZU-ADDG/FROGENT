@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-12-14T15:24:14.476393+00:00",
+  "records": 11,
+  "proposed_designs": 5,
+  "exact_sdf_identity_roundtrips": 11,
+  "top1_plip_coverage": 147,
+  "coordinate_pose_identity_checks": {
+    "audited_poses": 1323,
+    "identity_or_stereo_failures": 0,
+    "covers_current_pose_count": true
+  },
+  "adapter_regressions": {
+    "observed_session_runs": 2,
+    "tests_per_run": 21,
+    "result": "passed",
+    "command": "python -m unittest tests.test_case_chemical_identity tests.test_docking_states tests.test_dynamic_plip",
+    "output_scope": "Observed in the main session before finalization; original CLI output is outside the scientific event recorder."
+  },
+  "owned_local_forwards": {
+    "ports": [
+      19002,
+      19003,
+      19004
+    ],
+    "status": "cancelled_and_no_listeners_verified",
+    "method": "ssh -O cancel with the three exact forwards; shared SSH multiplex master retained."
+  }
+}

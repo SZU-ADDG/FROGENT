@@ -1,0 +1,31 @@
+PRIMARY SOURCE NOTES — Modukuri et al., PNAS 2022
+
+Citation
+Ram K. Modukuri et al. “Discovery of potent BET bromodomain 1 stereoselective inhibitors using DNA-encoded chemical library selections.” PNAS. 2022;119(22):e2122506119. DOI: 10.1073/pnas.2122506119. PMID: 35622893. PMCID: PMC9295786.
+Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC9295786/
+PDF: https://pmc.ncbi.nlm.nih.gov/articles/PMC9295786/pdf/
+DOI: https://doi.org/10.1073/pnas.2122506119
+
+Text access
+PMC full-text HTML and the PNAS PDF opened. The abstract, literature comparison, selection design, AlphaScreen results, synthesis route, early SAR, and structural summary were available. Later page-range retrieval intermittently failed. The article states a CC BY 4.0 license. This file is an evidence note, not a full-text reproduction.
+
+Reference compounds discussed in the full-text introduction
+- GSK778: BRD4 BD1 IC50 41 nM and 143-fold preference over BRD4 BD2 by TR-FRET; Kd 19 nM and 131-fold preference by SPR.
+- GSK789: BROMOscan Kd values 16–20 nM across BET BD1 domains and 1,000–6,000-fold selectivity over BET BD2 domains. TAF1 BD2 Kd 50 nM and TAF1L BD2 Kd 398 nM. The PNAS authors cite the Watson et al. GSK789 paper for these prior-study results; the GSK789 ACS full text was not accessible in this task.
+
+Primary experimental design and results
+- The authors selected BRDT BD1 and BRDT BD2 in parallel from 50 DNA-encoded libraries containing over 4.5 billion compounds. Three selection rounds used 0.3 micromolar protein. JQ1 competition and no-target selection were included as controls.
+- CDD-787 (R): BRDT BD1 AlphaScreen IC50 2.1 nM and approximately 5,000-fold selectivity over BRDT BD2. CDD-786 (S): 96.6 nM and 65-fold. Racemic CDD-724: 5.7 nM and 2,246-fold. AlphaScreen used biotinylated JQ1 as the competitor ligand. JQ1 itself showed approximately twofold BRDT BD1 preference in this assay comparison.
+- CDD-956: AlphaScreen IC50 2.1 nM at BRDT BD1 and 4.4 nM at BRD4 BD1. BROMOscan/bromoKdELECT reported subnanomolar Kd on BET BD1 domains, greater than 5,000-fold BD1 preference for BRD3, BRD4, and BRDT, and 42-fold preference for BRD2.
+- The CDD series maintained cellular BD1 selectivity in NanoBRET assays. The authors also report activity in AML cell lines; those cell effects are not direct measures of BRD4 domain selectivity.
+
+Reported structure and SAR
+- A BRDT BD1–CDD-956 co-crystal was determined at 1.82 angstrom and showed BD1-specific contacts involving the alpha-Z and alpha-C helices.
+- The R CDD-787 was about 50-fold more potent at BRDT BD1 than the S CDD-786. Removing the 3,5-dimethyl groups from the R-series phenyl substituent gave CDD-956 and maintained/improved potency; the analogous edit reduced potency in the S isomer and racemate. CDD-956 had improved human liver microsome stability versus CDD-787.
+- The paper describes the S-series methyl-amide orientation as potentially creating steric conflict near Trp50, consistent with stereochemistry-dependent activity.
+- Reported synthesis: substituted piperidine propanoic acids underwent sequential HATU-mediated amide couplings; the route includes Boc deprotection, coupling to substituted 2-(2-oxo-1,2-dihydroquinolin-6-yl)acetic acids, Fmoc deprotection, and final coupling to substituted picolinic acids.
+
+Decision relevance and contrary evidence
+- Strongly stereochemistry-dependent potency means analogue prioritization should track absolute stereochemistry and conformational fit; racemate potency can mask a much weaker enantiomer.
+- CDD-956's selectivity is not uniform across BET paralogs: BRD2 BD1-over-BD2 selectivity is 42-fold, while the corresponding reported ratios for BRD3, BRD4, and BRDT exceed 5,000-fold.
+- The article supports BD1 as a useful design direction in some cancer settings while also discussing potent BD2-selective compounds and disease-context differences. Domain selectivity does not establish universal biological superiority.

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.8,
+    "core_rmsd_angstrom": 0.8381140810319521,
+    "pyrrolidine_n_displacement_angstrom": 1.0699801983330148
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.854,
+    "core_rmsd_angstrom": 1.9358484637775046,
+    "pyrrolidine_n_displacement_angstrom": 2.634922082783397
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.532,
+    "core_rmsd_angstrom": 0.8625824144312989,
+    "pyrrolidine_n_displacement_angstrom": 1.0886602860901273
+  }
+]

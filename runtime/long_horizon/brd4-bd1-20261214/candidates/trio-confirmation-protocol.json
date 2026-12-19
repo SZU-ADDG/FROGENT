@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-14T15:00:19.154001+00:00",
+  "structures": [
+    "6SWQ",
+    "6SWO"
+  ],
+  "seeds": [
+    20261221,
+    20261222,
+    20261223
+  ],
+  "exhaustiveness": 32,
+  "selection_reason": "The new scaffold retains the primary BD1 Asn anchor in 3/3 searches and lacks it in the initial BD2 top poses. Independent conformations can change its exploratory priority; poor predicted solubility already prevents a property-improvement claim.",
+  "geometry_scope": "Review exact chemical identity and pose interactions. The GSK778-specific 20-atom core is not applied to this unrelated scaffold.",
+  "matched_controls": "Existing GSK778 and GSK778-analogue confirmation runs use the same structures, seeds and exhaustiveness.",
+  "stopping_rule": "No further molecular refinement. Allocate route calls only if independent structural signals justify experimental follow-up; never infer potency or numerical selectivity from this panel."
+}

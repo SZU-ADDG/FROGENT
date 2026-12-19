@@ -1,0 +1,1717 @@
+{
+  "GSE114007": {
+    "sample_count": 38,
+    "series": {
+      "title": [
+        "Identification of transcription factors responsible for dysregulated networks in human osteoarthritis cartilage by global gene expression analysis"
+      ],
+      "geo_accession": [
+        "GSE114007"
+      ],
+      "status": [
+        "Public on May 04 2018"
+      ],
+      "submission_date": [
+        "May 03 2018"
+      ],
+      "last_update_date": [
+        "Mar 27 2019"
+      ],
+      "pubmed_id": [
+        "30081074"
+      ],
+      "summary": [
+        "Objective:Osteoarthritis (OA) is the most prevalent joint disease. As disease-modifying therapies are not available, novel therapeutic targets need to be discovered and prioritized for their importance in mediating the abnormal phenotype of cells in OA-affected joints. Here, we generated a genome-wide molecular profile of OA to elucidate regulatory mechanisms of OA pathogenesis and to identify possible therapeutic targets using integrative analysis of mRNA-sequencing data obtained from human knee cartilage.",
+        "Methods:RNA-sequencing (RNA-seq) was performed on 18 normal and 20 OA human knee cartilage tissues. RNA-seq datasets were analysed to identify genes, pathways and regulatory networks that were dysregulated in OA.",
+        "Results:RNA-seq data analysis revealed 1332 differentially expressed (DE) genes between OA and non-OA samples, including known and novel transcription factors (TFs). Pathway analysis identified 15 significantly perturbed pathways in OA with ECM-related, PI3K-Akt, HIF-1, FoxO and circadian rhythm pathways being the most significantly dysregulated. We selected differentially expressed TFs that are enriched for regulating DE genes in OA and prioritized these transcription factors by creating a cartilage-specific interaction subnetwork. This analysis revealed 8 TFs, including JUN, EGR1, JUND, FOSL2, MYC, KLF4, RELA, and FOS that both target large numbers of dysregulated genes in OA and are themselves suppressed in OA.",
+        "Conclusion:We identified a novel subnetwork of dysregulated TFs that represent new mediators of abnormal gene expression and promising therapeutic targets in OA."
+      ],
+      "overall_design": [
+        "RNA-sequencing (RNA-seq) was performed on 18 normal and 20 OA human knee cartilage tissues. RNA-seq datasets were analysed to identify genes, pathways and regulatory networks that were dysregulated in OA."
+      ],
+      "type": [
+        "Expression profiling by high throughput sequencing"
+      ],
+      "contributor": [
+        "Kathleen,M,Fisch",
+        "Ramya,,Gamini",
+        "Oscar,,Alvarez-Garcia",
+        "Ryuichiro,,Akagi",
+        "Masahiko,,Saito",
+        "Yuta,,Muramatsu",
+        "Takahisa,,Sasho",
+        "Andrew,I,Su",
+        "Martin,K,Lotz"
+      ],
+      "sample_id": [
+        "GSM3130531",
+        "GSM3130532",
+        "GSM3130533",
+        "GSM3130534",
+        "GSM3130535",
+        "GSM3130536",
+        "GSM3130537",
+        "GSM3130538",
+        "GSM3130539",
+        "GSM3130540",
+        "GSM3130541",
+        "GSM3130542",
+        "GSM3130543",
+        "GSM3130544",
+        "GSM3130545",
+        "GSM3130546",
+        "GSM3130547",
+        "GSM3130548",
+        "GSM3130549",
+        "GSM3130550",
+        "GSM3130551",
+        "GSM3130552",
+        "GSM3130553",
+        "GSM3130554",
+        "GSM3130555",
+        "GSM3130556",
+        "GSM3130557",
+        "GSM3130558",
+        "GSM3130559",
+        "GSM3130560",
+        "GSM3130561",
+        "GSM3130562",
+        "GSM3130563",
+        "GSM3130564",
+        "GSM3130565",
+        "GSM3130566",
+        "GSM3130567",
+        "GSM3130568"
+      ],
+      "contact_name": [
+        "Padma,,Natarajan"
+      ],
+      "contact_email": [
+        "ccbb@scripps.edu"
+      ],
+      "contact_department": [
+        "CCBB"
+      ],
+      "contact_institute": [
+        "The Scripps Research Institute"
+      ],
+      "contact_address": [
+        "10550 N.Torrey Pines Road"
+      ],
+      "contact_city": [
+        "La Jolla"
+      ],
+      "contact_state": [
+        "CA"
+      ],
+      "contact_zip/postal_code": [
+        "92037"
+      ],
+      "contact_country": [
+        "USA"
+      ],
+      "supplementary_file": [
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114007/suppl/GSE114007_OA_normalized.counts.txt.gz",
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114007/suppl/GSE114007_normal_normalized.counts.txt.gz",
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114007/suppl/GSE114007_raw_counts.xlsx"
+      ],
+      "platform_id": [
+        "GPL11154",
+        "GPL18573"
+      ],
+      "platform_taxid": [
+        "9606"
+      ],
+      "sample_taxid": [
+        "9606"
+      ],
+      "relation": [
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA454873",
+        "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP144491"
+      ]
+    },
+    "first_samples": [
+      {
+        "gsm": "GSM3130531",
+        "title": [
+          "Normal_Cart_2_2"
+        ],
+        "geo_accession": [
+          "GSM3130531"
+        ],
+        "status": [
+          "Public on May 04 2018"
+        ],
+        "submission_date": [
+          "May 03 2018"
+        ],
+        "last_update_date": [
+          "May 04 2018"
+        ],
+        "type": [
+          "SRA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "Knee articular cartilage"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "age: 35",
+          "Sex: F",
+          "oa grade: 1"
+        ],
+        "molecule_ch1": [
+          "total RNA"
+        ],
+        "extract_protocol_ch1": [
+          "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+          "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+        ],
+        "description": [
+          "normalized_counts.xlsx",
+          "raw_counts.xlsx"
+        ],
+        "data_processing": [
+          "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+          "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+          "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+          "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+          "Genome_build: hg19",
+          "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+        ],
+        "platform_id": [
+          "GPL11154"
+        ],
+        "contact_name": [
+          "Padma,,Natarajan"
+        ],
+        "contact_email": [
+          "ccbb@scripps.edu"
+        ],
+        "contact_department": [
+          "CCBB"
+        ],
+        "contact_institute": [
+          "The Scripps Research Institute"
+        ],
+        "contact_address": [
+          "10550 N.Torrey Pines Road"
+        ],
+        "contact_city": [
+          "La Jolla"
+        ],
+        "contact_state": [
+          "CA"
+        ],
+        "contact_zip/postal_code": [
+          "92037"
+        ],
+        "contact_country": [
+          "USA"
+        ],
+        "instrument_model": [
+          "Illumina HiSeq 2000"
+        ],
+        "library_selection": [
+          "cDNA"
+        ],
+        "library_source": [
+          "transcriptomic"
+        ],
+        "library_strategy": [
+          "RNA-Seq"
+        ],
+        "relation": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059613",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035718"
+        ],
+        "supplementary_file_1": [
+          "NONE"
+        ],
+        "series_id": [
+          "GSE114007"
+        ],
+        "data_row_count": [
+          "0"
+        ]
+      },
+      {
+        "gsm": "GSM3130532",
+        "title": [
+          "Normal_Cart_3_3"
+        ],
+        "geo_accession": [
+          "GSM3130532"
+        ],
+        "status": [
+          "Public on May 04 2018"
+        ],
+        "submission_date": [
+          "May 03 2018"
+        ],
+        "last_update_date": [
+          "May 04 2018"
+        ],
+        "type": [
+          "SRA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "Knee articular cartilage"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "age: 57",
+          "Sex: F",
+          "oa grade: 1"
+        ],
+        "molecule_ch1": [
+          "total RNA"
+        ],
+        "extract_protocol_ch1": [
+          "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+          "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+        ],
+        "description": [
+          "normalized_counts.xlsx",
+          "raw_counts.xlsx"
+        ],
+        "data_processing": [
+          "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+          "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+          "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+          "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+          "Genome_build: hg19",
+          "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+        ],
+        "platform_id": [
+          "GPL11154"
+        ],
+        "contact_name": [
+          "Padma,,Natarajan"
+        ],
+        "contact_email": [
+          "ccbb@scripps.edu"
+        ],
+        "contact_department": [
+          "CCBB"
+        ],
+        "contact_institute": [
+          "The Scripps Research Institute"
+        ],
+        "contact_address": [
+          "10550 N.Torrey Pines Road"
+        ],
+        "contact_city": [
+          "La Jolla"
+        ],
+        "contact_state": [
+          "CA"
+        ],
+        "contact_zip/postal_code": [
+          "92037"
+        ],
+        "contact_country": [
+          "USA"
+        ],
+        "instrument_model": [
+          "Illumina HiSeq 2000"
+        ],
+        "library_selection": [
+          "cDNA"
+        ],
+        "library_source": [
+          "transcriptomic"
+        ],
+        "library_strategy": [
+          "RNA-Seq"
+        ],
+        "relation": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059612",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035719"
+        ],
+        "supplementary_file_1": [
+          "NONE"
+        ],
+        "series_id": [
+          "GSE114007"
+        ],
+        "data_row_count": [
+          "0"
+        ]
+      },
+      {
+        "gsm": "GSM3130533",
+        "title": [
+          "Normal_Cart_4_4"
+        ],
+        "geo_accession": [
+          "GSM3130533"
+        ],
+        "status": [
+          "Public on May 04 2018"
+        ],
+        "submission_date": [
+          "May 03 2018"
+        ],
+        "last_update_date": [
+          "May 04 2018"
+        ],
+        "type": [
+          "SRA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "Knee articular cartilage"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "age: 26",
+          "Sex: M",
+          "oa grade: 1"
+        ],
+        "molecule_ch1": [
+          "total RNA"
+        ],
+        "extract_protocol_ch1": [
+          "Cartilage was stored at -20ºC in Allprotect Tissue Reagent  immediately after harvest until RNA extraction. For RNA isolation, a minimum of 150 mg of cartilage (dry weight) was pulverized and homogenized in Qiazol Lysis Reagentat a concentration of 25mg tissue sample per 700µl Qiazol. To remove proteins and cellular debris, a initial phenol-chloroform extraction was performed. Briefly, samples were mixed with 0.2 volumes of chloroform, incubated for 5 minutes in ice, and centrifuged a t 14000 rpm for 15 minutes at 4ºC. The aqueous phase was collected, mixed with 1 volume of Qiazol and incubated for 30 minutes in ice. Then, samples were mixed with 1 volume of 100% ethanol, loaded into a mRNeasy Mini kit column and digested on-column with DNAse following manufacturer instructions. RNA was eluted in 15µl of RNase-free water.",
+          "mRNA libraries were prepared using the Encore Complete RNA-Seq DR Multiplex System 1-8 and 9-16 (NuGen) with 16 unique indexed adapters."
+        ],
+        "description": [
+          "normalized_counts.xlsx",
+          "raw_counts.xlsx"
+        ],
+        "data_processing": [
+          "Raw data QC of the fastq files was performed with FastQC (v0.10.1). Raw data were aligned to the human genome (hg19) using the STAR aligner v(2.5.3a).",
+          "Aligned reads were quantified using HTSeq-count using UCSC RefSeq hg19 annotation (Release 57).",
+          "Raw counts were transformed into counts per million and normalized with TMM normalization.",
+          "Limma package (version 3.36.0) with its voom method,was used to assess differential expression and perform gene set testing.",
+          "Genome_build: hg19",
+          "Supplementary_files_format_and_content: Excel file: OabyControl_allgenes.xlsx (results from differential gene expression analyses)"
+        ],
+        "platform_id": [
+          "GPL11154"
+        ],
+        "contact_name": [
+          "Padma,,Natarajan"
+        ],
+        "contact_email": [
+          "ccbb@scripps.edu"
+        ],
+        "contact_department": [
+          "CCBB"
+        ],
+        "contact_institute": [
+          "The Scripps Research Institute"
+        ],
+        "contact_address": [
+          "10550 N.Torrey Pines Road"
+        ],
+        "contact_city": [
+          "La Jolla"
+        ],
+        "contact_state": [
+          "CA"
+        ],
+        "contact_zip/postal_code": [
+          "92037"
+        ],
+        "contact_country": [
+          "USA"
+        ],
+        "instrument_model": [
+          "Illumina HiSeq 2000"
+        ],
+        "library_selection": [
+          "cDNA"
+        ],
+        "library_source": [
+          "transcriptomic"
+        ],
+        "library_strategy": [
+          "RNA-Seq"
+        ],
+        "relation": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09059611",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4035720"
+        ],
+        "supplementary_file_1": [
+          "NONE"
+        ],
+        "series_id": [
+          "GSE114007"
+        ],
+        "data_row_count": [
+          "0"
+        ]
+      }
+    ],
+    "platforms": {
+      "GPL11154": {
+        "shape": [
+          0,
+          0
+        ],
+        "columns": [],
+        "first_rows": []
+      },
+      "GPL18573": {
+        "shape": [
+          0,
+          0
+        ],
+        "columns": [],
+        "first_rows": []
+      }
+    }
+  },
+  "GSE57218": {
+    "sample_count": 73,
+    "series": {
+      "title": [
+        "Gene expression profiles from joint-matched macroscopically intact and OA affected cartilage of patients undergoing joint replacement surgery due to end-stage OA"
+      ],
+      "geo_accession": [
+        "GSE57218"
+      ],
+      "status": [
+        "Public on Jul 28 2014"
+      ],
+      "submission_date": [
+        "Apr 30 2014"
+      ],
+      "last_update_date": [
+        "Aug 16 2018"
+      ],
+      "pubmed_id": [
+        "25054223",
+        "25261579"
+      ],
+      "summary": [
+        "Genome wide gene expression was determined in paired samples of OA affected and preserved cartilage of the same joint using microarray analysis for 33 patients of the RAAK-study. Among the 1717 genes that were significantly different expressed between OA affected and preserved cartilage we found significant enrichment for genes involved in skeletal development (e.g. TNFRSF11B and FRZB). Also several inflammatory genes such as CD55, PTGES and TNFAIP6, previously identified in within-joint analyses as well as in analyses comparing preserved cartilage from OA affected joints versus healthy cartilage were among the top genes. A notable new gene was NGF, highly up-regulated in OA cartilage."
+      ],
+      "overall_design": [
+        "To identify gene expression profiles associated with OA processes in articular cartilage and determine pathways responsive to the disease process gene expression profiles of paired preserved and OA affected cartilage samples of the same joint were determined."
+      ],
+      "type": [
+        "Expression profiling by array"
+      ],
+      "contributor": [
+        "Yolande,F,Ramos",
+        "Wouter,,den Hollander",
+        "Judith,V,Bovée",
+        "Nils,,Bomer",
+        "Ruud,,van der Breggen",
+        "Nico,,Lakenberg",
+        "J,C,Keurentjes",
+        "Jelle,J,Goeman",
+        "P,E,Slagboom",
+        "Rob,G,Nelissen",
+        "Steffan,D,Bos",
+        "Ingrid,,Meulenbelt"
+      ],
+      "sample_id": [
+        "GSM1380887",
+        "GSM1380888",
+        "GSM1380889",
+        "GSM1380890",
+        "GSM1380891",
+        "GSM1380892",
+        "GSM1380893",
+        "GSM1380894",
+        "GSM1380895",
+        "GSM1380896",
+        "GSM1380897",
+        "GSM1380898",
+        "GSM1380899",
+        "GSM1380900",
+        "GSM1380901",
+        "GSM1380902",
+        "GSM1380903",
+        "GSM1380904",
+        "GSM1380905",
+        "GSM1380906",
+        "GSM1380907",
+        "GSM1380908",
+        "GSM1380909",
+        "GSM1380910",
+        "GSM1380911",
+        "GSM1380912",
+        "GSM1380913",
+        "GSM1380914",
+        "GSM1380915",
+        "GSM1380916",
+        "GSM1380917",
+        "GSM1380918",
+        "GSM1380919",
+        "GSM1380920",
+        "GSM1380921",
+        "GSM1380922",
+        "GSM1380923",
+        "GSM1380924",
+        "GSM1380925",
+        "GSM1380926",
+        "GSM1380927",
+        "GSM1380928",
+        "GSM1380929",
+        "GSM1380930",
+        "GSM1380931",
+        "GSM1380932",
+        "GSM1380933",
+        "GSM1380934",
+        "GSM1380935",
+        "GSM1380936",
+        "GSM1380937",
+        "GSM1380938",
+        "GSM1380939",
+        "GSM1380940",
+        "GSM1380941",
+        "GSM1380942",
+        "GSM1380943",
+        "GSM1380944",
+        "GSM1380945",
+        "GSM1380946",
+        "GSM1380947",
+        "GSM1380948",
+        "GSM1380949",
+        "GSM1380950",
+        "GSM1380951",
+        "GSM1380952",
+        "GSM1380953",
+        "GSM1380954",
+        "GSM1380955",
+        "GSM1380956",
+        "GSM1380957",
+        "GSM1380958",
+        "GSM1380959"
+      ],
+      "contact_name": [
+        "Yolande,F. M.,Ramos"
+      ],
+      "contact_email": [
+        "y.f.m.ramos@lumc.nl"
+      ],
+      "contact_department": [
+        "Molecular Epidemiology"
+      ],
+      "contact_institute": [
+        "Leiden University Medical Center"
+      ],
+      "contact_address": [
+        "Einthovenweg 20"
+      ],
+      "contact_city": [
+        "Leiden"
+      ],
+      "contact_zip/postal_code": [
+        "2333 ZC"
+      ],
+      "contact_country": [
+        "Netherlands"
+      ],
+      "supplementary_file": [
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE57nnn/GSE57218/suppl/GSE57218_Non-normalized_data.txt.gz",
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE57nnn/GSE57218/suppl/GSE57218_RAW.tar"
+      ],
+      "platform_id": [
+        "GPL6947"
+      ],
+      "platform_taxid": [
+        "9606"
+      ],
+      "sample_taxid": [
+        "9606"
+      ],
+      "relation": [
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA246321"
+      ]
+    },
+    "first_samples": [
+      {
+        "gsm": "GSM1380887",
+        "title": [
+          "cartilage_RAAK_1_Healthy"
+        ],
+        "geo_accession": [
+          "GSM1380887"
+        ],
+        "status": [
+          "Public on Jul 28 2014"
+        ],
+        "submission_date": [
+          "May 06 2014"
+        ],
+        "last_update_date": [
+          "Jan 26 2015"
+        ],
+        "type": [
+          "RNA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "articular cartilage"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "Sex: Male",
+          "age (yrs): 16",
+          "tissue: cartilage",
+          "disease state: Healthy"
+        ],
+        "molecule_ch1": [
+          "total RNA"
+        ],
+        "extract_protocol_ch1": [
+          "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+        ],
+        "label_ch1": [
+          "biotin"
+        ],
+        "label_protocol_ch1": [
+          "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+        ],
+        "hyb_protocol": [
+          "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+        ],
+        "scan_protocol": [
+          "Slides were scanned with the Illumina Beadscanner 500GX"
+        ],
+        "description": [
+          "cartilage_mRNA"
+        ],
+        "data_processing": [
+          "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+        ],
+        "platform_id": [
+          "GPL6947"
+        ],
+        "contact_name": [
+          "Yolande,F. M.,Ramos"
+        ],
+        "contact_email": [
+          "y.f.m.ramos@lumc.nl"
+        ],
+        "contact_department": [
+          "Molecular Epidemiology"
+        ],
+        "contact_institute": [
+          "Leiden University Medical Center"
+        ],
+        "contact_address": [
+          "Einthovenweg 20"
+        ],
+        "contact_city": [
+          "Leiden"
+        ],
+        "contact_zip/postal_code": [
+          "2333 ZC"
+        ],
+        "contact_country": [
+          "Netherlands"
+        ],
+        "supplementary_file": [
+          "NONE"
+        ],
+        "relation": [
+          "Reanalyzed by: GSE65314"
+        ],
+        "series_id": [
+          "GSE57218"
+        ],
+        "data_row_count": [
+          "48777"
+        ]
+      },
+      {
+        "gsm": "GSM1380888",
+        "title": [
+          "cartilage_RAAK_2_Healthy"
+        ],
+        "geo_accession": [
+          "GSM1380888"
+        ],
+        "status": [
+          "Public on Jul 28 2014"
+        ],
+        "submission_date": [
+          "May 06 2014"
+        ],
+        "last_update_date": [
+          "Jan 26 2015"
+        ],
+        "type": [
+          "RNA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "articular cartilage"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "Sex: Female",
+          "age (yrs): 18",
+          "tissue: cartilage",
+          "disease state: Healthy"
+        ],
+        "molecule_ch1": [
+          "total RNA"
+        ],
+        "extract_protocol_ch1": [
+          "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+        ],
+        "label_ch1": [
+          "biotin"
+        ],
+        "label_protocol_ch1": [
+          "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+        ],
+        "hyb_protocol": [
+          "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+        ],
+        "scan_protocol": [
+          "Slides were scanned with the Illumina Beadscanner 500GX"
+        ],
+        "description": [
+          "cartilage_mRNA"
+        ],
+        "data_processing": [
+          "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+        ],
+        "platform_id": [
+          "GPL6947"
+        ],
+        "contact_name": [
+          "Yolande,F. M.,Ramos"
+        ],
+        "contact_email": [
+          "y.f.m.ramos@lumc.nl"
+        ],
+        "contact_department": [
+          "Molecular Epidemiology"
+        ],
+        "contact_institute": [
+          "Leiden University Medical Center"
+        ],
+        "contact_address": [
+          "Einthovenweg 20"
+        ],
+        "contact_city": [
+          "Leiden"
+        ],
+        "contact_zip/postal_code": [
+          "2333 ZC"
+        ],
+        "contact_country": [
+          "Netherlands"
+        ],
+        "supplementary_file": [
+          "NONE"
+        ],
+        "relation": [
+          "Reanalyzed by: GSE65314"
+        ],
+        "series_id": [
+          "GSE57218"
+        ],
+        "data_row_count": [
+          "48777"
+        ]
+      },
+      {
+        "gsm": "GSM1380889",
+        "title": [
+          "cartilage_RAAK_3_OA"
+        ],
+        "geo_accession": [
+          "GSM1380889"
+        ],
+        "status": [
+          "Public on Jul 28 2014"
+        ],
+        "submission_date": [
+          "May 06 2014"
+        ],
+        "last_update_date": [
+          "Jul 28 2014"
+        ],
+        "type": [
+          "RNA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "articular cartilage"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "Sex: Female",
+          "age (yrs): 78",
+          "tissue: cartilage",
+          "disease state: OA"
+        ],
+        "molecule_ch1": [
+          "total RNA"
+        ],
+        "extract_protocol_ch1": [
+          "RNA was extracted with TRIzol reagent, followed by clean-up and DNase I treatment with the QIAGEN RNeasy mini kit following the manufacturer's recommendations. Quality control was performed with the 2100 Bioanalyser (Agilent)."
+        ],
+        "label_ch1": [
+          "biotin"
+        ],
+        "label_protocol_ch1": [
+          "To perform cDNA synthesis, amplification, biotin labeling, and hybridization onto the microarrays the Ambion TotalPrep-96 RNA amplification kit was used according to the manufacturer's protocol."
+        ],
+        "hyb_protocol": [
+          "Standard Illumina hybridization protocol with Ambion TotalPrep-96 RNA amplification kit"
+        ],
+        "scan_protocol": [
+          "Slides were scanned with the Illumina Beadscanner 500GX"
+        ],
+        "description": [
+          "cartilage_mRNA"
+        ],
+        "data_processing": [
+          "Raw data were prepared with GenomeStudio Software (Gene Expression module v1.0), without normalization or background substraction and with imputation of missing data. Subsequently, quality control was performed in R statistical programming language using the lumi-package, and data were prepared for analysis by applying robust spline normalization (RSN) and variance-stabilizing transformation (vst)"
+        ],
+        "platform_id": [
+          "GPL6947"
+        ],
+        "contact_name": [
+          "Yolande,F. M.,Ramos"
+        ],
+        "contact_email": [
+          "y.f.m.ramos@lumc.nl"
+        ],
+        "contact_department": [
+          "Molecular Epidemiology"
+        ],
+        "contact_institute": [
+          "Leiden University Medical Center"
+        ],
+        "contact_address": [
+          "Einthovenweg 20"
+        ],
+        "contact_city": [
+          "Leiden"
+        ],
+        "contact_zip/postal_code": [
+          "2333 ZC"
+        ],
+        "contact_country": [
+          "Netherlands"
+        ],
+        "supplementary_file": [
+          "NONE"
+        ],
+        "series_id": [
+          "GSE57218"
+        ],
+        "data_row_count": [
+          "48777"
+        ]
+      }
+    ],
+    "platforms": {
+      "GPL6947": {
+        "shape": [
+          49576,
+          30
+        ],
+        "columns": [
+          "ID",
+          "nuID",
+          "Species",
+          "Source",
+          "Search_Key",
+          "Transcript",
+          "ILMN_Gene",
+          "Source_Reference_ID",
+          "RefSeq_ID",
+          "Unigene_ID",
+          "Entrez_Gene_ID",
+          "GI",
+          "Accession",
+          "Symbol",
+          "Protein_Product",
+          "Array_Address_Id",
+          "Probe_Type",
+          "Probe_Start",
+          "SEQUENCE",
+          "Chromosome",
+          "Probe_Chr_Orientation",
+          "Probe_Coordinates",
+          "Cytoband",
+          "Definition",
+          "Ontology_Component",
+          "Ontology_Process",
+          "Ontology_Function",
+          "Synonyms",
+          "Obsolete_Probe_Id",
+          "GB_ACC"
+        ],
+        "first_rows": [
+          {
+            "ID": "ILMN_1725881",
+            "nuID": "rp13_p1x6D80lNLk3c",
+            "Species": "Homo sapiens",
+            "Source": "RefSeq",
+            "Search_Key": "ILMN_44919",
+            "Transcript": "ILMN_44919",
+            "ILMN_Gene": "LOC23117",
+            "Source_Reference_ID": "XM_933824.1",
+            "RefSeq_ID": "XM_933824.1",
+            "Unigene_ID": "",
+            "Entrez_Gene_ID": 23117.0,
+            "GI": 89040007.0,
+            "Accession": "XM_933824.1",
+            "Symbol": "LOC23117",
+            "Protein_Product": "XP_938917.1",
+            "Array_Address_Id": 1710221.0,
+            "Probe_Type": "I",
+            "Probe_Start": 122.0,
+            "SEQUENCE": "GGCTCCTCTTTGGGCTCCTACTGGAATTTATCAGCCATCAGTGCATCTCT",
+            "Chromosome": "16",
+            "Probe_Chr_Orientation": "-",
+            "Probe_Coordinates": "21766363-21766363:21769901-21769949",
+            "Cytoband": "16p12.2a",
+            "Definition": "PREDICTED: Homo sapiens KIAA0220-like protein, transcript variant 11 (LOC23117), mRNA.",
+            "Ontology_Component": "",
+            "Ontology_Process": "",
+            "Ontology_Function": "",
+            "Synonyms": "",
+            "Obsolete_Probe_Id": "",
+            "GB_ACC": "XM_933824.1"
+          },
+          {
+            "ID": "ILMN_1910180",
+            "nuID": "NEX0oqCV8.er4HVfU4",
+            "Species": "Homo sapiens",
+            "Source": "Unigene",
+            "Search_Key": "ILMN_127219",
+            "Transcript": "ILMN_127219",
+            "ILMN_Gene": "HS.575038",
+            "Source_Reference_ID": "Hs.575038",
+            "RefSeq_ID": "",
+            "Unigene_ID": "Hs.575038",
+            "Entrez_Gene_ID": "",
+            "GI": 10437021.0,
+            "Accession": "AK024680",
+            "Symbol": "",
+            "Protein_Product": "",
+            "Array_Address_Id": 5900364.0,
+            "Probe_Type": "S",
+            "Probe_Start": 1409.0,
+            "SEQUENCE": "ACACCTTCAGGAGGGAAGCCCTTATTTCTGGGTTGAACTCCCCTTCCATG",
+            "Chromosome": "",
+            "Probe_Chr_Orientation": "",
+            "Probe_Coordinates": "",
+            "Cytoband": "",
+            "Definition": "Homo sapiens cDNA: FLJ21027 fis, clone CAE07110",
+            "Ontology_Component": "",
+            "Ontology_Process": "",
+            "Ontology_Function": "",
+            "Synonyms": "",
+            "Obsolete_Probe_Id": "",
+            "GB_ACC": "AK024680"
+          }
+        ]
+      }
+    }
+  },
+  "GSE104782": {
+    "sample_count": 34,
+    "series": {
+      "title": [
+        "Single-cell RNA-seq analysis reveals the progression of human osteoarthritis"
+      ],
+      "geo_accession": [
+        "GSE104782"
+      ],
+      "status": [
+        "Public on Jul 20 2018"
+      ],
+      "submission_date": [
+        "Oct 10 2017"
+      ],
+      "last_update_date": [
+        "Jul 25 2021"
+      ],
+      "pubmed_id": [
+        "30026257"
+      ],
+      "summary": [
+        "Understanding the molecular mechanisms underlying human cartilage degeneration and regeneration is helpful for improving therapeutic strategies for treating osteoarthritis (OA). Here, we report the molecular programmes and lineage progression patterns controlling human OA pathogenesis using single-cell RNA sequencing (scRNA-seq). We performed unbiased transcriptome-wide scRNA-seq analysis, computational analysis and histological assays on 1464 chondrocytes from 10 patients with OA undergoing knee arthroplasty surgery. We investigated the relationship between transcriptional programmes of the OA landscape and clinical outcome using severity index analysis and correspondence analysis. We identified seven molecularly defined populations of chondrocytes in human OA cartilage, including three novel phenotypes with distinct functions. We presented gene expression profiles and transcriptional networks among chondrocytes at different OA stages at single-cell resolution. We found a potential transition among proliferative chondrocytes, prehypertrophic chondrocytes and hypertrophic chondrocytes (HTCs) and defined a new subdivision within HTCs. We revealed novel markers for cartilage progenitor cells (CPCs) and demonstrated a relationship between CPCs and fibrocartilage chondrocytes using computational analysis. Notably, we derived predictive targets with respect to clinical outcomes and clarified the role of different cell types for the early diagnosis and treatment of OA."
+      ],
+      "overall_design": [
+        "34 Samples"
+      ],
+      "type": [
+        "Expression profiling by high throughput sequencing"
+      ],
+      "contributor": [
+        "Quanbo,,Ji",
+        "Yuxuan,,Zheng",
+        "Guoqiang,,Zhang",
+        "Yuqiong,,Hu",
+        "Xiaoying,,Fan",
+        "Yu,,Hou",
+        "Lu,,Wen",
+        "Li,,Li",
+        "Yameng,,Xu",
+        "Yan,,Wang",
+        "Fuchou,,Tang"
+      ],
+      "sample_id": [
+        "GSM2807808",
+        "GSM2807809",
+        "GSM2807810",
+        "GSM2807811",
+        "GSM2807812",
+        "GSM2807813",
+        "GSM2807814",
+        "GSM2807815",
+        "GSM2807816",
+        "GSM2807817",
+        "GSM2807818",
+        "GSM2807819",
+        "GSM2807820",
+        "GSM2807821",
+        "GSM2807822",
+        "GSM2807823",
+        "GSM2807824",
+        "GSM2807825",
+        "GSM2807826",
+        "GSM2807827",
+        "GSM2807828",
+        "GSM2807829",
+        "GSM2807830",
+        "GSM2807831",
+        "GSM2807832",
+        "GSM2807833",
+        "GSM2807834",
+        "GSM2807835",
+        "GSM2807836",
+        "GSM2807837",
+        "GSM2807838",
+        "GSM2807839",
+        "GSM2807840",
+        "GSM2807841"
+      ],
+      "contact_name": [
+        "Yuxuan,,Zheng"
+      ],
+      "contact_institute": [
+        "Fudan University"
+      ],
+      "contact_address": [
+        "825 Zhangheng Rd."
+      ],
+      "contact_city": [
+        "Shanghai"
+      ],
+      "contact_zip/postal_code": [
+        "201203"
+      ],
+      "contact_country": [
+        "China"
+      ],
+      "supplementary_file": [
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE104nnn/GSE104782/suppl/GSE104782_RAW.tar",
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE104nnn/GSE104782/suppl/GSE104782_Table_Cell_quality_information_and_clustering_information.xlsx",
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE104nnn/GSE104782/suppl/GSE104782_all_processed_data_barcode.txt.gz",
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE104nnn/GSE104782/suppl/GSE104782_allcells_UMI_count.txt.gz"
+      ],
+      "platform_id": [
+        "GPL20301"
+      ],
+      "platform_taxid": [
+        "9606"
+      ],
+      "sample_taxid": [
+        "9606"
+      ],
+      "relation": [
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA413810",
+        "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP119687"
+      ]
+    },
+    "first_samples": [
+      {
+        "gsm": "GSM2807808",
+        "title": [
+          "P9 single cell RNA-seq"
+        ],
+        "geo_accession": [
+          "GSM2807808"
+        ],
+        "status": [
+          "Public on Jul 20 2018"
+        ],
+        "submission_date": [
+          "Oct 10 2017"
+        ],
+        "last_update_date": [
+          "May 15 2019"
+        ],
+        "type": [
+          "SRA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "Articular cartilage cells"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "tissue: Articular cartilage",
+          "cell type: Chondrocyte"
+        ],
+        "molecule_ch1": [
+          "polyA RNA"
+        ],
+        "extract_protocol_ch1": [
+          "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+        ],
+        "data_processing": [
+          "Illumina CASAVA version 1.8 were used to the basecalling.",
+          "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+          "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+          "Genome_build: hg19",
+          "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+        ],
+        "platform_id": [
+          "GPL20301"
+        ],
+        "contact_name": [
+          "Yuxuan,,Zheng"
+        ],
+        "contact_institute": [
+          "Fudan University"
+        ],
+        "contact_address": [
+          "825 Zhangheng Rd."
+        ],
+        "contact_city": [
+          "Shanghai"
+        ],
+        "contact_zip/postal_code": [
+          "201203"
+        ],
+        "contact_country": [
+          "China"
+        ],
+        "instrument_model": [
+          "Illumina HiSeq 4000"
+        ],
+        "library_selection": [
+          "cDNA"
+        ],
+        "library_source": [
+          "transcriptomic"
+        ],
+        "library_strategy": [
+          "RNA-Seq"
+        ],
+        "relation": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767684",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266885"
+        ],
+        "supplementary_file_1": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807808/suppl/GSM2807808_P9_TPM.txt.gz"
+        ],
+        "series_id": [
+          "GSE104782"
+        ],
+        "data_row_count": [
+          "0"
+        ]
+      },
+      {
+        "gsm": "GSM2807809",
+        "title": [
+          "P10 single cell RNA-seq"
+        ],
+        "geo_accession": [
+          "GSM2807809"
+        ],
+        "status": [
+          "Public on Jul 20 2018"
+        ],
+        "submission_date": [
+          "Oct 10 2017"
+        ],
+        "last_update_date": [
+          "May 15 2019"
+        ],
+        "type": [
+          "SRA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "Articular cartilage cells"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "tissue: Articular cartilage",
+          "cell type: Chondrocyte"
+        ],
+        "molecule_ch1": [
+          "polyA RNA"
+        ],
+        "extract_protocol_ch1": [
+          "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+        ],
+        "data_processing": [
+          "Illumina CASAVA version 1.8 were used to the basecalling.",
+          "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+          "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+          "Genome_build: hg19",
+          "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+        ],
+        "platform_id": [
+          "GPL20301"
+        ],
+        "contact_name": [
+          "Yuxuan,,Zheng"
+        ],
+        "contact_institute": [
+          "Fudan University"
+        ],
+        "contact_address": [
+          "825 Zhangheng Rd."
+        ],
+        "contact_city": [
+          "Shanghai"
+        ],
+        "contact_zip/postal_code": [
+          "201203"
+        ],
+        "contact_country": [
+          "China"
+        ],
+        "instrument_model": [
+          "Illumina HiSeq 4000"
+        ],
+        "library_selection": [
+          "cDNA"
+        ],
+        "library_source": [
+          "transcriptomic"
+        ],
+        "library_strategy": [
+          "RNA-Seq"
+        ],
+        "relation": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767683",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266886"
+        ],
+        "supplementary_file_1": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807809/suppl/GSM2807809_P10_TPM.txt.gz"
+        ],
+        "series_id": [
+          "GSE104782"
+        ],
+        "data_row_count": [
+          "0"
+        ]
+      },
+      {
+        "gsm": "GSM2807810",
+        "title": [
+          "P11 single cell RNA-seq"
+        ],
+        "geo_accession": [
+          "GSM2807810"
+        ],
+        "status": [
+          "Public on Jul 20 2018"
+        ],
+        "submission_date": [
+          "Oct 10 2017"
+        ],
+        "last_update_date": [
+          "May 15 2019"
+        ],
+        "type": [
+          "SRA"
+        ],
+        "channel_count": [
+          "1"
+        ],
+        "source_name_ch1": [
+          "Articular cartilage cells"
+        ],
+        "organism_ch1": [
+          "Homo sapiens"
+        ],
+        "taxid_ch1": [
+          "9606"
+        ],
+        "characteristics_ch1": [
+          "tissue: Articular cartilage",
+          "cell type: Chondrocyte"
+        ],
+        "molecule_ch1": [
+          "polyA RNA"
+        ],
+        "extract_protocol_ch1": [
+          "For RNA-seq data, we constructed the sequencing libraries using NEBNext Ultra DNA Library Prep Kit for Illumina (NEB #7370L)."
+        ],
+        "data_processing": [
+          "Illumina CASAVA version 1.8 were used to the basecalling.",
+          "Sequencing adapters, low quality sequences and amplification primers were trimmed from the raw sequencing reads.",
+          "For RNA-seq data, trimmed clean reads were aligned to human reference genome (hg19) using TopHat (v 2.0.12) -pass mapping steps.",
+          "Genome_build: hg19",
+          "Supplementary_files_format_and_content: TPM.txt files include the TPM values of RefSeq genes"
+        ],
+        "platform_id": [
+          "GPL20301"
+        ],
+        "contact_name": [
+          "Yuxuan,,Zheng"
+        ],
+        "contact_institute": [
+          "Fudan University"
+        ],
+        "contact_address": [
+          "825 Zhangheng Rd."
+        ],
+        "contact_city": [
+          "Shanghai"
+        ],
+        "contact_zip/postal_code": [
+          "201203"
+        ],
+        "contact_country": [
+          "China"
+        ],
+        "instrument_model": [
+          "Illumina HiSeq 4000"
+        ],
+        "library_selection": [
+          "cDNA"
+        ],
+        "library_source": [
+          "transcriptomic"
+        ],
+        "library_strategy": [
+          "RNA-Seq"
+        ],
+        "relation": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN07767682",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX3266887"
+        ],
+        "supplementary_file_1": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2807nnn/GSM2807810/suppl/GSM2807810_P11_TPM.txt.gz"
+        ],
+        "series_id": [
+          "GSE104782"
+        ],
+        "data_row_count": [
+          "0"
+        ]
+      }
+    ],
+    "platforms": {
+      "GPL20301": {
+        "shape": [
+          0,
+          0
+        ],
+        "columns": [],
+        "first_rows": []
+      }
+    }
+  },
+  "GSE114007_workbook": {
+    "sheets": [
+      "Normal",
+      "OA"
+    ],
+    "head": [
+      {
+        "symbol": "A1BG",
+        "Normal_Cart_10_8": 3,
+        "Normal_Cart_2_2": 3,
+        "Normal_Cart_3_3": 2,
+        "Normal_Cart_4_4": 2,
+        "Normal_Cart_5_5": 4,
+        "Normal_Cart_6_6": 2,
+        "Normal_Cart_7_3": 2,
+        "Normal_Cart_9_7": 1,
+        "normal_01": 8,
+        "normal_02": 0,
+        "normal_03": 3,
+        "normal_04": 21,
+        "normal_05": 5,
+        "normal_06": 1,
+        "normal_07": 9,
+        "normal_08": 4,
+        "normal_09": 0,
+        "normal_10": 4
+      },
+      {
+        "symbol": "A1BG-AS1",
+        "Normal_Cart_10_8": 1,
+        "Normal_Cart_2_2": 3,
+        "Normal_Cart_3_3": 0,
+        "Normal_Cart_4_4": 1,
+        "Normal_Cart_5_5": 0,
+        "Normal_Cart_6_6": 2,
+        "Normal_Cart_7_3": 2,
+        "Normal_Cart_9_7": 0,
+        "normal_01": 0,
+        "normal_02": 3,
+        "normal_03": 1,
+        "normal_04": 8,
+        "normal_05": 2,
+        "normal_06": 3,
+        "normal_07": 2,
+        "normal_08": 0,
+        "normal_09": 1,
+        "normal_10": 1
+      },
+      {
+        "symbol": "A1CF",
+        "Normal_Cart_10_8": 6,
+        "Normal_Cart_2_2": 1,
+        "Normal_Cart_3_3": 0,
+        "Normal_Cart_4_4": 24,
+        "Normal_Cart_5_5": 5,
+        "Normal_Cart_6_6": 16,
+        "Normal_Cart_7_3": 5,
+        "Normal_Cart_9_7": 6,
+        "normal_01": 8,
+        "normal_02": 2,
+        "normal_03": 1,
+        "normal_04": 9,
+        "normal_05": 15,
+        "normal_06": 3,
+        "normal_07": 2,
+        "normal_08": 29,
+        "normal_09": 4,
+        "normal_10": 4
+      },
+      {
+        "symbol": "A2M",
+        "Normal_Cart_10_8": 1780,
+        "Normal_Cart_2_2": 1193,
+        "Normal_Cart_3_3": 1073,
+        "Normal_Cart_4_4": 8464,
+        "Normal_Cart_5_5": 764,
+        "Normal_Cart_6_6": 480,
+        "Normal_Cart_7_3": 1457,
+        "Normal_Cart_9_7": 2752,
+        "normal_01": 2275,
+        "normal_02": 681,
+        "normal_03": 3384,
+        "normal_04": 1913,
+        "normal_05": 1280,
+        "normal_06": 1887,
+        "normal_07": 3707,
+        "normal_08": 4667,
+        "normal_09": 3098,
+        "normal_10": 1540
+      }
+    ]
+  },
+  "single_cell_quality": {
+    "sheets": [
+      "Sheet1"
+    ],
+    "head": [
+      {
+        "Cell": "OA1_S0.1",
+        "Raw reads": 416545,
+        "Clean reads": 414813,
+        "Aligned reads": 43110,
+        "Mapping rate": 0.104,
+        "Gene number": 828,
+        "Transcript number": 2387,
+        "Cluster": ""
+      },
+      {
+        "Cell": "OA1_S0.2",
+        "Raw reads": 287187,
+        "Clean reads": 285999,
+        "Aligned reads": 46148,
+        "Mapping rate": 0.161,
+        "Gene number": 1054,
+        "Transcript number": 2184,
+        "Cluster": ""
+      },
+      {
+        "Cell": "OA1_S0.3",
+        "Raw reads": 520087,
+        "Clean reads": 510316,
+        "Aligned reads": 25563,
+        "Mapping rate": 0.05,
+        "Gene number": 1069,
+        "Transcript number": 2366,
+        "Cluster": ""
+      },
+      {
+        "Cell": "OA1_S0.4",
+        "Raw reads": 202424,
+        "Clean reads": 199854,
+        "Aligned reads": 22507,
+        "Mapping rate": 0.113,
+        "Gene number": 510,
+        "Transcript number": 1380,
+        "Cluster": ""
+      },
+      {
+        "Cell": "OA1_S0.5",
+        "Raw reads": 199683,
+        "Clean reads": 198470,
+        "Aligned reads": 13615,
+        "Mapping rate": 0.069,
+        "Gene number": 460,
+        "Transcript number": 774,
+        "Cluster": ""
+      },
+      {
+        "Cell": "OA1_S0.6",
+        "Raw reads": 106750,
+        "Clean reads": 105811,
+        "Aligned reads": 4823,
+        "Mapping rate": 0.046,
+        "Gene number": 341,
+        "Transcript number": 517,
+        "Cluster": ""
+      },
+      {
+        "Cell": "OA1_S0.7",
+        "Raw reads": 324222,
+        "Clean reads": 319952,
+        "Aligned reads": 15854,
+        "Mapping rate": 0.05,
+        "Gene number": 755,
+        "Transcript number": 1479,
+        "Cluster": ""
+      },
+      {
+        "Cell": "OA1_S0.8",
+        "Raw reads": 211146,
+        "Clean reads": 209143,
+        "Aligned reads": 21027,
+        "Mapping rate": 0.101,
+        "Gene number": 664,
+        "Transcript number": 1048,
+        "Cluster": ""
+      }
+    ]
+  },
+  "single_cell_counts": {
+    "columns": [
+      "gene",
+      "OA1_S0.1",
+      "OA1_S0.2",
+      "OA1_S0.3",
+      "OA1_S0.4",
+      "OA1_S0.5",
+      "OA1_S0.6",
+      "OA1_S0.7",
+      "OA1_S0.8",
+      "OA1_S0.9",
+      "OA1_S0.10",
+      "OA1_S0.11",
+      "OA1_S0.12",
+      "OA1_S0.13",
+      "OA1_S0.14",
+      "OA1_S0.15",
+      "OA1_S0.16",
+      "OA1_S0.17",
+      "OA1_S0.18",
+      "OA1_S0.19"
+    ],
+    "ncolumns": 1601,
+    "first_values": [
+      {
+        "gene": "A1BG",
+        "OA1_S0.1": 0,
+        "OA1_S0.2": 0,
+        "OA1_S0.3": 0,
+        "OA1_S0.4": 0,
+        "OA1_S0.5": 0,
+        "OA1_S0.6": 0,
+        "OA1_S0.7": 0
+      },
+      {
+        "gene": "A1BG-AS1",
+        "OA1_S0.1": 0,
+        "OA1_S0.2": 0,
+        "OA1_S0.3": 0,
+        "OA1_S0.4": 0,
+        "OA1_S0.5": 0,
+        "OA1_S0.6": 0,
+        "OA1_S0.7": 0
+      },
+      {
+        "gene": "A1CF",
+        "OA1_S0.1": 0,
+        "OA1_S0.2": 0,
+        "OA1_S0.3": 0,
+        "OA1_S0.4": 0,
+        "OA1_S0.5": 0,
+        "OA1_S0.6": 0,
+        "OA1_S0.7": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "recorded_at": "2026-12-14T15:24:14.475823+00:00",
+  "stages": [
+    {
+      "id": "01",
+      "name": "Define the biological objective and decision criteria",
+      "status": "completed",
+      "decision": "hybrid 任务：在保留 BRD4 BD1 结合的前提下提出性质优化与域反筛方案。",
+      "evidence": [
+        "protocol.json"
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Retrieve primary studies and contrary evidence",
+      "status": "completed",
+      "decision": "检索原始研究、参考化合物、结构机制及相反证据。",
+      "evidence": [
+        "literature/follow-up.json",
+        "independent/literature-review.json"
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Read complete accessible primary studies and extract evidence",
+      "status": "completed_qualified",
+      "decision": "阅读可获得的原始主文；原始合成补充文件未取得，相关条件保持未核实。",
+      "evidence": [
+        "literature/gilan-2020-source.json",
+        "literature/filippakopoulos-2010-source.json",
+        "literature/gilan-2020-supplement-source.json"
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Verify protein, domain, structure, and reference-ligand identities",
+      "status": "completed",
+      "decision": "核实四个晶体结构、蛋白域、链映射、配体连接及手性。",
+      "evidence": [
+        "structures/6SWN/binding.json",
+        "structures/6SWP/binding.json",
+        "structures/6SWQ/binding.json",
+        "structures/6SWO/binding.json"
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Bind exact pockets and compare BD1 and BD2 environments",
+      "status": "completed_qualified",
+      "decision": "确定原配体中心口袋并比较局部残基和水环境；当前对接使用干燥受体。",
+      "evidence": [
+        "structures/pocket-environments.json"
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Verify positive, cross-domain, and pan-BET reference compounds",
+      "status": "completed",
+      "decision": "核实 GSK778/GSK046 和 JQ1 的精确形式；补充中性 JQ1 S/R 配对对照。",
+      "evidence": [
+        "references/JQ1-PubChem-response.json",
+        "references/JQ1-neutral-panel.json"
+      ]
+    },
+    {
+      "id": "07",
+      "name": "Prepare receptors and ligand microstates",
+      "status": "completed_qualified",
+      "decision": "准备受体和显式分子形式；枚举微状态后进行化学筛选，未估计实际状态布居。",
+      "evidence": [
+        "microstates/curation-policy.json",
+        "candidates/charge-panel.json"
+      ]
+    },
+    {
+      "id": "08",
+      "name": "Calibrate redocking and domain-selectivity discrimination",
+      "status": "completed_rejected_inference",
+      "decision": "GSK778 原生重对接通过，GSK046 最高评分姿态与域区分失败；撤销从分数推断亲和力或数值选择性的用途。",
+      "evidence": [
+        "calibration/redocking.json",
+        "calibration/interaction-selection.json",
+        "calibration/JQ1-control-decision.json"
+      ]
+    },
+    {
+      "id": "09",
+      "name": "Generate and prioritize medicinal-chemistry hypotheses",
+      "status": "completed",
+      "decision": "提出四个单点修改，并记录保留原始骨架与手性的设计依据。",
+      "evidence": [
+        "independent/design-hypotheses.json",
+        "candidates/characterization.json"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Execute pocket-conditioned molecular generation",
+      "status": "completed",
+      "decision": "FragGen 返回五个结构；独立外部任务完成十个搜索，轨迹与 4485 条后端调用记录互相核对。",
+      "evidence": [
+        "candidates/fraggen-raw.json",
+        "trio/latest.json",
+        "trio/trajectory-audit.json"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Check candidate identities, structural alerts, and chemical diversity",
+      "status": "completed",
+      "decision": "核查全部新结构、未指定手性、警报及种子复用；1323 个独立复算姿态的精确结构和三维手性检查通过。",
+      "evidence": [
+        "trio/intake.json",
+        "trio/selection-decision.json",
+        "candidates/pose-chemical-identity-audit.json"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Evaluate candidates with matched multi-seed docking",
+      "status": "completed_qualified",
+      "decision": "执行相同条件的三随机种子候选对接；结构信号受参考校准结论约束。",
+      "evidence": [
+        "candidates/round-0-screen.json",
+        "candidates/refinement-screen.json",
+        "candidates/trio-validation-results.json"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Counter-screen BD2 and analyze bound-pose interactions",
+      "status": "completed_qualified",
+      "decision": "完成全部 147 个最高排名姿态及三个替代姿态的 PLIP 检查；BD2 结构属于 BRD2。",
+      "evidence": [
+        "candidates/interaction-coverage.json",
+        "candidates/charge-screen.json"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Evaluate physicochemical liabilities and available property evidence",
+      "status": "completed_rejected_invalid_outputs",
+      "decision": "24 种分子形式产生 288 项性质输出；排除 16 项负清除率和一项超过 100% 的 PPBR。",
+      "evidence": [
+        "properties/endpoint-metadata.json",
+        "properties/admet-range-audit.json"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Refine selected candidates using observed failure modes",
+      "status": "completed",
+      "decision": "完成两轮结构修改与筛选；停止性质假设未获支持的方向，保留环丙基方案为探索候选。",
+      "evidence": [
+        "candidates/refinement-decision.json",
+        "candidates/round-2-decision.json"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Confirm finalist robustness with independent seeds and structures",
+      "status": "completed_qualified",
+      "decision": "使用独立随机种子、两个额外受体构象和更高 exhaustiveness 检查最终候选；保留跨构象失败信息。",
+      "evidence": [
+        "candidates/confirmation-results.json",
+        "candidates/round-2-confirmation-results.json",
+        "candidates/trio-confirmation-results.json"
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Assess synthetic routes and independent scientific validity",
+      "status": "completed_qualified",
+      "decision": "检查 78 条路线提案和 215 个步骤；修正九种手性前体错误及一处新骨架母核错误，均恢复精确目标图。",
+      "evidence": [
+        "synthesis/reaction-replays-final.json",
+        "synthesis/precursor-stereo-repairs-r2-inclusive.json",
+        "synthesis/trio-scaffold-route-audit.json",
+        "independent/synthesis-review.json"
+      ]
+    },
+    {
+      "id": "18",
+      "name": "Deliver the experimental shortlist and reconcile execution resources",
+      "status": "completed",
+      "decision": "交付五个设计优先级、六个匹配参考或对照、明确实验判据及分层资源记录。",
+      "evidence": [
+        "final/shortlist.csv",
+        "final/shortlist.sdf",
+        "final/experimental-plan.json",
+        "final/resources.json",
+        "final/tool-trace.csv",
+        "final/artifact-manifest.json"
+      ]
+    }
+  ],
+  "status_interpretation": "All eighteen stages reached a decision. Qualified or rejected-inference statuses preserve failed scientific gates; they do not mean all methods passed validation."
+}

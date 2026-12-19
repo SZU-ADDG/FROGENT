@@ -1,0 +1,140 @@
+[
+  {
+    "id": "r1_Nethyl",
+    "smiles": "CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "ORCSWLPVFZYBCD-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Small solvent-facing extension tests available space with modest lipophilicity cost.",
+    "properties": {
+      "molecular_weight": 443.45400000000024,
+      "clogp": 2.9177000000000017,
+      "tpsa": 72.08000000000001,
+      "hbd": 0,
+      "hba": 5,
+      "rotatable_bonds": 3,
+      "formal_charge": 0,
+      "heavy_atoms": 32,
+      "fraction_csp3": 0.4090909090909091,
+      "sa_score": 2.9732014718972053,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r1_Nhydroxyethyl",
+    "smiles": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+    "inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Expose a terminal alcohol at the solvent-facing triazolone; preserve amide anchor and rigid core; test aqueous delivery against cell entry.",
+    "properties": {
+      "molecular_weight": 459.45300000000026,
+      "clogp": 1.8901,
+      "tpsa": 92.31000000000002,
+      "hbd": 1,
+      "hba": 6,
+      "rotatable_bonds": 4,
+      "formal_charge": 0,
+      "heavy_atoms": 33,
+      "fraction_csp3": 0.4090909090909091,
+      "sa_score": 3.0204313890969736,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r1_Nmethoxyethyl",
+    "smiles": "COCCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "KVKJPHDVEUKHQP-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Matched ether avoids an H-bond donor while adding a solvent-facing acceptor; test permeability versus aqueous compatibility.",
+    "properties": {
+      "molecular_weight": 473.4800000000003,
+      "clogp": 2.544200000000001,
+      "tpsa": 81.31000000000002,
+      "hbd": 0,
+      "hba": 6,
+      "rotatable_bonds": 5,
+      "formal_charge": 0,
+      "heavy_atoms": 34,
+      "fraction_csp3": 0.43478260869565216,
+      "sa_score": 3.0066732415110433,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r1_Ndifluoroethyl",
+    "smiles": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CC(F)F)nc2c1)N1CCC(F)(F)CC1",
+    "inchikey": "VAOWGPHHPKFETE-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Probe a more metabolically resistant solvent substituent; fluorination benefit and solubility remain experimental.",
+    "properties": {
+      "molecular_weight": 479.4340000000002,
+      "clogp": 3.1629000000000023,
+      "tpsa": 72.08000000000001,
+      "hbd": 0,
+      "hba": 5,
+      "rotatable_bonds": 4,
+      "formal_charge": 0,
+      "heavy_atoms": 34,
+      "fraction_csp3": 0.4090909090909091,
+      "sa_score": 3.1510676308845547,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r1_Ndimethylaminoethyl",
+    "smiles": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Ionizable side chain tests solubility and cartilage matrix partition; cellular entry, synovial binding and prolonged exposure can reverse its priority.",
+    "properties": {
+      "molecular_weight": 486.5230000000003,
+      "clogp": 2.4594000000000005,
+      "tpsa": 75.32000000000001,
+      "hbd": 0,
+      "hba": 6,
+      "rotatable_bonds": 5,
+      "formal_charge": 0,
+      "heavy_atoms": 35,
+      "fraction_csp3": 0.4583333333333333,
+      "sa_score": 3.051986790062056,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r1_NH",
+    "smiles": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)[nH]nc2c1)N1CCC(F)(F)CC1",
+    "inchikey": "GHMFDWYOSBESAT-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Remove solvent N-methyl to reduce hydrophobicity and test donor/tautomer sensitivity without changing the buried anchor.",
+    "properties": {
+      "molecular_weight": 415.40000000000015,
+      "clogp": 2.4244000000000003,
+      "tpsa": 82.94,
+      "hbd": 1,
+      "hba": 5,
+      "rotatable_bonds": 2,
+      "formal_charge": 0,
+      "heavy_atoms": 30,
+      "fraction_csp3": 0.35,
+      "sa_score": 2.9892117787131447,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  }
+]

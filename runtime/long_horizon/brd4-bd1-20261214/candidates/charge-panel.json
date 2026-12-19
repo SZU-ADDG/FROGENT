@@ -1,0 +1,330 @@
+[
+  {
+    "id": "GSK778_cation",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccccc1",
+    "inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-O",
+    "source": "pH 6.8-7.8 enumerated secondary-amine protonation sensitivity; no population estimate",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccccc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccccc1",
+      "molecular_weight": 512.6340000000004,
+      "exact_mass": 512.26561636809,
+      "clogp": 4.574140000000003,
+      "tpsa": 91.81,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 6,
+      "rotatable_bonds": 8,
+      "fraction_csp3": 0.36666666666666664,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.32741050353937945,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.8024691358024691,
+    "formal_charge": 1,
+    "heavy_atoms": 38,
+    "synthetic_accessibility_score": 4.258881340554607,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "GSK778",
+    "state_record": {
+      "state_id": "microstate-fb9d68d6e88b1058",
+      "protomer_id": "protomer-fb9d68d6e88b1058",
+      "canonical_isomeric_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccccc1",
+      "inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-O",
+      "formal_charge": 1,
+      "parent_connectivity_key": "38:COCC1NC2CNC3CC(C4C(C)NOC4C)C(OC[C@H]4CCNC4)CC3C2N1[C@H](C)C1CCCCC1",
+      "ph_min": 6.8,
+      "ph_max": 7.8,
+      "precision": 1.0,
+      "protomer_tool": "dimorphite-dl",
+      "protomer_version": "2.0.2",
+      "tautomer_tool": "rdkit-tautomer-enumerator",
+      "tautomer_version": "2026.03.3",
+      "source_inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-N",
+      "source_artifact": {
+        "id": "769971a0c4ea4dd58708d42df3dd83a6-protomers",
+        "name": "dimorphite-output.json",
+        "media_type": "application/json",
+        "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/microstate-runs/769971a0c4ea4dd58708d42df3dd83a6/dimorphite-output.json"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "id": "gsk778_hydroxymethyl_cation",
+    "smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+    "inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-O",
+    "source": "pH 6.8-7.8 enumerated secondary-amine protonation sensitivity; no population estimate",
+    "properties": {
+      "input_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+      "canonical_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+      "molecular_weight": 498.60700000000037,
+      "exact_mass": 498.24996630409,
+      "clogp": 3.920040000000001,
+      "tpsa": 102.81,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 6,
+      "rotatable_bonds": 7,
+      "fraction_csp3": 0.3448275862068966,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.3526370761231032,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        18,
+        "R"
+      ],
+      [
+        32,
+        "S"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.686046511627907,
+    "formal_charge": 1,
+    "heavy_atoms": 37,
+    "synthetic_accessibility_score": 4.273747438214283,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "gsk778_hydroxymethyl",
+    "state_record": {
+      "state_id": "microstate-0abcf63f2f4576ac",
+      "protomer_id": "protomer-0abcf63f2f4576ac",
+      "canonical_isomeric_smiles": "Cc1noc(C)c1-c1cc2ncc3nc(CO)n([C@H](C)c4ccccc4)c3c2cc1OC[C@H]1CC[NH2+]C1",
+      "inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-O",
+      "formal_charge": 1,
+      "parent_connectivity_key": "37:CC1NOC(C)C1C1CC2NCC3NC(CO)N([C@H](C)C4CCCCC4)C3C2CC1OC[C@H]1CCNC1",
+      "ph_min": 6.8,
+      "ph_max": 7.8,
+      "precision": 1.0,
+      "protomer_tool": "dimorphite-dl",
+      "protomer_version": "2.0.2",
+      "tautomer_tool": "rdkit-tautomer-enumerator",
+      "tautomer_version": "2026.03.3",
+      "source_inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-N",
+      "source_artifact": {
+        "id": "f7fb10b3b2af465c9df47f55bbc1b235-protomers",
+        "name": "dimorphite-output.json",
+        "media_type": "application/json",
+        "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/microstate-runs/f7fb10b3b2af465c9df47f55bbc1b235/dimorphite-output.json"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "id": "gsk778_para_aza_cation",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccncc1",
+    "inchikey": "LOTJGXVFNLATBA-QUCCMNQESA-O",
+    "source": "pH 6.8-7.8 enumerated secondary-amine protonation sensitivity; no population estimate",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccncc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccncc1",
+      "molecular_weight": 513.6220000000004,
+      "exact_mass": 513.2608653360901,
+      "clogp": 3.969140000000002,
+      "tpsa": 104.7,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 8,
+      "fraction_csp3": 0.3793103448275862,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.334750404121939,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.7093023255813954,
+    "formal_charge": 1,
+    "heavy_atoms": 38,
+    "synthetic_accessibility_score": 4.393975746149014,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "gsk778_para_aza",
+    "state_record": {
+      "state_id": "microstate-ea1c0a882bf7febb",
+      "protomer_id": "protomer-ea1c0a882bf7febb",
+      "canonical_isomeric_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccncc1",
+      "inchikey": "LOTJGXVFNLATBA-QUCCMNQESA-O",
+      "formal_charge": 1,
+      "parent_connectivity_key": "38:COCC1NC2CNC3CC(C4C(C)NOC4C)C(OC[C@H]4CCNC4)CC3C2N1[C@H](C)C1CCNCC1",
+      "ph_min": 6.8,
+      "ph_max": 7.8,
+      "precision": 1.0,
+      "protomer_tool": "dimorphite-dl",
+      "protomer_version": "2.0.2",
+      "tautomer_tool": "rdkit-tautomer-enumerator",
+      "tautomer_version": "2026.03.3",
+      "source_inchikey": "LOTJGXVFNLATBA-QUCCMNQESA-N",
+      "source_artifact": {
+        "id": "4c690ffc9a544d3eb4cb353de395bf3b-protomers",
+        "name": "dimorphite-output.json",
+        "media_type": "application/json",
+        "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/microstate-runs/4c690ffc9a544d3eb4cb353de395bf3b/dimorphite-output.json"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "id": "fraggen_01_zwitterion",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1",
+    "inchikey": "ODSPDZVYECJYSA-QUCCMNQESA-N",
+    "source": "pH 6.8-7.8 enumerated secondary-amine protonation sensitivity; no population estimate",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1",
+      "molecular_weight": 555.6350000000004,
+      "exact_mass": 555.248169156,
+      "clogp": 2.937640000000001,
+      "tpsa": 131.94,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 8,
+      "rotatable_bonds": 9,
+      "fraction_csp3": 0.3548387096774194,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.2936984931296827,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.6813186813186813,
+    "formal_charge": 0,
+    "heavy_atoms": 41,
+    "synthetic_accessibility_score": 4.558197332713824,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "fraggen_01",
+    "state_record": {
+      "state_id": "microstate-77d9f77cfd181442",
+      "protomer_id": "protomer-77d9f77cfd181442",
+      "canonical_isomeric_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(=O)[O-])cc1",
+      "inchikey": "ODSPDZVYECJYSA-QUCCMNQESA-N",
+      "formal_charge": 0,
+      "parent_connectivity_key": "41:COCC1NC2CNC3CC(C4C(C)NOC4C)C(OC[C@H]4CCNC4)CC3C2N1[C@H](C)C1CCC(C(O)O)CC1",
+      "ph_min": 6.8,
+      "ph_max": 7.8,
+      "precision": 1.0,
+      "protomer_tool": "dimorphite-dl",
+      "protomer_version": "2.0.2",
+      "tautomer_tool": "rdkit-tautomer-enumerator",
+      "tautomer_version": "2026.03.3",
+      "source_inchikey": "ODSPDZVYECJYSA-QUCCMNQESA-M",
+      "source_artifact": {
+        "id": "d14e65e1a43949f882f1ab53ce783496-protomers",
+        "name": "dimorphite-output.json",
+        "media_type": "application/json",
+        "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/microstate-runs/d14e65e1a43949f882f1ab53ce783496/dimorphite-output.json"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "id": "fraggen_03_cation",
+    "smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1",
+    "inchikey": "YHJWQPAORPAHMK-QUCCMNQESA-O",
+    "source": "pH 6.8-7.8 enumerated secondary-amine protonation sensitivity; no population estimate",
+    "properties": {
+      "input_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1",
+      "canonical_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1",
+      "molecular_weight": 555.6590000000004,
+      "exact_mass": 555.27143002009,
+      "clogp": 3.673040000000001,
+      "tpsa": 134.9,
+      "hydrogen_bond_donors": 2,
+      "hydrogen_bond_acceptors": 7,
+      "rotatable_bonds": 9,
+      "fraction_csp3": 0.3548387096774194,
+      "aromatic_rings": 5,
+      "aliphatic_rings": 1,
+      "qed": 0.28330988088492853,
+      "lipinski_violations": [
+        "molecular_weight>500"
+      ],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        21,
+        "S"
+      ],
+      [
+        30,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.6703296703296703,
+    "formal_charge": 1,
+    "heavy_atoms": 41,
+    "synthetic_accessibility_score": 4.332587865258203,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "fraggen_03",
+    "state_record": {
+      "state_id": "microstate-8d7b414feabdb3ba",
+      "protomer_id": "protomer-8d7b414feabdb3ba",
+      "canonical_isomeric_smiles": "COCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC[NH2+]C4)cc3c2n1[C@H](C)c1ccc(C(N)=O)cc1",
+      "inchikey": "YHJWQPAORPAHMK-QUCCMNQESA-O",
+      "formal_charge": 1,
+      "parent_connectivity_key": "41:COCC1NC2CNC3CC(C4C(C)NOC4C)C(OC[C@H]4CCNC4)CC3C2N1[C@H](C)C1CCC(C(N)O)CC1",
+      "ph_min": 6.8,
+      "ph_max": 7.8,
+      "precision": 1.0,
+      "protomer_tool": "dimorphite-dl",
+      "protomer_version": "2.0.2",
+      "tautomer_tool": "rdkit-tautomer-enumerator",
+      "tautomer_version": "2026.03.3",
+      "source_inchikey": "YHJWQPAORPAHMK-QUCCMNQESA-N",
+      "source_artifact": {
+        "id": "03a196277f2c4a85b0aa8d5edc340241-protomers",
+        "name": "dimorphite-output.json",
+        "media_type": "application/json",
+        "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/microstate-runs/03a196277f2c4a85b0aa8d5edc340241/dimorphite-output.json"
+      },
+      "warnings": []
+    }
+  }
+]

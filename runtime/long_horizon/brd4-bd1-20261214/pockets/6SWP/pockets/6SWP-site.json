@@ -1,0 +1,1 @@
+{"center":[45.623,16.987,9.621],"chain":"A","margin":6.0,"method":"verified_reference_ligand_bounding_box","numbering_scheme":"pdb_auth","pocket_id":"6SWP-site","reference_ligand":"LW5:A:503","residues":[],"schema_version":"pocket-v1","size":[24.3,17.404,20.44],"source_kind":"reference_ligand","target_artifact_id":"6SWP-gemmi-mapped","target_identifier":"6SWP","units":"angstrom"}

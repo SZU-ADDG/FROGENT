@@ -1,0 +1,9 @@
+{
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "artifact_id": "artifact-63e2b7f50282dd66dc86",
+  "filename": "selected_receptor_states.csv",
+  "byte_size": 413,
+  "sha256": "3146376cc6fa279fb5a303ab8f306ad2dd2452feec65055f251699bbad294d9d",
+  "local_path": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-63e2b7f50282dd66dc86/selected_receptor_states.csv",
+  "content_type": "text/csv"
+}

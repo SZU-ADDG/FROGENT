@@ -1,0 +1,2542 @@
+{
+  "case_id": "brd4-bd1-20261214",
+  "run_root": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214",
+  "code_commit_at_start": "40aadd1ee5c996fb4eec6b1a30bc37e32c83cc8e",
+  "artifacts": [
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK046/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK046/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK046/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/GSK778_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_CCD_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_CCD_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_CCD_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_negative_R_neutral/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_negative_R_neutral/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_negative_R_neutral/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_positive_S_neutral/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_positive_S_neutral/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/JQ1_positive_S_neutral/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_01_zwitterion/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_01_zwitterion/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_01_zwitterion/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_03_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_03_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/fraggen_03_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_hydroxymethyl_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_n_acetyl_control/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_n_acetyl_control/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_n_acetyl_control/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_aza_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_fluoro/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_fluoro/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/gsk778_para_fluoro/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_oxolane/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_oxolane/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/r2_hydroxymethyl_oxolane/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_R/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_R/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_R/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_S/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_S/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_01_S/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_08_assigned/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_08_assigned/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWN/trio_08_assigned/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/GSK778/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/GSK778/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/GSK778/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/gsk778_hydroxymethyl/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/gsk778_hydroxymethyl/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/gsk778_hydroxymethyl/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r1_hydroxymethyl_para_aza/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r1_hydroxymethyl_para_aza/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r1_hydroxymethyl_para_aza/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/trio_08_assigned/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/trio_08_assigned/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWO/trio_08_assigned/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK046/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK046/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK046/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK778/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK778/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/GSK778/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_CCD_cation/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_CCD_cation/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_CCD_cation/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_negative_R_neutral/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_negative_R_neutral/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_negative_R_neutral/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_positive_S_neutral/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_positive_S_neutral/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/JQ1_positive_S_neutral/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_hydroxymethyl/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_hydroxymethyl/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_hydroxymethyl/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_n_acetyl_control/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_n_acetyl_control/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_n_acetyl_control/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_aza/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_aza/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_aza/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_fluoro/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_fluoro/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/gsk778_para_fluoro/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_para_aza/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_para_aza/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r1_hydroxymethyl_para_aza/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_oxolane/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_oxolane/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/r2_hydroxymethyl_oxolane/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_R/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_R/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_R/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_S/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_S/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_01_S/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_08_assigned/seed-20261214-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_08_assigned/seed-20261215-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWP/trio_08_assigned/seed-20261216-exh-16.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/GSK778/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/GSK778/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/GSK778/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/gsk778_hydroxymethyl/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/gsk778_hydroxymethyl/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/gsk778_hydroxymethyl/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r1_hydroxymethyl_para_aza/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r1_hydroxymethyl_para_aza/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r1_hydroxymethyl_para_aza/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/trio_08_assigned/seed-20261221-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/trio_08_assigned/seed-20261222-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "docking",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/docking/6SWQ/trio_08_assigned/seed-20261223-exh-32.json",
+      "pose_count": 9
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK046/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK046/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK046/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK778/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK778/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK778/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK778_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK778_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/GSK778_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_CCD_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_CCD_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_CCD_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_negative_R_neutral/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_negative_R_neutral/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_negative_R_neutral/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_positive_S_neutral/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_positive_S_neutral/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/JQ1_positive_S_neutral/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/fraggen_01_zwitterion/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/fraggen_01_zwitterion/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/fraggen_01_zwitterion/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/fraggen_03_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/fraggen_03_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/fraggen_03_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_hydroxymethyl/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_hydroxymethyl/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_hydroxymethyl/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_hydroxymethyl_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_hydroxymethyl_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_hydroxymethyl_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_n_acetyl_control/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_n_acetyl_control/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_n_acetyl_control/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_aza/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_aza/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_aza/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_aza_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_aza_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_aza_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_fluoro/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_fluoro/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/gsk778_para_fluoro/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_para_aza/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_para_aza/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_para_aza/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r1_hydroxymethyl_para_aza_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_cyclopropylethyl/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_cyclopropylethyl_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_oxolane/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_oxolane/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/r2_hydroxymethyl_oxolane/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_01_R/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_01_R/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_01_R/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_01_S/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_01_S/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_01_S/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_08_assigned/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_08_assigned/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWN/trio_08_assigned/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/GSK778/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/GSK778/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/GSK778/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/gsk778_hydroxymethyl/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/gsk778_hydroxymethyl/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/gsk778_hydroxymethyl/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/r1_hydroxymethyl_para_aza/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/r1_hydroxymethyl_para_aza/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/r1_hydroxymethyl_para_aza/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/r2_hydroxymethyl_cyclopropylethyl/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/trio_08_assigned/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/trio_08_assigned/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWO/trio_08_assigned/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK046/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK046/seed-20261214-exh-16-rank-2-with-hydrogens.json",
+      "rank": 2
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK046/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK046/seed-20261215-exh-16-rank-2-with-hydrogens.json",
+      "rank": 2
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK046/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK046/seed-20261216-exh-16-rank-2-with-hydrogens.json",
+      "rank": 2
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK778/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK778/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/GSK778/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_CCD_cation/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_CCD_cation/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_CCD_cation/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_negative_R_neutral/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_negative_R_neutral/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_negative_R_neutral/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_positive_S_neutral/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_positive_S_neutral/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/JQ1_positive_S_neutral/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_hydroxymethyl/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_hydroxymethyl/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_hydroxymethyl/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_n_acetyl_control/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_n_acetyl_control/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_n_acetyl_control/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_para_aza/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_para_aza/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_para_aza/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_para_fluoro/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_para_fluoro/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/gsk778_para_fluoro/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r1_hydroxymethyl_para_aza/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r1_hydroxymethyl_para_aza/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r1_hydroxymethyl_para_aza/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r2_hydroxymethyl_cyclopropylethyl/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r2_hydroxymethyl_oxolane/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r2_hydroxymethyl_oxolane/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/r2_hydroxymethyl_oxolane/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_01_R/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_01_R/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_01_R/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_01_S/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_01_S/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_01_S/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_08_assigned/seed-20261214-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_08_assigned/seed-20261215-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWP/trio_08_assigned/seed-20261216-exh-16-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/GSK778/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/GSK778/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/GSK778/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/gsk778_hydroxymethyl/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/gsk778_hydroxymethyl/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/gsk778_hydroxymethyl/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/r1_hydroxymethyl_para_aza/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/r1_hydroxymethyl_para_aza/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/r1_hydroxymethyl_para_aza/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/r2_hydroxymethyl_cyclopropylethyl/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/trio_08_assigned/seed-20261221-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/trio_08_assigned/seed-20261222-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "interaction",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/interactions/6SWQ/trio_08_assigned/seed-20261223-exh-32-rank-1-with-hydrogens.json",
+      "rank": 1
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/GSK778.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/GSK778_cation.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/fraggen_01.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/fraggen_01_zwitterion.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/fraggen_02.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/fraggen_03.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/fraggen_03_cation.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/fraggen_04.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/fraggen_05.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/gsk778_hydroxymethyl.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/gsk778_hydroxymethyl_cation.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/gsk778_n_acetyl_control.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/gsk778_para_aza.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/gsk778_para_aza_cation.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/gsk778_para_fluoro.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/r1_hydroxymethyl_beta_gem_difluoropyrrolidine.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/r1_hydroxymethyl_para_aza.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/r1_hydroxymethyl_para_aza_cation.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/r2_hydroxymethyl_cyclopropylethyl.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/r2_hydroxymethyl_cyclopropylethyl_cation.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/r2_hydroxymethyl_oxolane.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/trio_01_R.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/trio_01_S.json"
+    },
+    {
+      "kind": "admet",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet/trio_08_assigned.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/GSK778/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/GSK778/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_hydroxymethyl/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_hydroxymethyl/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_n_acetyl_control/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_n_acetyl_control/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_para_aza/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_para_aza/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_para_fluoro/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/gsk778_para_fluoro/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/r1_hydroxymethyl_beta_gem_difluoropyrrolidine/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/r1_hydroxymethyl_para_aza/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/r1_hydroxymethyl_para_aza/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/r2_hydroxymethyl_cyclopropylethyl/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/r2_hydroxymethyl_cyclopropylethyl/generate_routes_flash.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/trio_08_assigned/generate_routes_explorer.json"
+    },
+    {
+      "kind": "retrosynthesis",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/trio_08_assigned/generate_routes_flash.json"
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-048c202bff70d99befa9/memory_full_sample_4.pdb",
+      "bytes": 23604
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-056375e5a6a7ba823bb5/memory_full_sample_8.pdb",
+      "bytes": 16184
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-15bc086906f14eca801b/search_trajectory_best_reward.png",
+      "bytes": 48286
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-16c6b2c222fe5f1e18de/template-path-log.csv",
+      "bytes": 2608
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-1a9e733092ef6b199277/memory_full_sample_0.pdb",
+      "bytes": 19754
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-2830cd784e9ff7ec913c/memory_full_sample_3.pdb",
+      "bytes": 13904
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-28e5e86e81c063f0b40b/generated_molecules.csv",
+      "bytes": 166310
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-38a12d36fc65a8dc92ea/memory_full_sample_9.pdb",
+      "bytes": 23789
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-63e2b7f50282dd66dc86/selected_receptor_states.csv",
+      "bytes": 413
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-73fde5d1d62456e579bd/summary.json",
+      "bytes": 118
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-85705f3d4a6eb459cc13/memory_full_sample_7.pdb",
+      "bytes": 28789
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-9057598dbbc0cfcf5066/memory_full_sample_2.pdb",
+      "bytes": 11312
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-b2d0feae7e9971e5687f/memory_full_sample_1.pdb",
+      "bytes": 13372
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-d042fb189e0b17ed1eba/search_trajectory.jsonl",
+      "bytes": 25828101
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-def08186c6e102419172/memory_full_sample_5.pdb",
+      "bytes": 20994
+    },
+    {
+      "kind": "external_generation_raw",
+      "path": "runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-ee9c5c484ed454c81125/memory_full_sample_6.pdb",
+      "bytes": 18724
+    },
+    {
+      "kind": "protocol",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/decision-policy.json",
+      "bytes": 1019
+    },
+    {
+      "kind": "protocol",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/protocol-amendment-01.json",
+      "bytes": 643
+    },
+    {
+      "kind": "protocol",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/protocol.json",
+      "bytes": 3891
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/characterization.json",
+      "bytes": 12882
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/charge-panel.json",
+      "bytes": 12875
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/charge-screen.json",
+      "bytes": 3520
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/confirmation-panel.json",
+      "bytes": 7014
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/confirmation-protocol.json",
+      "bytes": 724
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/confirmation-results.json",
+      "bytes": 8829
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/core-geometry-summary.json",
+      "bytes": 8207
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/experimental-decision-policy.json",
+      "bytes": 3429
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/final-charge-panel.json",
+      "bytes": 2535
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/final-charge-screen.json",
+      "bytes": 743
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/fraggen-characterization.json",
+      "bytes": 7649
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/fraggen-input.json",
+      "bytes": 465
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/fraggen-raw.json",
+      "bytes": 885
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/generator-selection.json",
+      "bytes": 858
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/interaction-coverage.json",
+      "bytes": 65060
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/pose-chemical-identity-audit.json",
+      "bytes": 627880
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/refinement-characterization.json",
+      "bytes": 5513
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/refinement-decision.json",
+      "bytes": 968
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/refinement-screen.json",
+      "bytes": 1815
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-0-screen.json",
+      "bytes": 4608
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-characterization.json",
+      "bytes": 5181
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-charge-panel.json",
+      "bytes": 2522
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-charge-screen.json",
+      "bytes": 765
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-confirmation-protocol.json",
+      "bytes": 1102
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-confirmation-results.json",
+      "bytes": 1639
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-decision.json",
+      "bytes": 1307
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-followup-panel.json",
+      "bytes": 2595
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-hypotheses.json",
+      "bytes": 2932
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/round-2-screen.json",
+      "bytes": 2502
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/trio-characterization.json",
+      "bytes": 18919
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/trio-confirmation-panel.json",
+      "bytes": 1692
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/trio-confirmation-protocol.json",
+      "bytes": 949
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/trio-confirmation-results.json",
+      "bytes": 1806
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/trio-validation-panel.json",
+      "bytes": 5111
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/candidates/trio-validation-results.json",
+      "bytes": 5326
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/calibration/JQ1-control-decision.json",
+      "bytes": 1644
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/calibration/JQ1-neutral-enantiomers.json",
+      "bytes": 1667
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/calibration/interaction-selection.json",
+      "bytes": 2419
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/calibration/redocking.json",
+      "bytes": 7659
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/GSK046.json",
+      "bytes": 13940
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/GSK778.json",
+      "bytes": 2010
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/curation-policy.json",
+      "bytes": 483
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/fraggen_01.json",
+      "bytes": 2047
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/fraggen_03.json",
+      "bytes": 6123
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/gsk778_hydroxymethyl.json",
+      "bytes": 2006
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/gsk778_n_acetyl_control.json",
+      "bytes": 5098
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/gsk778_para_aza.json",
+      "bytes": 2010
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/gsk778_para_fluoro.json",
+      "bytes": 2022
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/r1_hydroxymethyl_beta_gem_difluoropyrrolidine.json",
+      "bytes": 2026
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/r1_hydroxymethyl_para_aza.json",
+      "bytes": 2006
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/r2_hydroxymethyl_cyclopropylethyl.json",
+      "bytes": 1994
+    },
+    {
+      "kind": "decision",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/microstates/r2_hydroxymethyl_oxolane.json",
+      "bytes": 1002
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/references/JQ1-PubChem-response.json",
+      "bytes": 303
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/references/JQ1-characterization.json",
+      "bytes": 1279
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/references/JQ1-neutral-panel.json",
+      "bytes": 2969
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/references/JQ1-neutral-protocol.json",
+      "bytes": 888
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/references/JQ1-source.json",
+      "bytes": 544
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/references/characterization.json",
+      "bytes": 2720
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/filippakopoulos-2010-source.json",
+      "bytes": 533
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/follow-up.json",
+      "bytes": 1916
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/gilan-2020-source.json",
+      "bytes": 907
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/gilan-2020-supplement-source.json",
+      "bytes": 1436
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/jq1-control-followup.json",
+      "bytes": 964
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/filippakopoulos-2010-main.txt",
+      "bytes": 23344
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/gilan-2020-main.txt",
+      "bytes": 26138
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/gilan-2020-supplement.europepmc-response.xml",
+      "bytes": 296
+    },
+    {
+      "kind": "reference",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/literature/gilan-2020-supplement.pmc-response.html",
+      "bytes": 1817
+    },
+    {
+      "kind": "independent_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/independent/design-hypotheses.json",
+      "bytes": 10805
+    },
+    {
+      "kind": "independent_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/independent/literature-review.json",
+      "bytes": 26966
+    },
+    {
+      "kind": "independent_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/independent/refinement-beta-amendment.json",
+      "bytes": 1834
+    },
+    {
+      "kind": "independent_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/independent/refinement-hypotheses.json",
+      "bytes": 4031
+    },
+    {
+      "kind": "independent_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/independent/synthesis-review.json",
+      "bytes": 14682
+    },
+    {
+      "kind": "independent_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/independent/gilan-2020-science-source-notes.txt",
+      "bytes": 3876
+    },
+    {
+      "kind": "independent_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/independent/modukuri-2022-pnas-source-notes.txt",
+      "bytes": 3956
+    },
+    {
+      "kind": "provider_provenance",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/providers/admet-schema.json",
+      "bytes": 9388
+    },
+    {
+      "kind": "provider_provenance",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/providers/fraggen-schema.json",
+      "bytes": 1218
+    },
+    {
+      "kind": "provider_provenance",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/providers/implementation-inspection.json",
+      "bytes": 22113
+    },
+    {
+      "kind": "provider_provenance",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/providers/listener-source-observation.json",
+      "bytes": 1051
+    },
+    {
+      "kind": "provider_provenance",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/providers/retrosynthesis-schema.json",
+      "bytes": 2465
+    },
+    {
+      "kind": "provider_provenance",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/providers/transport.json",
+      "bytes": 321
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/pocket-environments.json",
+      "bytes": 15680
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWN/binding.json",
+      "bytes": 3012
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWO/binding.json",
+      "bytes": 3012
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWP/binding.json",
+      "bytes": 3007
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWQ/binding.json",
+      "bytes": 3023
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWQ/conformer-diagnostic.json",
+      "bytes": 11552
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWQ/transferred-reference.json",
+      "bytes": 837
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWN/native.sdf",
+      "bytes": 3302
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWO/native.sdf",
+      "bytes": 3302
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWP/native.sdf",
+      "bytes": 2599
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWQ/GSK778-transferred-reference.sdf",
+      "bytes": 3302
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWQ/native.sdf",
+      "bytes": 2599
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWN/6SWN-chain-A.pdb",
+      "bytes": 114453
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWO/6SWO-chain-A.pdb",
+      "bytes": 95418
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWP/6SWP-chain-A.pdb",
+      "bytes": 99792
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/structures/6SWQ/6SWQ-chain-A.pdb",
+      "bytes": 113481
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/pdbj-6swn.cif.gz",
+      "bytes": 54598
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/pdbj-6swo.cif.gz",
+      "bytes": 45833
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/pdbj-6swp.cif.gz",
+      "bytes": 48619
+    },
+    {
+      "kind": "structure_identity",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/pdbj-6swq.cif.gz",
+      "bytes": 52460
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet-range-audit.json",
+      "bytes": 4286
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/admet-summary.json",
+      "bytes": 3062
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/charge-panel-admet-summary.json",
+      "bytes": 3084
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/endpoint-metadata.json",
+      "bytes": 5286
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/final-charge-panel-admet-summary.json",
+      "bytes": 631
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/fraggen-characterization-admet-summary.json",
+      "bytes": 3042
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/refinement-characterization-admet-summary.json",
+      "bytes": 1264
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/round-2-characterization-admet-summary.json",
+      "bytes": 1252
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/round-2-charge-panel-admet-summary.json",
+      "bytes": 638
+    },
+    {
+      "kind": "property_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/properties/trio-validation-panel-admet-summary.json",
+      "bytes": 1830
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-048c202bff70d99befa9.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-056375e5a6a7ba823bb5.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-15bc086906f14eca801b.json",
+      "bytes": 460
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-16c6b2c222fe5f1e18de.json",
+      "bytes": 434
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-1a9e733092ef6b199277.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-2830cd784e9ff7ec913c.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-28e5e86e81c063f0b40b.json",
+      "bytes": 440
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-38a12d36fc65a8dc92ea.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-63e2b7f50282dd66dc86.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-73fde5d1d62456e579bd.json",
+      "bytes": 423
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-85705f3d4a6eb459cc13.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-9057598dbbc0cfcf5066.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-b2d0feae7e9971e5687f.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-d042fb189e0b17ed1eba.json",
+      "bytes": 458
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-def08186c6e102419172.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/artifact-artifact-ee9c5c484ed454c81125.json",
+      "bytes": 447
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/backend-call-records.json",
+      "bytes": 2977067
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/followup-policy.json",
+      "bytes": 2744
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/health-current.json",
+      "bytes": 21
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/initial-seed-memory.json",
+      "bytes": 6783
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/input.json",
+      "bytes": 870
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/intake.json",
+      "bytes": 701
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/latest.json",
+      "bytes": 5468
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/resource-observation-02.json",
+      "bytes": 1119
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/resource-observation-03.json",
+      "bytes": 1460
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/resource-observation.json",
+      "bytes": 1521
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/selection-decision.json",
+      "bytes": 1212
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/submission.json",
+      "bytes": 854
+    },
+    {
+      "kind": "external_generation",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/trio/trajectory-audit.json",
+      "bytes": 6502
+    },
+    {
+      "kind": "synthesis_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/reaction-replays-final.json",
+      "bytes": 165059
+    },
+    {
+      "kind": "synthesis_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/reaction-replays-r2-inclusive.json",
+      "bytes": 157449
+    },
+    {
+      "kind": "synthesis_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/reaction-replays.json",
+      "bytes": 142348
+    },
+    {
+      "kind": "synthesis_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/precursor-stereo-repairs-r2-inclusive.json",
+      "bytes": 20518
+    },
+    {
+      "kind": "synthesis_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/precursor-stereo-repairs.json",
+      "bytes": 18219
+    },
+    {
+      "kind": "synthesis_review",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/synthesis/trio-scaffold-route-audit.json",
+      "bytes": 15041
+    },
+    {
+      "kind": "delivery",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/final/stage-ledger.json",
+      "bytes": 7654
+    },
+    {
+      "kind": "delivery",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/final/shortlist.csv",
+      "bytes": 6546
+    },
+    {
+      "kind": "delivery",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/final/shortlist.sdf",
+      "bytes": 44863
+    },
+    {
+      "kind": "delivery",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/final/decisions.json",
+      "bytes": 10922
+    },
+    {
+      "kind": "delivery",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/final/experimental-plan.json",
+      "bytes": 4435
+    },
+    {
+      "kind": "delivery",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/final/validation.json",
+      "bytes": 926
+    },
+    {
+      "kind": "execution_trace",
+      "path": "runtime/long_horizon/brd4-bd1-20261214/events.jsonl",
+      "bytes": 1333388
+    }
+  ],
+  "source_code": [
+    "scripts/run_long_horizon_case.py",
+    "scripts/long_horizon_brd4.py",
+    "scripts/long_horizon_live_providers.py",
+    "scripts/long_horizon_reference_sources.py",
+    "scripts/inspect_long_horizon_providers.py",
+    "scripts/inspect_long_horizon_trio_logs.py",
+    "scripts/audit_long_horizon_case.py",
+    "scripts/audit_long_horizon_trio_synthesis.py",
+    "scripts/finalize_long_horizon_case.py",
+    "agent/docking/docking_microstates.py",
+    "agent/docking/docking_pose_complex.py",
+    "agent/docking/vina_plip_adapters.py",
+    "tests/test_case_chemical_identity.py"
+  ],
+  "source_protocols": [
+    "evaluation/long_horizon/brd4-bd1.json",
+    "evaluation/long_horizon/execution-boundary.json",
+    "evaluation/long_horizon/external-generation-followup.json",
+    "evaluation/long_horizon/jq1-reference.json"
+  ],
+  "accounting_outputs": [
+    "final/resources.json",
+    "final/tool-trace.csv",
+    "final/artifact-manifest.json"
+  ],
+  "report": "docs/case-studies/brd4-bd1-20261214.md"
+}

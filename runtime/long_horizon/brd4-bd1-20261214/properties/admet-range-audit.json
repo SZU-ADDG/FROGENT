@@ -1,0 +1,178 @@
+{
+  "recorded_at": "2026-12-14T15:00:19.524099+00:00",
+  "valid_endpoint_outputs": 271,
+  "out_of_range": [
+    {
+      "id": "fraggen_01",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -4.3705152245600285,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "fraggen_01",
+      "endpoint": "Clearance_Microsome_AZ",
+      "value": -4.205093458788139,
+      "units": "uL/min/mg",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "fraggen_01_zwitterion",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -8.384554350888207,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "fraggen_02",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -6.253911434259616,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "fraggen_03",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -6.553632742619319,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "fraggen_03_cation",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -4.013174576390564,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "fraggen_04",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -7.712194034910103,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "fraggen_05",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -0.8142400785689631,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "gsk778_hydroxymethyl",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -3.4755243181187425,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "gsk778_hydroxymethyl_cation",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -0.2800214483567842,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "gsk778_para_aza",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -1.2164647628793517,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "gsk778_para_aza_cation",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -3.9145629751330246,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r1_hydroxymethyl_para_aza",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -15.27300848660021,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r1_hydroxymethyl_para_aza_cation",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -15.53436880600741,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r2_hydroxymethyl_cyclopropylethyl",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -15.604971019280196,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r2_hydroxymethyl_cyclopropylethyl_cation",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -15.492283013035244,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "trio_08_assigned",
+      "endpoint": "PPBR_AZ",
+      "value": 101.29886553224985,
+      "units": "%",
+      "allowed_range": [
+        "0",
+        "100"
+      ]
+    }
+  ],
+  "policy": "Preserve raw values; exclude out-of-range predictions from ranking. Do not clip or interpret negative clearance as biological benefit.",
+  "screening_interpretation": "Classification outputs are model screening signals, not calibrated individual risk. ADMET-AI point estimates have no case-specific uncertainty estimate. Small endpoint differences do not establish improvement."
+}

@@ -1,0 +1,1153 @@
+{
+  "method": "Within-donor OA minus preserved, median across exact-symbol probes, paired t confidence interval and selected-gene BH.",
+  "units": "Depositor-provided VST/robust-spline-normalized array intensity; differences are not log2 fold changes.",
+  "pairs": [
+    {
+      "donor": "10",
+      "OA": "GSM1380903",
+      "Preserved": "GSM1380904"
+    },
+    {
+      "donor": "11",
+      "OA": "GSM1380905",
+      "Preserved": "GSM1380906"
+    },
+    {
+      "donor": "12",
+      "OA": "GSM1380907",
+      "Preserved": "GSM1380908"
+    },
+    {
+      "donor": "13",
+      "OA": "GSM1380909",
+      "Preserved": "GSM1380910"
+    },
+    {
+      "donor": "14",
+      "OA": "GSM1380911",
+      "Preserved": "GSM1380912"
+    },
+    {
+      "donor": "15",
+      "OA": "GSM1380913",
+      "Preserved": "GSM1380914"
+    },
+    {
+      "donor": "16",
+      "OA": "GSM1380915",
+      "Preserved": "GSM1380916"
+    },
+    {
+      "donor": "18",
+      "OA": "GSM1380918",
+      "Preserved": "GSM1380919"
+    },
+    {
+      "donor": "19",
+      "OA": "GSM1380920",
+      "Preserved": "GSM1380921"
+    },
+    {
+      "donor": "20",
+      "OA": "GSM1380922",
+      "Preserved": "GSM1380923"
+    },
+    {
+      "donor": "21",
+      "OA": "GSM1380924",
+      "Preserved": "GSM1380925"
+    },
+    {
+      "donor": "22",
+      "OA": "GSM1380926",
+      "Preserved": "GSM1380927"
+    },
+    {
+      "donor": "23",
+      "OA": "GSM1380928",
+      "Preserved": "GSM1380929"
+    },
+    {
+      "donor": "24",
+      "OA": "GSM1380930",
+      "Preserved": "GSM1380931"
+    },
+    {
+      "donor": "25",
+      "OA": "GSM1380932",
+      "Preserved": "GSM1380933"
+    },
+    {
+      "donor": "26",
+      "OA": "GSM1380934",
+      "Preserved": "GSM1380935"
+    },
+    {
+      "donor": "27",
+      "OA": "GSM1380936",
+      "Preserved": "GSM1380937"
+    },
+    {
+      "donor": "28",
+      "OA": "GSM1380938",
+      "Preserved": "GSM1380939"
+    },
+    {
+      "donor": "29",
+      "OA": "GSM1380940",
+      "Preserved": "GSM1380941"
+    },
+    {
+      "donor": "3",
+      "OA": "GSM1380889",
+      "Preserved": "GSM1380890"
+    },
+    {
+      "donor": "30",
+      "OA": "GSM1380942",
+      "Preserved": "GSM1380943"
+    },
+    {
+      "donor": "31",
+      "OA": "GSM1380944",
+      "Preserved": "GSM1380945"
+    },
+    {
+      "donor": "32",
+      "OA": "GSM1380946",
+      "Preserved": "GSM1380947"
+    },
+    {
+      "donor": "33",
+      "OA": "GSM1380948",
+      "Preserved": "GSM1380949"
+    },
+    {
+      "donor": "34",
+      "OA": "GSM1380950",
+      "Preserved": "GSM1380951"
+    },
+    {
+      "donor": "35",
+      "OA": "GSM1380952",
+      "Preserved": "GSM1380953"
+    },
+    {
+      "donor": "36",
+      "OA": "GSM1380954",
+      "Preserved": "GSM1380955"
+    },
+    {
+      "donor": "4",
+      "OA": "GSM1380891",
+      "Preserved": "GSM1380892"
+    },
+    {
+      "donor": "5",
+      "OA": "GSM1380893",
+      "Preserved": "GSM1380894"
+    },
+    {
+      "donor": "6",
+      "OA": "GSM1380895",
+      "Preserved": "GSM1380896"
+    },
+    {
+      "donor": "7",
+      "OA": "GSM1380897",
+      "Preserved": "GSM1380898"
+    },
+    {
+      "donor": "8",
+      "OA": "GSM1380899",
+      "Preserved": "GSM1380900"
+    },
+    {
+      "donor": "9",
+      "OA": "GSM1380901",
+      "Preserved": "GSM1380902"
+    }
+  ],
+  "sample_metadata": [
+    {
+      "gsm": "GSM1380887",
+      "donor": "1",
+      "state": "Healthy",
+      "age": 16.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380888",
+      "donor": "2",
+      "state": "Healthy",
+      "age": 18.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380889",
+      "donor": "3",
+      "state": "OA",
+      "age": 78.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380890",
+      "donor": "3",
+      "state": "Preserved",
+      "age": 78.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380891",
+      "donor": "4",
+      "state": "OA",
+      "age": 56.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380892",
+      "donor": "4",
+      "state": "Preserved",
+      "age": 56.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380893",
+      "donor": "5",
+      "state": "OA",
+      "age": 55.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380894",
+      "donor": "5",
+      "state": "Preserved",
+      "age": 55.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380895",
+      "donor": "6",
+      "state": "OA",
+      "age": 61.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380896",
+      "donor": "6",
+      "state": "Preserved",
+      "age": 61.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380897",
+      "donor": "7",
+      "state": "OA",
+      "age": 79.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380898",
+      "donor": "7",
+      "state": "Preserved",
+      "age": 79.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380899",
+      "donor": "8",
+      "state": "OA",
+      "age": 80.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380900",
+      "donor": "8",
+      "state": "Preserved",
+      "age": 80.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380901",
+      "donor": "9",
+      "state": "OA",
+      "age": 67.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380902",
+      "donor": "9",
+      "state": "Preserved",
+      "age": 67.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380903",
+      "donor": "10",
+      "state": "OA",
+      "age": 70.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380904",
+      "donor": "10",
+      "state": "Preserved",
+      "age": 70.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380905",
+      "donor": "11",
+      "state": "OA",
+      "age": 77.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380906",
+      "donor": "11",
+      "state": "Preserved",
+      "age": 77.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380907",
+      "donor": "12",
+      "state": "OA",
+      "age": 58.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380908",
+      "donor": "12",
+      "state": "Preserved",
+      "age": 58.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380909",
+      "donor": "13",
+      "state": "OA",
+      "age": 74.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380910",
+      "donor": "13",
+      "state": "Preserved",
+      "age": 74.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380911",
+      "donor": "14",
+      "state": "OA",
+      "age": 73.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380912",
+      "donor": "14",
+      "state": "Preserved",
+      "age": 73.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380913",
+      "donor": "15",
+      "state": "OA",
+      "age": 63.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380914",
+      "donor": "15",
+      "state": "Preserved",
+      "age": 63.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380915",
+      "donor": "16",
+      "state": "OA",
+      "age": 76.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380916",
+      "donor": "16",
+      "state": "Preserved",
+      "age": 76.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380917",
+      "donor": "17",
+      "state": "Healthy",
+      "age": 64.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380918",
+      "donor": "18",
+      "state": "OA",
+      "age": 54.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380919",
+      "donor": "18",
+      "state": "Preserved",
+      "age": 54.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380920",
+      "donor": "19",
+      "state": "OA",
+      "age": 58.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380921",
+      "donor": "19",
+      "state": "Preserved",
+      "age": 58.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380922",
+      "donor": "20",
+      "state": "OA",
+      "age": 64.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380923",
+      "donor": "20",
+      "state": "Preserved",
+      "age": 64.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380924",
+      "donor": "21",
+      "state": "OA",
+      "age": 75.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380925",
+      "donor": "21",
+      "state": "Preserved",
+      "age": 75.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380926",
+      "donor": "22",
+      "state": "OA",
+      "age": 67.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380927",
+      "donor": "22",
+      "state": "Preserved",
+      "age": 67.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380928",
+      "donor": "23",
+      "state": "OA",
+      "age": 71.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380929",
+      "donor": "23",
+      "state": "Preserved",
+      "age": 71.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380930",
+      "donor": "24",
+      "state": "OA",
+      "age": 59.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380931",
+      "donor": "24",
+      "state": "Preserved",
+      "age": 59.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380932",
+      "donor": "25",
+      "state": "OA",
+      "age": 55.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380933",
+      "donor": "25",
+      "state": "Preserved",
+      "age": 55.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380934",
+      "donor": "26",
+      "state": "OA",
+      "age": 74.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380935",
+      "donor": "26",
+      "state": "Preserved",
+      "age": 74.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380936",
+      "donor": "27",
+      "state": "OA",
+      "age": 55.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380937",
+      "donor": "27",
+      "state": "Preserved",
+      "age": 55.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380938",
+      "donor": "28",
+      "state": "OA",
+      "age": 54.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380939",
+      "donor": "28",
+      "state": "Preserved",
+      "age": 54.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380940",
+      "donor": "29",
+      "state": "OA",
+      "age": 65.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380941",
+      "donor": "29",
+      "state": "Preserved",
+      "age": 65.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380942",
+      "donor": "30",
+      "state": "OA",
+      "age": 66.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380943",
+      "donor": "30",
+      "state": "Preserved",
+      "age": 66.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380944",
+      "donor": "31",
+      "state": "OA",
+      "age": 69.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380945",
+      "donor": "31",
+      "state": "Preserved",
+      "age": 69.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380946",
+      "donor": "32",
+      "state": "OA",
+      "age": 70.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380947",
+      "donor": "32",
+      "state": "Preserved",
+      "age": 70.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380948",
+      "donor": "33",
+      "state": "OA",
+      "age": 62.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380949",
+      "donor": "33",
+      "state": "Preserved",
+      "age": 62.0,
+      "sex": "Male"
+    },
+    {
+      "gsm": "GSM1380950",
+      "donor": "34",
+      "state": "OA",
+      "age": 68.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380951",
+      "donor": "34",
+      "state": "Preserved",
+      "age": 68.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380952",
+      "donor": "35",
+      "state": "OA",
+      "age": 56.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380953",
+      "donor": "35",
+      "state": "Preserved",
+      "age": 56.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380954",
+      "donor": "36",
+      "state": "OA",
+      "age": 75.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380955",
+      "donor": "36",
+      "state": "Preserved",
+      "age": 75.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380956",
+      "donor": "37",
+      "state": "Healthy",
+      "age": 80.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380957",
+      "donor": "38",
+      "state": "Healthy",
+      "age": 76.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380958",
+      "donor": "39",
+      "state": "Healthy",
+      "age": 15.0,
+      "sex": "Female"
+    },
+    {
+      "gsm": "GSM1380959",
+      "donor": "40",
+      "state": "Healthy",
+      "age": 16.0,
+      "sex": "Female"
+    }
+  ],
+  "excluded_healthy_samples": 7,
+  "scope": "OA-affected joints in RAAK; preserved tissue is not healthy-donor cartilage, and public sample metadata does not identify joint site for each donor.",
+  "results": [
+    {
+      "gene": "HPGD",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_2166457",
+          "mean_paired_difference": -0.0336839241818182,
+          "positive_pairs": 14
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.0336839241818182,
+      "95ci": [
+        -0.0867454697341895,
+        0.019377621370553093
+      ],
+      "paired_p": 0.20524710019105688,
+      "positive_pairs": 14,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.25997966024200536
+    },
+    {
+      "gene": "GDF5",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1796471",
+          "mean_paired_difference": 0.14277859860606057,
+          "positive_pairs": 19
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.14277859860606057,
+      "95ci": [
+        -0.001276411395836674,
+        0.2868336086079578
+      ],
+      "paired_p": 0.05194376901996408,
+      "positive_pairs": 19,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.09869316113793175
+    },
+    {
+      "gene": "ALDH1A2",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_2383707",
+          "mean_paired_difference": -0.06496835724242421,
+          "positive_pairs": 13
+        },
+        {
+          "probe": "ILMN_1748538",
+          "mean_paired_difference": -0.300403331939394,
+          "positive_pairs": 10
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.18268584459090917,
+      "95ci": [
+        -0.4298508290171035,
+        0.06447913983528517
+      ],
+      "paired_p": 0.14199120926322617,
+      "positive_pairs": 13,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.1927023554286641
+    },
+    {
+      "gene": "FGF18",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1797030",
+          "mean_paired_difference": 0.028394047969697054,
+          "positive_pairs": 19
+        },
+        {
+          "probe": "ILMN_1693483",
+          "mean_paired_difference": 0.524504215242424,
+          "positive_pairs": 26
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.27644913160606055,
+      "95ci": [
+        0.16486607914493137,
+        0.38803218406718976
+      ],
+      "paired_p": 1.735698595408647e-05,
+      "positive_pairs": 27,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.00016489136656382147
+    },
+    {
+      "gene": "CLK2",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1787109",
+          "mean_paired_difference": -0.03905411051515141,
+          "positive_pairs": 12
+        },
+        {
+          "probe": "ILMN_2362911",
+          "mean_paired_difference": -0.0746241774848485,
+          "positive_pairs": 8
+        },
+        {
+          "probe": "ILMN_1815239",
+          "mean_paired_difference": 0.003208533909090742,
+          "positive_pairs": 17
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.07038948587878786,
+      "95ci": [
+        -0.13398346952519735,
+        -0.0067955022323783615
+      ],
+      "paired_p": 0.03113551267762486,
+      "positive_pairs": 8,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.07394684260935905
+    },
+    {
+      "gene": "ADAMTS5",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1681886",
+          "mean_paired_difference": 0.07101478312121207,
+          "positive_pairs": 21
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.07101478312121207,
+      "95ci": [
+        0.010938226899124166,
+        0.13109133934329997
+      ],
+      "paired_p": 0.021987287544885936,
+      "positive_pairs": 21,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.05967978047897612
+    },
+    {
+      "gene": "PTGS2",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1677511",
+          "mean_paired_difference": 0.23392176278787874,
+          "positive_pairs": 28
+        },
+        {
+          "probe": "ILMN_2054297",
+          "mean_paired_difference": 0.46231939866666655,
+          "positive_pairs": 28
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.3481205807272726,
+      "95ci": [
+        0.22126306760947814,
+        0.47497809384506706
+      ],
+      "paired_p": 3.5711637023066666e-06,
+      "positive_pairs": 29,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 6.785211034382667e-05
+    },
+    {
+      "gene": "PTGER1",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1744929",
+          "mean_paired_difference": 0.23814082512121215,
+          "positive_pairs": 28
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.23814082512121215,
+      "95ci": [
+        0.1301443184660826,
+        0.3461373317763417
+      ],
+      "paired_p": 8.648955647564717e-05,
+      "positive_pairs": 28,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.0005477671910124321
+    },
+    {
+      "gene": "PTGER2",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1703926",
+          "mean_paired_difference": 0.27776440460606067,
+          "positive_pairs": 21
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.27776440460606067,
+      "95ci": [
+        0.11425881991545364,
+        0.4412699892966677
+      ],
+      "paired_p": 0.0015500229865537574,
+      "positive_pairs": 21,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.007362609186130348
+    },
+    {
+      "gene": "PTGER3",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1690202",
+          "mean_paired_difference": 0.008167590030303014,
+          "positive_pairs": 19
+        },
+        {
+          "probe": "ILMN_2290444",
+          "mean_paired_difference": -0.0030470641515150314,
+          "positive_pairs": 14
+        },
+        {
+          "probe": "ILMN_2290453",
+          "mean_paired_difference": 0.005100672969696921,
+          "positive_pairs": 14
+        },
+        {
+          "probe": "ILMN_1743361",
+          "mean_paired_difference": -0.06220074324242421,
+          "positive_pairs": 8
+        },
+        {
+          "probe": "ILMN_2353110",
+          "mean_paired_difference": 0.033247782333333364,
+          "positive_pairs": 22
+        },
+        {
+          "probe": "ILMN_1677384",
+          "mean_paired_difference": -0.05130639690909091,
+          "positive_pairs": 11
+        },
+        {
+          "probe": "ILMN_1767581",
+          "mean_paired_difference": -0.02577974981818195,
+          "positive_pairs": 13
+        },
+        {
+          "probe": "ILMN_1759542",
+          "mean_paired_difference": 0.012777255242424346,
+          "positive_pairs": 13
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.010687104121212149,
+      "95ci": [
+        -0.024406195601709844,
+        0.0030319873592855456
+      ],
+      "paired_p": 0.122400333243278,
+      "positive_pairs": 16,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.17889279474017553
+    },
+    {
+      "gene": "PTGER4",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1795930",
+          "mean_paired_difference": -0.0836375819999999,
+          "positive_pairs": 14
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.0836375819999999,
+      "95ci": [
+        -0.17962284690010932,
+        0.012347682900109527
+      ],
+      "paired_p": 0.08542854306846412,
+      "positive_pairs": 14,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.13526185985840153
+    },
+    {
+      "gene": "SOX9",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1805466",
+          "mean_paired_difference": -0.03276252799999999,
+          "positive_pairs": 13
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.03276252799999999,
+      "95ci": [
+        -0.27176539690732643,
+        0.20624034090732646
+      ],
+      "paired_p": 0.7818704956680084,
+      "positive_pairs": 13,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.7818704956680084
+    },
+    {
+      "gene": "ACAN",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1693148",
+          "mean_paired_difference": -0.3378371812424243,
+          "positive_pairs": 6
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.3378371812424243,
+      "95ci": [
+        -0.6760609867413384,
+        0.00038662425648983145
+      ],
+      "paired_p": 0.05024712475248615,
+      "positive_pairs": 6,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.09869316113793175
+    },
+    {
+      "gene": "COL2A1",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1674785",
+          "mean_paired_difference": 0.01869173727272726,
+          "positive_pairs": 17
+        },
+        {
+          "probe": "ILMN_1742840",
+          "mean_paired_difference": -0.42176308345454533,
+          "positive_pairs": 10
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.20153567309090897,
+      "95ci": [
+        -0.3457330943241831,
+        -0.05733825185763486
+      ],
+      "paired_p": 0.007646449458131569,
+      "positive_pairs": 12,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.029056507940899964
+    },
+    {
+      "gene": "COL1A1",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1701308",
+          "mean_paired_difference": 0.11302475512121213,
+          "positive_pairs": 16
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.11302475512121213,
+      "95ci": [
+        -0.6373686896706796,
+        0.8634181999131039
+      ],
+      "paired_p": 0.7609799864792359,
+      "positive_pairs": 16,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.7818704956680084
+    },
+    {
+      "gene": "COL10A1",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1672776",
+          "mean_paired_difference": -0.07861867409090917,
+          "positive_pairs": 13
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.07861867409090917,
+      "95ci": [
+        -0.4108655177328513,
+        0.25362816955103296
+      ],
+      "paired_p": 0.6330905464271765,
+      "positive_pairs": 13,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.7517950238822722
+    },
+    {
+      "gene": "RUNX2",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1669066",
+          "mean_paired_difference": -0.021452915818181855,
+          "positive_pairs": 13
+        },
+        {
+          "probe": "ILMN_1716651",
+          "mean_paired_difference": -0.05675067584848484,
+          "positive_pairs": 14
+        },
+        {
+          "probe": "ILMN_2377746",
+          "mean_paired_difference": 0.006739857030303113,
+          "positive_pairs": 16
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.004042191000000025,
+      "95ci": [
+        -0.03270467313729268,
+        0.024620291137292635
+      ],
+      "paired_p": 0.7757629289743166,
+      "positive_pairs": 13,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.7818704956680084
+    },
+    {
+      "gene": "MMP13",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1663873",
+          "mean_paired_difference": -0.2602789216969698,
+          "positive_pairs": 13
+        }
+      ],
+      "median_probe_mean_paired_difference": -0.2602789216969698,
+      "95ci": [
+        -0.4730463466830569,
+        -0.047511496710882756
+      ],
+      "paired_p": 0.018083239794634068,
+      "positive_pairs": 13,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.05726359268300788
+    },
+    {
+      "gene": "CDKN2A",
+      "status": "analyzed",
+      "probes": [
+        {
+          "probe": "ILMN_1757255",
+          "mean_paired_difference": 0.003677640757575649,
+          "positive_pairs": 17
+        },
+        {
+          "probe": "ILMN_1717714",
+          "mean_paired_difference": 0.05497413184848487,
+          "positive_pairs": 24
+        },
+        {
+          "probe": "ILMN_1744295",
+          "mean_paired_difference": 0.02991559415151508,
+          "positive_pairs": 15
+        }
+      ],
+      "median_probe_mean_paired_difference": 0.032608438878787845,
+      "95ci": [
+        -0.002971382843784995,
+        0.06818826060136068
+      ],
+      "paired_p": 0.07111197131865533,
+      "positive_pairs": 22,
+      "paired_n": 33,
+      "selected_gene_family_bh_q": 0.12282976864131376
+    }
+  ]
+}

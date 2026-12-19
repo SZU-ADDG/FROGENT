@@ -1,0 +1,117 @@
+[
+  {
+    "id": "trio_01_R",
+    "smiles": "O=C(Nc1ccnn1[C@@H]1CCCc2ccccc21)C1CC1",
+    "inchikey": "WPJNIEQMXFUZGJ-OAHLLOKOSA-N",
+    "source": "Explicit follow-up hypothesis derived from a completed owned-task parent",
+    "properties": {
+      "input_smiles": "O=C(Nc1ccnn1[C@@H]1CCCc2ccccc21)C1CC1",
+      "canonical_smiles": "O=C(Nc1ccnn1[C@@H]1CCCc2ccccc21)C1CC1",
+      "molecular_weight": 281.35900000000004,
+      "exact_mass": 281.152812228,
+      "clogp": 3.157300000000002,
+      "tpsa": 46.92,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 2,
+      "rotatable_bonds": 3,
+      "fraction_csp3": 0.4117647058823529,
+      "aromatic_rings": 2,
+      "aliphatic_rings": 2,
+      "qed": 0.9390564321530778,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        8,
+        "R"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.10576923076923077,
+    "formal_charge": 0,
+    "heavy_atoms": 21,
+    "synthetic_accessibility_score": 2.676967372309914,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "trio_01",
+    "selection_reason": "Compact cyclopropanecarboxamide/pyrazole hypothesis with MW 281, cLogP 3.16 and TPSA 46.92, no detected alerts and a plausible carbonyl recognition element. Explicitly compare both unresolved tetralin configurations.",
+    "stereochemistry_provenance": "Enumerated by RDKit from an unresolved generator parent; not assigned by the generator",
+    "source_parent_inchikey": "WPJNIEQMXFUZGJ-UHFFFAOYSA-N"
+  },
+  {
+    "id": "trio_01_S",
+    "smiles": "O=C(Nc1ccnn1[C@H]1CCCc2ccccc21)C1CC1",
+    "inchikey": "WPJNIEQMXFUZGJ-HNNXBMFYSA-N",
+    "source": "Explicit follow-up hypothesis derived from a completed owned-task parent",
+    "properties": {
+      "input_smiles": "O=C(Nc1ccnn1[C@H]1CCCc2ccccc21)C1CC1",
+      "canonical_smiles": "O=C(Nc1ccnn1[C@H]1CCCc2ccccc21)C1CC1",
+      "molecular_weight": 281.35900000000004,
+      "exact_mass": 281.152812228,
+      "clogp": 3.157300000000002,
+      "tpsa": 46.92,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 2,
+      "rotatable_bonds": 3,
+      "fraction_csp3": 0.4117647058823529,
+      "aromatic_rings": 2,
+      "aliphatic_rings": 2,
+      "qed": 0.9390564321530778,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [
+      [
+        8,
+        "S"
+      ]
+    ],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.10576923076923077,
+    "formal_charge": 0,
+    "heavy_atoms": 21,
+    "synthetic_accessibility_score": 2.676967372309914,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "trio_01",
+    "selection_reason": "Compact cyclopropanecarboxamide/pyrazole hypothesis with MW 281, cLogP 3.16 and TPSA 46.92, no detected alerts and a plausible carbonyl recognition element. Explicitly compare both unresolved tetralin configurations.",
+    "stereochemistry_provenance": "Enumerated by RDKit from an unresolved generator parent; not assigned by the generator",
+    "source_parent_inchikey": "WPJNIEQMXFUZGJ-UHFFFAOYSA-N"
+  },
+  {
+    "id": "trio_08_assigned",
+    "smiles": "CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "source": "Explicit follow-up hypothesis derived from a completed owned-task parent",
+    "properties": {
+      "input_smiles": "CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1",
+      "canonical_smiles": "CC(C)COc1cn(-c2ccccc2)nc1C(=O)Nc1ccc2ccc(=O)n(C)c2c1",
+      "molecular_weight": 416.48100000000017,
+      "exact_mass": 416.18484062799996,
+      "clogp": 4.011300000000003,
+      "tpsa": 78.15,
+      "hydrogen_bond_donors": 1,
+      "hydrogen_bond_acceptors": 4,
+      "rotatable_bonds": 6,
+      "fraction_csp3": 0.20833333333333334,
+      "aromatic_rings": 4,
+      "aliphatic_rings": 0,
+      "qed": 0.5151377094375491,
+      "lipinski_violations": [],
+      "veber_pass": true
+    },
+    "structural_alerts": [],
+    "chiral_centers": [],
+    "unassigned_stereocenters": 0,
+    "similarity_to_GSK778": 0.16216216216216217,
+    "formal_charge": 0,
+    "heavy_atoms": 31,
+    "synthetic_accessibility_score": 2.390579752553448,
+    "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured.",
+    "parent_id": "trio_08",
+    "selection_reason": "Distinct carbonyl-rich heteroaromatic hypothesis with MW 416, cLogP 4.01 and TPSA 78.15, no detected alerts and no unresolved stereochemistry. Tests a larger alternative scaffold with two carbonyl recognition opportunities.",
+    "stereochemistry_provenance": "Fully specified achiral generator structure",
+    "source_parent_inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N"
+  }
+]

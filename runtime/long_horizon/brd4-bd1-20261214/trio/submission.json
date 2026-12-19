@@ -1,0 +1,26 @@
+{
+  "adapterVersion": null,
+  "artifacts": [],
+  "completedAt": null,
+  "contractVersion": "triomol2.v1",
+  "createdAt": "2026-12-14T10:10:28.432748+00:00",
+  "engine": "triomol2",
+  "id": "task-bfddef1ee209d16fe265d611",
+  "inputSummary": {
+    "candidateCount": 10,
+    "notes": "Prospective case; pocket-conditioned generation; downstream independent multiseed validation. Experimental potency not measured.",
+    "pocketMode": "center-box",
+    "targetName": "BRD4_BD1_6SWN"
+  },
+  "latestEvent": {
+    "createdAt": "2026-12-14T10:10:28.432748+00:00",
+    "progressDenominator": 5,
+    "progressNumerator": 0,
+    "publicMessage": "The task entered the private LAN queue.",
+    "state": "queued"
+  },
+  "startedAt": null,
+  "status": "queued",
+  "title": "BRD4 BD1 long-horizon pocket generation",
+  "updatedAt": "2026-12-14T10:10:28.432748+00:00"
+}

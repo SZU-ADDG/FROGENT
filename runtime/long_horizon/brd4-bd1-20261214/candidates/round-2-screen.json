@@ -1,0 +1,104 @@
+[
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.418,
+    "core_rmsd_angstrom": 0.7292537607367408,
+    "pyrrolidine_n_displacement_angstrom": 1.5413596490101136
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.987,
+    "core_rmsd_angstrom": 0.7859095987650488,
+    "pyrrolidine_n_displacement_angstrom": 3.023089672912714
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -7.74,
+    "core_rmsd_angstrom": 0.7342228339990151,
+    "pyrrolidine_n_displacement_angstrom": 1.512110426270983
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "score": -7.354
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "score": -7.395
+  },
+  {
+    "id": "r2_hydroxymethyl_cyclopropylethyl",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": false,
+    "score": -7.013
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWN",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.349,
+    "core_rmsd_angstrom": 0.788888349928548,
+    "oxolane_o_vs_parent_n_displacement_angstrom": 1.1270868922589177
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWN",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.598,
+    "core_rmsd_angstrom": 0.8567451599291525,
+    "oxolane_o_vs_parent_n_displacement_angstrom": 1.0750417197183308
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWN",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "rank": 1,
+    "score": -8.359,
+    "core_rmsd_angstrom": 0.7438416753499214,
+    "oxolane_o_vs_parent_n_displacement_angstrom": 1.1410697854689649
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWP",
+    "seed": 20261214,
+    "anchor_hbond": true,
+    "score": -8.151
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWP",
+    "seed": 20261215,
+    "anchor_hbond": true,
+    "score": -8.056
+  },
+  {
+    "id": "r2_hydroxymethyl_oxolane",
+    "structure": "6SWP",
+    "seed": 20261216,
+    "anchor_hbond": true,
+    "score": -7.539
+  }
+]

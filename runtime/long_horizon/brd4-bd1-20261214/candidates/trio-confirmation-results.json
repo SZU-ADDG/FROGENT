@@ -1,0 +1,62 @@
+[
+  {
+    "id": "trio_08_assigned",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "structure": "6SWQ",
+    "seed": 20261221,
+    "top1_score": -8.08,
+    "returned_poses": 9,
+    "anchor_hbond": true,
+    "binding_and_selectivity_status": "not_established_by_failed_reference_discriminator"
+  },
+  {
+    "id": "trio_08_assigned",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "structure": "6SWQ",
+    "seed": 20261222,
+    "top1_score": -8.367,
+    "returned_poses": 9,
+    "anchor_hbond": false,
+    "binding_and_selectivity_status": "not_established_by_failed_reference_discriminator"
+  },
+  {
+    "id": "trio_08_assigned",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "structure": "6SWQ",
+    "seed": 20261223,
+    "top1_score": -8.131,
+    "returned_poses": 9,
+    "anchor_hbond": true,
+    "binding_and_selectivity_status": "not_established_by_failed_reference_discriminator"
+  },
+  {
+    "id": "trio_08_assigned",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "structure": "6SWO",
+    "seed": 20261221,
+    "top1_score": -8.534,
+    "returned_poses": 9,
+    "anchor_hbond": false,
+    "binding_and_selectivity_status": "not_established_by_failed_reference_discriminator"
+  },
+  {
+    "id": "trio_08_assigned",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "structure": "6SWO",
+    "seed": 20261222,
+    "top1_score": -8.495,
+    "returned_poses": 9,
+    "anchor_hbond": false,
+    "binding_and_selectivity_status": "not_established_by_failed_reference_discriminator"
+  },
+  {
+    "id": "trio_08_assigned",
+    "inchikey": "NSYGNMVXNGAPEL-UHFFFAOYSA-N",
+    "structure": "6SWO",
+    "seed": 20261223,
+    "top1_score": -8.577,
+    "returned_poses": 9,
+    "anchor_hbond": false,
+    "binding_and_selectivity_status": "not_established_by_failed_reference_discriminator"
+  }
+]

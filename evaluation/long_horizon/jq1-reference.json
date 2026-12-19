@@ -1,0 +1,10 @@
+{
+  "compound": "JQ1_CCD_cation",
+  "source": "https://www.rcsb.org/ligand/JQ1",
+  "structure_source": "https://www.rcsb.org/structure/3MXF",
+  "source_descriptor": "OpenEye OEToolkits 1.7.0 canonical SMILES in the wwPDB Chemical Component Dictionary",
+  "smiles": "Cc1c(sc-2c1C(=N[C@H](c3[n+]2c(n[nH]3)C)CC(=O)OC(C)(C)C)c4ccc(cc4)Cl)C",
+  "inchikey": "DNVXATUJJDPFDM-KRWDZBQOSA-O",
+  "formal_charge": 1,
+  "interpretation": "Exact protonated CCD form used as an auxiliary chemical-form reference. Its docking does not validate the neutral JQ1 preparation or establish a pan-BET biological positive-control result."
+}

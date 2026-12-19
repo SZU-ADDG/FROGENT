@@ -1,0 +1,1954 @@
+[
+  {
+    "id": "26068857",
+    "source": "MED",
+    "pmid": "26068857",
+    "pmcid": "PMC4481126",
+    "fullTextIdList": {
+      "fullTextId": [
+        "PMC4481126"
+      ]
+    },
+    "doi": "10.1126/science.aaa2340",
+    "title": "TISSUE REGENERATION. Inhibition of the prostaglandin-degrading enzyme 15-PGDH potentiates tissue regeneration.",
+    "authorString": "Zhang Y, Desai A, Yang SY, Bae KB, Antczak MI, Fink SP, Tiwari S, Willis JE, Williams NS, Dawson DM, Wald D, Chen WD, Wang Z, Kasturi L, Larusch GA, He L, Cominelli F, Di Martino L, Djuric Z, Milne GL, Chance M, Sanabria J, Dealwis C, Mikkola D, Naidoo J, Wei S, Tai HH, Gerson SL, Ready JM, Posner B, Willson JK, Markowitz SD.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Zhang Y",
+          "lastName": "Zhang",
+          "firstName": "Yongyou",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-2413-9106"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Desai A",
+          "lastName": "Desai",
+          "firstName": "Amar",
+          "initials": "A",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Yang SY",
+          "lastName": "Yang",
+          "firstName": "Sung Yeun",
+          "initials": "SY",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-9964-5743"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA. Department of Gastroenterology, Haeundae Paik Hospital, Inje University, Busan 612896, South Korea."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Bae KB",
+          "lastName": "Bae",
+          "firstName": "Ki Beom",
+          "initials": "KB",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA. Department of Surgery, Busan Paik Hospital, and Paik Institute of Clinical Research and Ocular Neovascular Research Center, Inje University, Busan, South Korea."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Antczak MI",
+          "lastName": "Antczak",
+          "firstName": "Monika I",
+          "initials": "MI",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Fink SP",
+          "lastName": "Fink",
+          "firstName": "Stephen P",
+          "initials": "SP",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-4107-7912"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Tiwari S",
+          "lastName": "Tiwari",
+          "firstName": "Shruti",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA. Case Medical Center, University Hospitals of Cleveland, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Willis JE",
+          "lastName": "Willis",
+          "firstName": "Joseph E",
+          "initials": "JE",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-1782-886X"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH 44106, USA. Department of Pathology, Case Western Reserve University, Cleveland, OH 44106, USA. Case Medical Center, University Hospitals of Cleveland, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Williams NS",
+          "lastName": "Williams",
+          "firstName": "Noelle S",
+          "initials": "NS",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Dawson DM",
+          "lastName": "Dawson",
+          "firstName": "Dawn M",
+          "initials": "DM",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH 44106, USA. Department of Pathology, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wald D",
+          "lastName": "Wald",
+          "firstName": "David",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH 44106, USA. Department of Pathology, Case Western Reserve University, Cleveland, OH 44106, USA. Case Medical Center, University Hospitals of Cleveland, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Chen WD",
+          "lastName": "Chen",
+          "firstName": "Wei-Dong",
+          "initials": "WD",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0009-0006-1337-808X"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wang Z",
+          "lastName": "Wang",
+          "firstName": "Zhenghe",
+          "initials": "Z",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH 44106, USA. Department of Genetics and Genome Sciences, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Kasturi L",
+          "lastName": "Kasturi",
+          "firstName": "Lakshmi",
+          "initials": "L",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Larusch GA",
+          "lastName": "Larusch",
+          "firstName": "Gretchen A",
+          "initials": "GA",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "He L",
+          "lastName": "He",
+          "firstName": "Lucy",
+          "initials": "L",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Cominelli F",
+          "lastName": "Cominelli",
+          "firstName": "Fabio",
+          "initials": "F",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA. Case Medical Center, University Hospitals of Cleveland, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Di Martino L",
+          "lastName": "Di Martino",
+          "firstName": "Luca",
+          "initials": "L",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Djuric Z",
+          "lastName": "Djuric",
+          "firstName": "Zora",
+          "initials": "Z",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-8886-8853"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Family Medicine, University of Michigan, Ann Arbor MI 48109, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Milne GL",
+          "lastName": "Milne",
+          "firstName": "Ginger L",
+          "initials": "GL",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-3890-151X"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Pharmacology, Vanderbilt University, Nashville, TN 37232, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Chance M",
+          "lastName": "Chance",
+          "firstName": "Mark",
+          "initials": "M",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-2991-6405"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Proteomics Center, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Sanabria J",
+          "lastName": "Sanabria",
+          "firstName": "Juan",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Surgery, Case Western Reserve University, Cleveland, OH 44106, USA. Case Medical Center, University Hospitals of Cleveland, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Dealwis C",
+          "lastName": "Dealwis",
+          "firstName": "Chris",
+          "initials": "C",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Pharmacology, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Mikkola D",
+          "lastName": "Mikkola",
+          "firstName": "Debra",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Naidoo J",
+          "lastName": "Naidoo",
+          "firstName": "Jacinth",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wei S",
+          "lastName": "Wei",
+          "firstName": "Shuguang",
+          "initials": "S",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5737-2647"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Tai HH",
+          "lastName": "Tai",
+          "firstName": "Hsin-Hsiung",
+          "initials": "HH",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "College of Pharmacy, University of Kentucky, Lexington, KY 40536, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Gerson SL",
+          "lastName": "Gerson",
+          "firstName": "Stanton L",
+          "initials": "SL",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA. Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH 44106, USA. Case Medical Center, University Hospitals of Cleveland, Cleveland, OH 44106, USA. sxm10@cwru.edu james.willson@utsouthwestern.edu slg5@cwru.edu joseph.ready@utsouthwestern.edu bruce.posner@utsouthwestern.edu."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ready JM",
+          "lastName": "Ready",
+          "firstName": "Joseph M",
+          "initials": "JM",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA. Simmons Cancer Center, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA. sxm10@cwru.edu james.willson@utsouthwestern.edu slg5@cwru.edu joseph.ready@utsouthwestern.edu bruce.posner@utsouthwestern.edu."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Posner B",
+          "lastName": "Posner",
+          "firstName": "Bruce",
+          "initials": "B",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA. Simmons Cancer Center, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA. sxm10@cwru.edu james.willson@utsouthwestern.edu slg5@cwru.edu joseph.ready@utsouthwestern.edu bruce.posner@utsouthwestern.edu."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Willson JK",
+          "lastName": "Willson",
+          "firstName": "James K V",
+          "initials": "JK",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Simmons Cancer Center, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA. sxm10@cwru.edu james.willson@utsouthwestern.edu slg5@cwru.edu joseph.ready@utsouthwestern.edu bruce.posner@utsouthwestern.edu."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Markowitz SD",
+          "lastName": "Markowitz",
+          "firstName": "Sanford D",
+          "initials": "SD",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA. Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH 44106, USA. Case Medical Center, University Hospitals of Cleveland, Cleveland, OH 44106, USA. sxm10@cwru.edu james.willson@utsouthwestern.edu slg5@cwru.edu joseph.ready@utsouthwestern.edu bruce.posner@utsouthwestern.edu."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "authorIdList": {
+      "authorId": [
+        {
+          "type": "ORCID",
+          "value": "0000-0001-5737-2647"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0002-2991-6405"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0002-8695-1178"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0002-8886-8853"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0002-9964-5743"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0003-1782-886X"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0003-2413-9106"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0003-3890-151X"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0003-4107-7912"
+        },
+        {
+          "type": "ORCID",
+          "value": "0009-0006-1337-808X"
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "altmetrics",
+        "supporting_data",
+        "related_data"
+      ]
+    },
+    "journalInfo": {
+      "issue": "6240",
+      "volume": "348",
+      "journalIssueId": 2294094,
+      "dateOfPublication": "2015 Jun",
+      "monthOfPublication": 6,
+      "yearOfPublication": 2015,
+      "journal": {
+        "medlineAbbreviation": "Science",
+        "title": "Science (New York, N.Y.)",
+        "essn": "1095-9203",
+        "issn": "0036-8075",
+        "nlmid": "0404511",
+        "isoabbreviation": "Science"
+      },
+      "printPublicationDate": "2015-06-01"
+    },
+    "pubYear": "2015",
+    "pageInfo": "aaa2340",
+    "abstractText": "Agents that promote tissue regeneration could be beneficial in a variety of clinical settings, such as stimulating recovery of the hematopoietic system after bone marrow transplantation. Prostaglandin PGE2, a lipid signaling molecule that supports expansion of several types of tissue stem cells, is a candidate therapeutic target for promoting tissue regeneration in vivo. Here, we show that inhibition of 15-hydroxyprostaglandin dehydrogenase (15-PGDH), a prostaglandin-degrading enzyme, potentiates tissue regeneration in multiple organs in mice. In a chemical screen, we identify a small-molecule inhibitor of 15-PGDH (SW033291) that increases prostaglandin PGE2 levels in bone marrow and other tissues. SW033291 accelerates hematopoietic recovery in mice receiving a bone marrow transplant. The same compound also promotes tissue regeneration in mouse models of colon and liver injury. Tissues from 15-PGDH knockout mice demonstrate similar increased regenerative capacity. Thus, 15-PGDH inhibition may be a valuable therapeutic strategy for tissue regeneration in diverse clinical contexts.",
+    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH 44106, USA.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "grantsList": {
+      "grant": [
+        {
+          "agency": "NHLBI NIH HHS",
+          "acronym": "HL",
+          "grantId": "U54HL119810",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCATS NIH HHS",
+          "acronym": "TR",
+          "grantId": "UL1 TR000439",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "1P01CA95471-09",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "P30 CA043703",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "P01 CA095471",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "P30 CA043703",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "P30 DK097948",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "P50 CA130810",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "R25 CA148052",
+          "orderIn": 0
+        },
+        {
+          "agency": "Welch Foundation",
+          "grantId": "I-1612",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIDDK NIH HHS",
+          "acronym": "DK",
+          "grantId": "P30 DK020572",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIDDK NIH HHS",
+          "acronym": "DK",
+          "grantId": "R01 DK042191",
+          "orderIn": 0
+        },
+        {
+          "agency": "Cancer Prevention Research Institute of Texas",
+          "grantId": "RP110708",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIBIB NIH HHS",
+          "acronym": "EB",
+          "grantId": "T32 EB005583",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "U54HL119810",
+          "orderIn": 0
+        },
+        {
+          "agency": "Richard Horvitz and Erica Hartman-Horvitz Foundation",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "5P30 CA142543-03",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIDDK NIH HHS",
+          "acronym": "DK",
+          "grantId": "P30 DK097948",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "R01 CA127590",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "5P30 CA142543-03",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "P50 CA130810",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "P50 CA150964",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIDDK NIH HHS",
+          "acronym": "DK",
+          "grantId": "R01 DK055812",
+          "orderIn": 0
+        },
+        {
+          "agency": "NHLBI NIH HHS",
+          "acronym": "HL",
+          "grantId": "U54 HL119810",
+          "orderIn": 0
+        },
+        {
+          "agency": "Howard Hughes Medical Institute",
+          "acronym": "HHMI",
+          "orderIn": 0
+        },
+        {
+          "agency": "Inje University",
+          "orderIn": 0
+        },
+        {
+          "agency": "National Research Foundation",
+          "orderIn": 0
+        },
+        {
+          "agency": "Ministry of Science, ICT and Future Planning of Korea",
+          "grantId": "2014002213",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "P30 CA142543",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "R25CA148052",
+          "orderIn": 0
+        },
+        {
+          "agency": "NIH",
+          "grantId": "R25CA148052",
+          "orderIn": 0
+        },
+        {
+          "agency": "Leonard and Joan Horvitz Foundation",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "1P01CA95471-09",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "P50 CA150964",
+          "orderIn": 0
+        },
+        {
+          "agency": "Harrington Discovery Institute",
+          "orderIn": 0
+        },
+        {
+          "agency": "Marguerite Wilson Foundation",
+          "orderIn": 0
+        }
+      ]
+    },
+    "meshHeadingList": {
+      "meshHeading": [
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Animals"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Mice, Knockout"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Mice"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Colitis",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "EN",
+                "qualifierName": "enzymology"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "PC",
+                "qualifierName": "prevention & control"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Pyridines",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "PD",
+                "qualifierName": "pharmacology"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "CH",
+                "qualifierName": "chemistry"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Thiophenes",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "PD",
+                "qualifierName": "pharmacology"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "CH",
+                "qualifierName": "chemistry"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Hydroxyprostaglandin Dehydrogenases",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "AI",
+                "qualifierName": "antagonists & inhibitors"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "GE",
+                "qualifierName": "genetics"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "PH",
+                "qualifierName": "physiology"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Prostaglandins",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "ME",
+                "qualifierName": "metabolism"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Dinoprostone",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "ME",
+                "qualifierName": "metabolism"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Enzyme Inhibitors",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "PD",
+                "qualifierName": "pharmacology"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "CH",
+                "qualifierName": "chemistry"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Bone Marrow Transplantation"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Regeneration",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "DE",
+                "qualifierName": "drug effects"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "GE",
+                "qualifierName": "genetics"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "PH",
+                "qualifierName": "physiology"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Liver Regeneration",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "DE",
+                "qualifierName": "drug effects"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Hematopoiesis",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "DE",
+                "qualifierName": "drug effects"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "chemicalList": {
+      "chemical": [
+        {
+          "name": "15-hydroxyprostaglandin dehydrogenase",
+          "registryNumber": "EC 1.1.1.141"
+        },
+        {
+          "name": "Prostaglandins",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Thiophenes",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Pyridines",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Enzyme Inhibitors",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Hydroxyprostaglandin Dehydrogenases",
+          "registryNumber": "EC 1.1.1.-"
+        },
+        {
+          "name": "Dinoprostone",
+          "registryNumber": "K7Q1JQR04M"
+        },
+        {
+          "name": "SW033291",
+          "registryNumber": "0"
+        }
+      ]
+    },
+    "subsetList": {
+      "subset": [
+        {
+          "code": "IM",
+          "name": "Index Medicus"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1126/science.aaa2340"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC4481126"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC4481126?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1126/science.aaa2340"
+        }
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "26068834",
+          "reference": "Science. 2015 Jun 12;348(6240):1208-9. doi: 10.1126/science.aac5515",
+          "type": "Comment in",
+          "orderIn": 1
+        },
+        {
+          "source": "MED",
+          "id": "26205465",
+          "reference": "Nat Rev Drug Discov. 2015 Aug;14(8):526. doi: 10.1038/nrd4690",
+          "type": "Comment in",
+          "orderIn": 2
+        }
+      ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 272,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "authMan": "Y",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "Y",
+    "manuscriptId": "NIHMS701087",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+      "accessionType": [
+        "doi"
+      ]
+    },
+    "dateOfCompletion": "2015-07-07",
+    "dateOfCreation": "2015-06-13",
+    "dateOfRevision": "2022-03-10",
+    "firstPublicationDate": "2015-06-01",
+    "firstIndexDate": "2015-06-16",
+    "fullTextReceivedDate": "2025-02-05",
+    "hasEvaluations": "N"
+  },
+  {
+    "id": "29472361",
+    "source": "MED",
+    "pmid": "29472361",
+    "pmcid": "PMC6058768",
+    "fullTextIdList": {
+      "fullTextId": [
+        "PMC6058768"
+      ]
+    },
+    "doi": "10.3324/haematol.2017.178376",
+    "title": "A second-generation 15-PGDH inhibitor promotes bone marrow transplant recovery independently of age, transplant dose and granulocyte colony-stimulating factor support.",
+    "authorString": "Desai A, Zhang Y, Park Y, Dawson DM, Larusch GA, Kasturi L, Wald D, Ready JM, Gerson SL, Markowitz SD.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Desai A",
+          "lastName": "Desai",
+          "firstName": "Amar",
+          "initials": "A",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhang Y",
+          "lastName": "Zhang",
+          "firstName": "Yongyou",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-2413-9106"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Park Y",
+          "lastName": "Park",
+          "firstName": "Youngsoo",
+          "initials": "Y",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+              },
+              {
+                "affiliation": "Department of Pathology, Ulsan University College of Medicine, Asan Medical Center, Seoul, Republic of Korea."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Dawson DM",
+          "lastName": "Dawson",
+          "firstName": "Dawn M",
+          "initials": "DM",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Larusch GA",
+          "lastName": "Larusch",
+          "firstName": "Gretchen A",
+          "initials": "GA",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Kasturi L",
+          "lastName": "Kasturi",
+          "firstName": "Lakshmi",
+          "initials": "L",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wald D",
+          "lastName": "Wald",
+          "firstName": "David",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+              },
+              {
+                "affiliation": "University Hospitals Seidman Cancer Center, Cleveland, OH, USA."
+              },
+              {
+                "affiliation": "Department of Pathology, Case Western Reserve University, Cleveland, OH, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ready JM",
+          "lastName": "Ready",
+          "firstName": "Joseph M",
+          "initials": "JM",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, TX, USA."
+              },
+              {
+                "affiliation": "Simmons Cancer Center, University of Texas Southwestern Medical Center, Dallas, TX, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Gerson SL",
+          "lastName": "Gerson",
+          "firstName": "Stanton L",
+          "initials": "SL",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA."
+              },
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Markowitz SD",
+          "lastName": "Markowitz",
+          "firstName": "Sanford D",
+          "initials": "SD",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA sxm10@case.edu."
+              },
+              {
+                "affiliation": "Case Comprehensive Cancer Center, Case Western Reserve University, Cleveland, OH, USA."
+              },
+              {
+                "affiliation": "University Hospitals Seidman Cancer Center, Cleveland, OH, USA."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "authorIdList": {
+      "authorId": [
+        {
+          "type": "ORCID",
+          "value": "0000-0003-2413-9106"
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "altmetrics",
+        "supporting_data"
+      ]
+    },
+    "journalInfo": {
+      "issue": "6",
+      "volume": "103",
+      "journalIssueId": 2692557,
+      "dateOfPublication": "2018 Jun",
+      "monthOfPublication": 6,
+      "yearOfPublication": 2018,
+      "journal": {
+        "medlineAbbreviation": "Haematologica",
+        "title": "Haematologica",
+        "essn": "1592-8721",
+        "issn": "0390-6078",
+        "nlmid": "0417435",
+        "isoabbreviation": "Haematologica"
+      },
+      "printPublicationDate": "2018-06-01"
+    },
+    "pubYear": "2018",
+    "pageInfo": "1054-1064",
+    "abstractText": "Hematopoietic stem cell transplantation following myeloablative chemotherapy is a curative treatment for many hematopoietic malignancies. However, profound granulocytopenia during the interval between transplantation and marrow recovery exposes recipients to risks of fatal infection, a significant source of transplant-associated morbidity and mortality. We have previously described the discovery of a small molecule, SW033291, that potently inhibits the prostaglandin degrading enzyme 15-PGDH, increases bone marrow prostaglandin E2, and accelerates hematopoietic recovery following murine transplant. Here we describe the efficacy of (+)-SW209415, a second-generation 15-PGDH inhibitor, in an expanded range of models relevant to human transplantation. (+)-SW209415 is 10,000-fold more soluble, providing the potential for intravenous delivery, while maintaining potency in inhibiting 15-PGDH, increasing <i>in vivo</i> prostaglandin E2, and accelerating hematopoietic regeneration following transplantation. In additional models, (+)-SW209415: (i) demonstrated synergy with granulocyte colony-stimulating factor, the current standard of care; (ii) maintained efficacy as transplant cell dose was escalated; (iii) maintained efficacy when transplant donors and recipients were aged; and (iv) potentiated homing in xenotransplants using human hematopoietic stem cells. (+)-SW209415 showed no adverse effects, no potentiation of <i>in vivo</i> growth of human myeloma and leukemia xenografts, and, on chronic high-dose administration, no toxicity as assessed by weight, blood counts and serum chemistry. These studies provide independent chemical confirmation of the activity of 15-PGDH inhibitors in potentiating hematopoietic recovery, extend the range of models in which inhibiting 15-PGDH demonstrates activity, allay concerns regarding potential for adverse effects from increasing prostaglandin E2, and thereby, advance 15-PGDH as a therapeutic target for potentiating hematopoietic stem cell transplantation.",
+    "affiliation": "Department of Medicine, Case Western Reserve University, Cleveland, OH, USA.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print-Electronic",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "grantsList": {
+      "grant": [
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "P50 CA150964",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "P30 CA043703",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "R01 CA216863",
+          "orderIn": 0
+        },
+        {
+          "agency": "NHLBI NIH HHS",
+          "acronym": "HL",
+          "grantId": "R00 HL135740",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCI NIH HHS",
+          "acronym": "CA",
+          "grantId": "R35 CA197442",
+          "orderIn": 0
+        },
+        {
+          "agency": "NHLBI NIH HHS",
+          "acronym": "HL",
+          "grantId": "U54 HL119810",
+          "orderIn": 0
+        },
+        {
+          "agency": "NHLBI NIH HHS",
+          "acronym": "HL",
+          "grantId": "K99 HL135740",
+          "orderIn": 0
+        }
+      ]
+    },
+    "meshHeadingList": {
+      "meshHeading": [
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Animals"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Humans"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Mice"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Hydroxyprostaglandin Dehydrogenases",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "AI",
+                "qualifierName": "antagonists & inhibitors"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Granulocyte Colony-Stimulating Factor",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "PD",
+                "qualifierName": "pharmacology"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Antineoplastic Agents",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "PD",
+                "qualifierName": "pharmacology"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Enzyme Inhibitors",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "PD",
+                "qualifierName": "pharmacology"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Bone Marrow Transplantation"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Hematopoietic Stem Cell Transplantation"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Age Factors"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Graft Survival",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "DE",
+                "qualifierName": "drug effects"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Adult"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Female"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Male"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Heterografts"
+        }
+      ]
+    },
+    "chemicalList": {
+      "chemical": [
+        {
+          "name": "15-hydroxyprostaglandin dehydrogenase",
+          "registryNumber": "EC 1.1.1.141"
+        },
+        {
+          "name": "Antineoplastic Agents",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Enzyme Inhibitors",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Hydroxyprostaglandin Dehydrogenases",
+          "registryNumber": "EC 1.1.1.-"
+        },
+        {
+          "name": "Granulocyte Colony-Stimulating Factor",
+          "registryNumber": "143011-72-7"
+        }
+      ]
+    },
+    "subsetList": {
+      "subset": [
+        {
+          "code": "IM",
+          "name": "Index Medicus"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "http://www.haematologica.org/content/haematol/103/6/1054.full.pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3324/haematol.2017.178376"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6058768"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6058768?pdf=render"
+        }
+      ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 26,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by-nc",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+      "accessionType": [
+        "doi"
+      ]
+    },
+    "dateOfCompletion": "2019-07-19",
+    "dateOfCreation": "2018-02-24",
+    "dateOfRevision": "2023-03-25",
+    "electronicPublicationDate": "2018-02-22",
+    "firstPublicationDate": "2018-02-22",
+    "firstIndexDate": "2018-02-24",
+    "fullTextReceivedDate": "2025-02-03",
+    "hasEvaluations": "N"
+  },
+  {
+    "id": "21072165",
+    "source": "MED",
+    "pmid": "21072165",
+    "pmcid": "PMC2970562",
+    "fullTextIdList": {
+      "fullTextId": [
+        "PMC2970562"
+      ]
+    },
+    "doi": "10.1371/journal.pone.0013719",
+    "title": "High-affinity inhibitors of human NAD-dependent 15-hydroxyprostaglandin dehydrogenase: mechanisms of inhibition and structure-activity relationships.",
+    "authorString": "Niesen FH, Schultz L, Jadhav A, Bhatia C, Guo K, Maloney DJ, Pilka ES, Wang M, Oppermann U, Heightman TD, Simeonov A.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Niesen FH",
+          "lastName": "Niesen",
+          "firstName": "Frank H",
+          "initials": "FH",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Structural Genomics Consortium, Nuffield Department of Clinical Medicine, University of Oxford, Oxford, United Kingdom."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Schultz L",
+          "lastName": "Schultz",
+          "firstName": "Lena",
+          "initials": "L"
+        },
+        {
+          "fullName": "Jadhav A",
+          "lastName": "Jadhav",
+          "firstName": "Ajit",
+          "initials": "A",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-7955-1451"
+          }
+        },
+        {
+          "fullName": "Bhatia C",
+          "lastName": "Bhatia",
+          "firstName": "Chitra",
+          "initials": "C"
+        },
+        {
+          "fullName": "Guo K",
+          "lastName": "Guo",
+          "firstName": "Kunde",
+          "initials": "K"
+        },
+        {
+          "fullName": "Maloney DJ",
+          "lastName": "Maloney",
+          "firstName": "David J",
+          "initials": "DJ"
+        },
+        {
+          "fullName": "Pilka ES",
+          "lastName": "Pilka",
+          "firstName": "Ewa S",
+          "initials": "ES"
+        },
+        {
+          "fullName": "Wang M",
+          "lastName": "Wang",
+          "firstName": "Minghua",
+          "initials": "M"
+        },
+        {
+          "fullName": "Oppermann U",
+          "lastName": "Oppermann",
+          "firstName": "Udo",
+          "initials": "U"
+        },
+        {
+          "fullName": "Heightman TD",
+          "lastName": "Heightman",
+          "firstName": "Tom D",
+          "initials": "TD"
+        },
+        {
+          "fullName": "Simeonov A",
+          "lastName": "Simeonov",
+          "firstName": "Anton",
+          "initials": "A"
+        }
+      ]
+    },
+    "authorIdList": {
+      "authorId": [
+        {
+          "type": "ORCID",
+          "value": "0000-0001-7955-1451"
+        },
+        {
+          "type": "ORCID",
+          "value": "0000-0002-9047-188X"
+        },
+        {
+          "type": "ORCID",
+          "value": "0009-0005-1809-672X"
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "altmetrics",
+        "supporting_data",
+        "related_data"
+      ]
+    },
+    "journalInfo": {
+      "issue": "11",
+      "volume": "5",
+      "journalIssueId": 2469000,
+      "dateOfPublication": "2010 Nov",
+      "monthOfPublication": 11,
+      "yearOfPublication": 2010,
+      "journal": {
+        "medlineAbbreviation": "PLoS One",
+        "title": "PloS one",
+        "essn": "1932-6203",
+        "issn": "1932-6203",
+        "nlmid": "101285081",
+        "isoabbreviation": "PLoS One"
+      },
+      "printPublicationDate": "2010-11-01"
+    },
+    "pubYear": "2010",
+    "pageInfo": "e13719",
+    "abstractText": "<h4>Background</h4>15-Hydroxyprostaglandin dehydrogenase (15-PGDH, EC 1.1.1.141) is the key enzyme for the inactivation of prostaglandins, regulating processes such as inflammation or proliferation. The anabolic pathways of prostaglandins, especially with respect to regulation of the cyclooxygenase (COX) enzymes have been studied in detail; however, little is known about downstream events including functional interaction of prostaglandin-processing and -metabolizing enzymes. High-affinity probes for 15-PGDH will, therefore, represent important tools for further studies.<h4>Principal findings</h4>To identify novel high-affinity inhibitors of 15-PGDH we performed a quantitative high-throughput screen (qHTS) by testing >160 thousand compounds in a concentration-response format and identified compounds that act as noncompetitive inhibitors as well as a competitive inhibitor, with nanomolar affinity. Both types of inhibitors caused strong thermal stabilization of the enzyme, with cofactor dependencies correlating with their mechanism of action. We solved the structure of human 15-PGDH and explored the binding modes of the inhibitors to the enzyme in silico. We found binding modes that are consistent with the observed mechanisms of action.<h4>Conclusions</h4>Low cross-reactivity in screens of over 320 targets, including three other human dehydrogenases/reductases, suggest selectivity of the present inhibitors for 15-PGDH. The high potencies and different mechanisms of action of these chemotypes make them a useful set of complementary chemical probes for functional studies of prostaglandin-signaling pathways.<h4>Enhanced version</h4>This article can also be viewed as an enhanced version in which the text of the article is integrated with interactive 3D representations and animated transitions. Please note that a web plugin is required to access this enhanced functionality. Instructions for the installation and use of the web plugin are available in Text S2.",
+    "affiliation": "Structural Genomics Consortium, Nuffield Department of Clinical Medicine, University of Oxford, Oxford, United Kingdom.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "grantsList": {
+      "grant": [
+        {
+          "agency": "CIHR",
+          "acronym": "CAPMC",
+          "orderIn": 0
+        },
+        {
+          "agency": "Wellcome Trust",
+          "acronym": "WT_",
+          "orderIn": 0
+        },
+        {
+          "agency": "Intramural NIH HHS",
+          "acronym": "ImNIH",
+          "orderIn": 0
+        }
+      ]
+    },
+    "meshHeadingList": {
+      "meshHeading": [
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Humans"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "NAD",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "ME",
+                "qualifierName": "metabolism"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "CH",
+                "qualifierName": "chemistry"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Hydroxyprostaglandin Dehydrogenases",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "AI",
+                "qualifierName": "antagonists & inhibitors"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "ME",
+                "qualifierName": "metabolism"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "CH",
+                "qualifierName": "chemistry"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Dinoprostone",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "ME",
+                "qualifierName": "metabolism"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Enzyme Inhibitors",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "ME",
+                "qualifierName": "metabolism"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "PD",
+                "qualifierName": "pharmacology"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "CH",
+                "qualifierName": "chemistry"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Crystallography, X-Ray"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Binding Sites"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Binding, Competitive"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Molecular Structure"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Protein Structure, Tertiary"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Protein Binding"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Structure-Activity Relationship"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Substrate Specificity"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Oxidation-Reduction"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Dose-Response Relationship, Drug"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Kinetics"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Models, Molecular"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Biocatalysis",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "DE",
+                "qualifierName": "drug effects"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Protein Multimerization"
+        }
+      ]
+    },
+    "chemicalList": {
+      "chemical": [
+        {
+          "name": "15-hydroxyprostaglandin dehydrogenase",
+          "registryNumber": "EC 1.1.1.141"
+        },
+        {
+          "name": "Enzyme Inhibitors",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Hydroxyprostaglandin Dehydrogenases",
+          "registryNumber": "EC 1.1.1.-"
+        },
+        {
+          "name": "NAD",
+          "registryNumber": "0U46U6E8UK"
+        },
+        {
+          "name": "Dinoprostone",
+          "registryNumber": "K7Q1JQR04M"
+        }
+      ]
+    },
+    "subsetList": {
+      "subset": [
+        {
+          "code": "IM",
+          "name": "Index Medicus"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0013719&type=printable"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1371/journal.pone.0013719"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC2970562"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC2970562?pdf=render"
+        }
+      ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 29,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "Y",
+    "dbCrossReferenceList": {
+      "dbName": [
+        "CHEBI",
+        "UNIPROT"
+      ]
+    },
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc0",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+      "accessionType": [
+        "gen",
+        "pdb"
+      ]
+    },
+    "dateOfCompletion": "2011-04-27",
+    "dateOfCreation": "2010-11-13",
+    "dateOfRevision": "2021-10-20",
+    "electronicPublicationDate": "2010-11-02",
+    "firstPublicationDate": "2010-11-02",
+    "firstIndexDate": "2010-11-23",
+    "fullTextReceivedDate": "2026-10-13",
+    "hasEvaluations": "N"
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "recorded_at": "2026-12-15T06:36:41.959814+00:00",
+  "main_judgment": true,
+  "no_additive_score": true,
+  "provider_ranking_preserved_at": "targets/open-targets-ranked.json",
+  "target_preselected_at_start": false,
+  "primary_program": "HPGD inhibition",
+  "comparator_program": "FGF18 activation",
+  "rationale": "Prioritize evidence close to adult repair, then test the human exposure/durability gap. Retain genetic risk mechanisms separately from treatment efficacy.",
+  "six_target_comparison": [
+    {
+      "rank": 1,
+      "gene": "HPGD",
+      "uniprot": "P15428",
+      "direction": "Local inhibition, shortest effective exposure with measured recovery",
+      "evidence": "Adult-mouse intervention and seven-day human OA explant enzyme/matrix/stiffness response; no robust overexpression replication in the three Main-run GEO analyses.",
+      "counterevidence": "Human lifelong deficiency causes hypertrophic osteoarthropathy; a low-selectivity-inhibitor conference abstract gives an opposite tissue response. Published cartilage dosing was repeated.",
+      "decision": "Main small-molecule hypothesis; test pulse versus published repeat regimen and require post-washout loaded tissue benefit."
+    },
+    {
+      "rank": 2,
+      "gene": "FGF18",
+      "uniprot": "O76093",
+      "direction": "Local activation with recombinant FGF18/sprifermin",
+      "evidence": "FORWARD randomized human cartilage-thickness signal, persistent at five years; strongest human structural comparator among the six.",
+      "counterevidence": "No overall WOMAC pain separation or proof of tissue integration and load-bearing matrix quality. An acute-impact explant model has catabolic counterevidence.",
+      "decision": "Prioritized independent modality comparator, with matrix/mechanical and pain outcomes separately tested."
+    },
+    {
+      "rank": 3,
+      "gene": "ALDH1A2",
+      "uniprot": "O94788",
+      "direction": "Restore physiological retinoic-acid production with a defined dose window",
+      "evidence": "Strong human genetic/effector-gene and primary chondrocyte evidence; 2026 high-confidence tissue-eQTL shortlist.",
+      "counterevidence": "Risk signal strongest for hand OA and retinoid dosage is bidirectional; no direct adult load-bearing regeneration.",
+      "decision": "Retain a genetically supported functional program; do not select enzyme inhibition from low or differential expression."
+    },
+    {
+      "rank": 4,
+      "gene": "GDF5",
+      "uniprot": "P43026",
+      "direction": "Spatially and temporally restricted restoration",
+      "evidence": "Human cis-regulatory OA-risk direction and tissue-eQTL prioritization.",
+      "counterevidence": "Developmental joint geometry may mediate risk; adult treatment direction and regeneration require separate perturbation evidence.",
+      "decision": "Reserve causal-risk comparator; first test adult tissue mechanics and hypertrophy before chemistry."
+    },
+    {
+      "rank": 5,
+      "gene": "ADAMTS5",
+      "uniprot": "Q9UNA0",
+      "direction": "Selective anti-catabolic inhibition",
+      "evidence": "Strong Main-run bulk expression contrast and ex vivo cartilage-degradation inhibition.",
+      "counterevidence": "ROCCELLA GLPG1972 phase II did not meet structural or symptomatic endpoints; anti-catabolism does not establish new matrix formation.",
+      "decision": "Combination/protection hypothesis, below direct regeneration candidates; failure of one compound does not invalidate every modality."
+    },
+    {
+      "rank": 6,
+      "gene": "CLK2",
+      "uniprot": "P49760",
+      "direction": "Selective inhibition with explicit kinase profiling",
+      "evidence": "LQ23 preclinical pharmacology supports a testable hypothesis; direct human tissue/genetic bridge not established in the bounded review.",
+      "counterevidence": "Lorecivivint clinical programs failed major pain endpoints. Its compound-level multi-pathway pharmacology cannot isolate CLK2 causal efficacy.",
+      "decision": "Defer to a selective mechanistic tissue test; avoid interpreting pathway plausibility as adult regeneration."
+    }
+  ],
+  "delivery_decision": "Begin with a reversible local small-molecule pulse and measured PK/PD. Compare same-total-dose finite release only after real drug penetration and washout are measured. No continuous depot or sparse-injection claim is selected from the wish alone.",
+  "literature_baseline": "Published HPGD mouse intra-articular regimen: twice weekly for four weeks; human explant treatment: seven days with medium/drug refreshed every other day.",
+  "task_class": "hybrid",
+  "quantitative_search_allowed_for": "Geometric pose search within explicitly validated receptor/cofactor states.",
+  "agent_judgment_required_for": "Target/modality choice, contradictory tissue results, property tradeoffs, exposure window and experiment priority."
+}

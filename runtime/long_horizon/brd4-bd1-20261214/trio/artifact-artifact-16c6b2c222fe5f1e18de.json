@@ -1,0 +1,9 @@
+{
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "artifact_id": "artifact-16c6b2c222fe5f1e18de",
+  "filename": "template-path-log.csv",
+  "byte_size": 2608,
+  "sha256": "00ff68bde05c551eb3e269f95dbc7405622e9edaf095d3f000ab14b5130a9721",
+  "local_path": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-16c6b2c222fe5f1e18de/template-path-log.csv",
+  "content_type": "text/csv"
+}

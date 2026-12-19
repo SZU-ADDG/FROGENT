@@ -1,0 +1,13 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 3337839,
+        "MolecularFormula": "C21H20N2OS3",
+        "SMILES": "CCCCS(=O)C1=C(C2=C(S1)N=C(C=C2C3=CC=CC=C3)C4=CC=CS4)N",
+        "ConnectivitySMILES": "CCCCS(=O)C1=C(C2=C(S1)N=C(C=C2C3=CC=CC=C3)C4=CC=CS4)N",
+        "InChIKey": "LCYAYKSMOVLVRL-UHFFFAOYSA-N"
+      }
+    ]
+  }
+}

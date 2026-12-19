@@ -1,0 +1,7 @@
+{
+  "pose_count": 1077,
+  "all_exact_canonical_smiles_and_inchikey_pass": true,
+  "all_defined_stereocenters_match_3D": true,
+  "standard_inchikey_alone_used": false,
+  "scope": "All independently restored output poses; unspecified stereocenters remain unspecified. Exact canonical SMILES additionally distinguishes protonation sites merged by Standard InChI."
+}

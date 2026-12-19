@@ -1,0 +1,32 @@
+PRIMARY SOURCE NOTES — Gilan et al., Science 2020
+
+Citation
+Omer Gilan et al. “Selective targeting of BD1 and BD2 of the BET proteins in cancer and immunoinflammation.” Science. 2020;368(6489):387–394. DOI: 10.1126/science.aaz8455. PMID: 32193360. PMCID: PMC7610820.
+Official record: https://pmc.ncbi.nlm.nih.gov/articles/PMC7610820/
+DOI: https://doi.org/10.1126/science.aaz8455
+Accessible author manuscript page: https://www.researchgate.net/publication/340045775_Selective_targeting_of_BD1_and_BD2_of_the_BET_proteins_in_cancer_and_immunoinflammation
+
+Text access
+The official PMC page returned a reCAPTCHA interstitial. The author's manuscript PDF was available through the ResearchGate author-content page (22 pages; text layer returned). The main article's design, structural rationale, biological results, discussion, and reference/data-availability sections were read from the returned text. Subsequent page-range requests for the remaining method/supplement pages intermittently failed. This file is a source-linked evidence note, not a full-text reproduction.
+
+Verified experimental context and measurements
+- GSK778 is iBET-BD1; GSK046 is iBET-BD2. Gilan et al. profiled individual BET bromodomains by TR-FRET and checked BRD4 BD1/BD2 selectivity by SPR; they also describe orthogonal cellular checks.
+- GSK778: BRD4 BD1 IC50 41 nM and 143-fold preference over BRD4 BD2 by TR-FRET; BRD4 BD1 Kd 19 nM and 131-fold preference over BRD4 BD2 by SPR. The exact TR-FRET and SPR figures are reiterated in the full text of Modukuri et al. 2022, which cites Gilan et al. The Gilan main text itself states at least 130-fold selectivity by SPR.
+- GSK046: greater than 300-fold preference for BRD4 BD2 over BRD4 BD1 by SPR. No absolute BRD4 BD2 potency is transcribed here because it was not exposed in the accessible text slice.
+- Structures reported: 6SWN, BRD4 BD1 with GSK778; 6SWO, BRD2 BD2 with GSK778; 6SWP, BRD2 BD2 with GSK046; 6SWQ, BRD4 BD1 with GSK046.
+
+Structural rationale reported by the authors
+- The GSK778 pyrrolidine is supported by a water-mediated network involving BRD4 BD1 Asp144 and Asp145. Asp144 is constrained through hydrogen bonding to Lys141. The BRD2 BD2 comparison has His433 and Pro430 at the homologous positions, changing the environment needed for the BD1 network.
+- In BRD2 BD2, GSK046's benzyl and cyclohexylamide groups pack against Pro430 and His433. In BRD4 BD1, GSK046 does not make significant contacts with the corresponding Lys141 and Asp144 side chains.
+- These interactions are specific reported structural observations; they are not docking-score measurements.
+
+Biological rationale and contrary evidence
+- BD1 inhibition broadly reproduced pan-BET effects in the cancer models studied, including growth inhibition and altered established transcription programs.
+- BD2 inhibition was weaker in those cancer assays but inhibited stimulus-induced transcription after IFN-gamma or PMA stimulation and showed immunomodulatory activity in primary-cell and animal models. This is contrary evidence to treating BD2 as biologically irrelevant or as a universal negative control.
+- Gilan et al. report that the GSK778/GSK046 probes had little binding to bromodomains outside BET in their profiling; cellular effects still depend on exposure and assay context.
+
+Design/SAR note
+The main text links GSK778's selectivity to structure-guided addition of the pyrrolidine interaction pattern to an I-BET151-related template. Detailed synthetic procedures are in supplementary material and were not fully retrieved in this pass.
+
+Use in the current case
+The parent uses 6SWN (BRD4 BD1) against 6SWP (BRD2 BD2). This pair can test whether the workflow distinguishes the two known ligand-pocket contexts. Because both the bromodomain and BET paralog change, a score contrast from this pair cannot establish BRD4 BD1-versus-BD2 selectivity.

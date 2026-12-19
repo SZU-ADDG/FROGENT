@@ -1,0 +1,20 @@
+[
+  {
+    "id": "r1_hydroxymethyl_para_aza_cation",
+    "inchikey": "IWXKHISHZFAQEX-MJGOQNOKSA-O",
+    "prediction": {
+      "AMES": 0.2296885848045349,
+      "CYP2D6_Veith": 0.17983559891581535,
+      "CYP3A4_Veith": 0.8486255168914795,
+      "DILI": 0.6126807868480683,
+      "PAMPA_NCATS": 0.6912274420261383,
+      "Pgp_Broccatelli": 0.6044714331626893,
+      "hERG": 0.95159010887146,
+      "Caco2_Wang": -5.856859518455851,
+      "Clearance_Hepatocyte_AZ": -15.53436880600741,
+      "Clearance_Microsome_AZ": 24.277678613393235,
+      "PPBR_AZ": 75.61243039611125,
+      "Solubility_AqSolDB": -1.2511596776194427
+    }
+  }
+]

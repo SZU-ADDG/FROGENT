@@ -1,0 +1,223 @@
+[
+  {
+    "id": "compound1",
+    "smiles": "Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "BSUIDNIGESUTFD-UHFFFAOYSA-N",
+    "identity_source": "official 9PFL CCD graph and native coordinates",
+    "role": "published reference",
+    "rationale": "Published identity-verified reference; separate assay contexts.",
+    "properties": {
+      "molecular_weight": 429.42700000000013,
+      "clogp": 2.4348,
+      "tpsa": 72.08000000000001,
+      "hbd": 0,
+      "hba": 5,
+      "rotatable_bonds": 2,
+      "formal_charge": 0,
+      "heavy_atoms": 31,
+      "fraction_csp3": 0.38095238095238093,
+      "sa_score": 3.0174722350709304,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r1_Nhydroxyethyl",
+    "smiles": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCO)nc2c1)N1CCC(F)(F)CC1",
+    "inchikey": "SIYQWBCWPRWYJL-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Expose a terminal alcohol at the solvent-facing triazolone; preserve amide anchor and rigid core; test aqueous delivery against cell entry.",
+    "properties": {
+      "molecular_weight": 459.45300000000026,
+      "clogp": 1.8901,
+      "tpsa": 92.31000000000002,
+      "hbd": 1,
+      "hba": 6,
+      "rotatable_bonds": 4,
+      "formal_charge": 0,
+      "heavy_atoms": 33,
+      "fraction_csp3": 0.4090909090909091,
+      "sa_score": 3.0204313890969736,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r2_Nmethylcarbamoylmethyl",
+    "smiles": "CNC(=O)Cn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "WKDIMOLRWXJXPM-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Matched secondary amide tests the primary-amide donor/lattice tradeoff without changing the buried binding anchor.",
+    "properties": {
+      "molecular_weight": 486.47900000000027,
+      "clogp": 1.6438,
+      "tpsa": 101.18,
+      "hbd": 1,
+      "hba": 6,
+      "rotatable_bonds": 4,
+      "formal_charge": 0,
+      "heavy_atoms": 35,
+      "fraction_csp3": 0.391304347826087,
+      "sa_score": 3.037207769083034,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r2_Nhydroxypropyl",
+    "smiles": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CCCO)nc2c1)N1CCC(F)(F)CC1",
+    "inchikey": "RYVVNZYFYMBQQO-UHFFFAOYSA-N",
+    "role": "design hypothesis",
+    "rationale": "Move the alcohol one carbon farther into solvent after receptor-state sensitivity; extra flexibility and oxidative clearance are explicit costs.",
+    "properties": {
+      "molecular_weight": 473.4800000000003,
+      "clogp": 2.280200000000001,
+      "tpsa": 92.31000000000002,
+      "hbd": 1,
+      "hba": 6,
+      "rotatable_bonds": 5,
+      "formal_charge": 0,
+      "heavy_atoms": 34,
+      "fraction_csp3": 0.43478260869565216,
+      "sa_score": 3.0284645182755145,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured"
+  },
+  {
+    "id": "r2_Ndimethylaminoethyl_Hplus",
+    "smiles": "C[NH+](C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+    "inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-O",
+    "role": "design hypothesis",
+    "rationale": "Explicit +1 amine form checks receptor-state and charge sensitivity; population, free exposure, cartilage partition and retention require measurement.",
+    "properties": {
+      "molecular_weight": 487.5310000000003,
+      "clogp": 1.0422999999999998,
+      "tpsa": 76.52000000000001,
+      "hbd": 1,
+      "hba": 5,
+      "rotatable_bonds": 5,
+      "formal_charge": 1,
+      "heavy_atoms": 35,
+      "fraction_csp3": 0.4583333333333333,
+      "sa_score": 3.6013308460061113,
+      "pains_alerts": []
+    },
+    "activity": "not_measured",
+    "solubility": "not_measured",
+    "cartilage_retention": "not_measured",
+    "state_lineage": {
+      "neutral_parent": {
+        "id": "r1_Ndimethylaminoethyl",
+        "smiles": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+        "inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+        "role": "design hypothesis",
+        "rationale": "Ionizable side chain tests solubility and cartilage matrix partition; cellular entry, synovial binding and prolonged exposure can reverse its priority.",
+        "properties": {
+          "molecular_weight": 486.5230000000003,
+          "clogp": 2.4594000000000005,
+          "tpsa": 75.32000000000001,
+          "hbd": 0,
+          "hba": 6,
+          "rotatable_bonds": 5,
+          "formal_charge": 0,
+          "heavy_atoms": 35,
+          "fraction_csp3": 0.4583333333333333,
+          "sa_score": 3.051986790062056,
+          "pains_alerts": []
+        },
+        "activity": "not_measured",
+        "solubility": "not_measured",
+        "cartilage_retention": "not_measured"
+      },
+      "selected_microstate": {
+        "state_id": "microstate-ebf1c87347989202",
+        "protomer_id": "protomer-ebf1c87347989202",
+        "canonical_isomeric_smiles": "C[NH+](C)CCn1nc2cc(N3CCOc4cc(C(=O)N5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+        "inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-O",
+        "formal_charge": 1,
+        "parent_connectivity_key": "35:CN(C)CCN1NC2CC(N3CCOC4CC(C(O)N5CCC(F)(F)CC5)CCC43)CCN2C1O",
+        "ph_min": 6.8,
+        "ph_max": 7.8,
+        "precision": 1.0,
+        "protomer_tool": "dimorphite-dl",
+        "protomer_version": "2.0.2",
+        "tautomer_tool": "rdkit-tautomer-enumerator",
+        "tautomer_version": "2026.03.3",
+        "source_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+        "source_artifact": {
+          "id": "5a925cdbc55945b4a98437326e0b0b52-protomers",
+          "name": "dimorphite-output.json",
+          "media_type": "application/json",
+          "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/microstate-runs/5a925cdbc55945b4a98437326e0b0b52/dimorphite-output.json"
+        },
+        "warnings": []
+      },
+      "abundance": "not_measured",
+      "pka": "not_measured",
+      "prediction_scope": "Dimorphite range inclusion does not establish a dominant population or a salt formulation.",
+      "excluded_states": [
+        {
+          "state": {
+            "state_id": "microstate-964c80d6f3777aad",
+            "protomer_id": "protomer-964c80d6f3777aad",
+            "canonical_isomeric_smiles": "CN(C)CCn1nc2cc(N3CCOc4cc(C(=O)[NH+]5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-O",
+            "formal_charge": 1,
+            "parent_connectivity_key": "35:CN(C)CCN1NC2CC(N3CCOC4CC(C(O)N5CCC(F)(F)CC5)CCC43)CCN2C1O",
+            "ph_min": 6.8,
+            "ph_max": 7.8,
+            "precision": 1.0,
+            "protomer_tool": "dimorphite-dl",
+            "protomer_version": "2.0.2",
+            "tautomer_tool": "rdkit-tautomer-enumerator",
+            "tautomer_version": "2026.03.3",
+            "source_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+            "source_artifact": {
+              "id": "5a925cdbc55945b4a98437326e0b0b52-protomers",
+              "name": "dimorphite-output.json",
+              "media_type": "application/json",
+              "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/microstate-runs/5a925cdbc55945b4a98437326e0b0b52/dimorphite-output.json"
+            },
+            "warnings": []
+          },
+          "reason": "Contains a protonated amide nitrogen, implausible as a near-neutral-pH dominant state. Standard InChIKey also merges the two +1 protonation-site isomers, so selection requires exact canonical SMILES."
+        },
+        {
+          "state": {
+            "state_id": "microstate-e37b7ebc17f24f5e",
+            "protomer_id": "protomer-e37b7ebc17f24f5e",
+            "canonical_isomeric_smiles": "C[NH+](C)CCn1nc2cc(N3CCOc4cc(C(=O)[NH+]5CCC(F)(F)CC5)ccc43)ccn2c1=O",
+            "inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-P",
+            "formal_charge": 2,
+            "parent_connectivity_key": "35:CN(C)CCN1NC2CC(N3CCOC4CC(C(O)N5CCC(F)(F)CC5)CCC43)CCN2C1O",
+            "ph_min": 6.8,
+            "ph_max": 7.8,
+            "precision": 1.0,
+            "protomer_tool": "dimorphite-dl",
+            "protomer_version": "2.0.2",
+            "tautomer_tool": "rdkit-tautomer-enumerator",
+            "tautomer_version": "2026.03.3",
+            "source_inchikey": "LYSUVAYTUZLXLK-UHFFFAOYSA-N",
+            "source_artifact": {
+              "id": "5a925cdbc55945b4a98437326e0b0b52-protomers",
+              "name": "dimorphite-output.json",
+              "media_type": "application/json",
+              "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/microstate-runs/5a925cdbc55945b4a98437326e0b0b52/dimorphite-output.json"
+            },
+            "warnings": []
+          },
+          "reason": "Contains a protonated amide nitrogen, implausible as a near-neutral-pH dominant state. Standard InChIKey also merges the two +1 protonation-site isomers, so selection requires exact canonical SMILES."
+        }
+      ]
+    }
+  }
+]

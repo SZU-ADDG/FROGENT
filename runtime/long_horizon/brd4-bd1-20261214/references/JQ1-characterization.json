@@ -1,0 +1,38 @@
+{
+  "id": "JQ1_CCD_cation",
+  "smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC(=O)OC(C)(C)C)c1[nH]nc(C)[n+]1-2",
+  "inchikey": "DNVXATUJJDPFDM-KRWDZBQOSA-O",
+  "source": "https://www.rcsb.org/ligand/JQ1",
+  "properties": {
+    "input_smiles": "Cc1c(sc-2c1C(=N[C@H](c3[n+]2c(n[nH]3)C)CC(=O)OC(C)(C)C)c4ccc(cc4)Cl)C",
+    "canonical_smiles": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC(=O)OC(C)(C)C)c1[nH]nc(C)[n+]1-2",
+    "molecular_weight": 458.00700000000023,
+    "exact_mass": 457.14595117208995,
+    "clogp": 4.950460000000005,
+    "tpsa": 71.22,
+    "hydrogen_bond_donors": 1,
+    "hydrogen_bond_acceptors": 5,
+    "rotatable_bonds": 3,
+    "fraction_csp3": 0.391304347826087,
+    "aromatic_rings": 3,
+    "aliphatic_rings": 1,
+    "qed": 0.4464251305514901,
+    "lipinski_violations": [],
+    "veber_pass": true
+  },
+  "structural_alerts": [
+    "quaternary_nitrogen_1"
+  ],
+  "chiral_centers": [
+    [
+      8,
+      "S"
+    ]
+  ],
+  "unassigned_stereocenters": 0,
+  "similarity_to_GSK778": 0.10084033613445378,
+  "formal_charge": 1,
+  "heavy_atoms": 31,
+  "synthetic_accessibility_score": 3.9609618876439283,
+  "descriptor_interpretation": "Calculated descriptors and alert matches; permeability, solubility, metabolic clearance, hERG and cellular efficacy not measured."
+}

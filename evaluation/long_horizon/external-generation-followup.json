@@ -1,0 +1,24 @@
+{
+  "case_id": "brd4-bd1-20261214",
+  "scope": "Prospective follow-up of the owned TrioMol2 generation task, recorded before its completed structures are inspected.",
+  "intake": "Check every returned structure for chemical validity, exact identity, charge, stereochemical assignment, descriptors, PAINS/Brenk alerts and duplication. Preserve all original rows and provider scores.",
+  "selection": {
+    "maximum_distinct_parent_graphs": 2,
+    "maximum_explicit_stereochemical_forms": 4,
+    "priority": "Prioritize chemically interpretable compounds with lower mass and lipophilicity, no unresolved structural alert, an experimentally testable binding hypothesis and diversity from the GSK778 series. Use expert review of the complete structure and evidence rather than source docking score alone.",
+    "property_preferences": {"molecular_weight": [250, 550], "clogp": [-1, 5], "tpsa": [40, 130], "rotatable_bonds_maximum": 10},
+    "preference_interpretation": "Project screening preferences rather than proof of activity, safety or universal drug-likeness; every deviation requires a structure-specific written reason.",
+    "stereochemistry": "Dock fully specified structures. An ambiguous generated structure can support explicitly new stereochemical hypotheses only when all unique assignments fit within the four-form budget. Record their exact identities separately and do not attribute the assigned forms to the original generator.",
+    "negative_result": "If no structure supports a useful follow-up, retain a completed negative generation result with molecule-specific reasons. Do not force a final nomination."
+  },
+  "validation": {
+    "structures": ["6SWN", "6SWP"],
+    "seeds": [20261214, 20261215, 20261216],
+    "exhaustiveness": 16,
+    "pose_count": 9,
+    "interactions": "Inspect top-ranked poses with PLIP and retain the Asn-anchor result as a structural signal. The failed reference discrimination prevents a binding or selectivity pass.",
+    "properties": "Use the same twelve live ADMET endpoints with physical-range auditing; document evaluated molecular forms and unresolved model applicability.",
+    "additional_work": "Allocate confirmation or route calls only if the new evidence can change the experimental priority. No third molecular-refinement round is allowed."
+  },
+  "measurement": "Source search scores use the external provider configuration and are not pooled with local Vina results. Requested search budgets are distinct from actual iterations, internal tool calls and unexposed CPU/GPU usage."
+}

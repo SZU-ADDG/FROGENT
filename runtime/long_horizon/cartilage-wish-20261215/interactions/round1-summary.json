@@ -1,0 +1,135 @@
+[
+  {
+    "id": "r1_Nethyl",
+    "pdb": "9PFL",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138",
+      "TYR151"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/89189bb312d142c5ba3079fb92ae5b34/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Nethyl",
+    "pdb": "9PFM",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/d0614beb75914f9f8b71f2da90520b2d/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Nhydroxyethyl",
+    "pdb": "9PFL",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138",
+      "TYR151"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/417eb1c579234df387fe50ffa795b656/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Nhydroxyethyl",
+    "pdb": "9PFM",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/c88b1905be954286b4cbfdd0b0ad46db/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Nmethoxyethyl",
+    "pdb": "9PFL",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138",
+      "TYR151"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/902e3732dcdb4a0089def163945ba98e/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Nmethoxyethyl",
+    "pdb": "9PFM",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/ca1c96272423461c99d03950ed46de1c/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Ndifluoroethyl",
+    "pdb": "9PFL",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138",
+      "TYR151"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/5d0f4eea0d8a433f8a85fe08a03d7be8/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Ndifluoroethyl",
+    "pdb": "9PFM",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/fe0dd50ac2c540ab9527ce6b1a71c69e/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Ndimethylaminoethyl",
+    "pdb": "9PFL",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138",
+      "TYR151"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/d2b0bcedcc3c45c6989af67074782de1/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_Ndimethylaminoethyl",
+    "pdb": "9PFM",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/b72e00c58ad142d7a5c14dd71807e8ac/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_NH",
+    "pdb": "9PFL",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138",
+      "TYR151"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/145a17a03895407981fc68fa3ce97af4/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "r1_NH",
+    "pdb": "9PFM",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/dc4f6cc1bfd04501a28f8cbff9ac4ccf/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "compound1",
+    "pdb": "9PFL",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138",
+      "TYR151"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/7e44d9edb47743e9a9838c5f2d20b190/plip/selected-pose-with-native-NAD_report.xml"
+  },
+  {
+    "id": "SW209415",
+    "pdb": "9PFM",
+    "seed": 20261215,
+    "catalytic_anchor_hbonds": [
+      "SER138"
+    ],
+    "report": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/plip/8a02930aed364cc39f8a21cdcf443f48/plip/selected-pose-with-native-NAD_report.xml"
+  }
+]

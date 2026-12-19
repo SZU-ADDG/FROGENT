@@ -1,0 +1,332 @@
+[
+  {
+    "structure": "6SWN",
+    "compound": "GSK778",
+    "seed": 20261214,
+    "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+    "poses": [
+      {
+        "rank": 1,
+        "score": -7.917,
+        "heavy_atom_rmsd_angstrom": 1.0018593807365852
+      },
+      {
+        "rank": 2,
+        "score": -7.248,
+        "heavy_atom_rmsd_angstrom": 2.5619532362032382
+      },
+      {
+        "rank": 3,
+        "score": -7.065,
+        "heavy_atom_rmsd_angstrom": 7.603227356570234
+      },
+      {
+        "rank": 4,
+        "score": -7.026,
+        "heavy_atom_rmsd_angstrom": 2.931638975915961
+      },
+      {
+        "rank": 5,
+        "score": -6.962,
+        "heavy_atom_rmsd_angstrom": 5.352907177427408
+      },
+      {
+        "rank": 6,
+        "score": -6.548,
+        "heavy_atom_rmsd_angstrom": 7.925772286859357
+      },
+      {
+        "rank": 7,
+        "score": -6.492,
+        "heavy_atom_rmsd_angstrom": 7.770832608617042
+      },
+      {
+        "rank": 8,
+        "score": -6.42,
+        "heavy_atom_rmsd_angstrom": 6.932087784540652
+      },
+      {
+        "rank": 9,
+        "score": -6.37,
+        "heavy_atom_rmsd_angstrom": 7.683799299964393
+      }
+    ],
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "structure": "6SWN",
+    "compound": "GSK778",
+    "seed": 20261215,
+    "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.292,
+        "heavy_atom_rmsd_angstrom": 1.0831511633234066
+      },
+      {
+        "rank": 2,
+        "score": -8.166,
+        "heavy_atom_rmsd_angstrom": 1.6446847738735446
+      },
+      {
+        "rank": 3,
+        "score": -7.216,
+        "heavy_atom_rmsd_angstrom": 2.847968122951678
+      },
+      {
+        "rank": 4,
+        "score": -7.054,
+        "heavy_atom_rmsd_angstrom": 7.992830463310317
+      },
+      {
+        "rank": 5,
+        "score": -7.032,
+        "heavy_atom_rmsd_angstrom": 5.104233180566098
+      },
+      {
+        "rank": 6,
+        "score": -6.829,
+        "heavy_atom_rmsd_angstrom": 6.218696027446029
+      },
+      {
+        "rank": 7,
+        "score": -6.764,
+        "heavy_atom_rmsd_angstrom": 7.9748048758234855
+      },
+      {
+        "rank": 8,
+        "score": -6.699,
+        "heavy_atom_rmsd_angstrom": 6.421774644326739
+      },
+      {
+        "rank": 9,
+        "score": -6.69,
+        "heavy_atom_rmsd_angstrom": 7.648461064069561
+      }
+    ],
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "structure": "6SWN",
+    "compound": "GSK778",
+    "seed": 20261216,
+    "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.002,
+        "heavy_atom_rmsd_angstrom": 1.0200889716575845
+      },
+      {
+        "rank": 2,
+        "score": -7.432,
+        "heavy_atom_rmsd_angstrom": 2.6906345802499017
+      },
+      {
+        "rank": 3,
+        "score": -7.197,
+        "heavy_atom_rmsd_angstrom": 5.323365413147993
+      },
+      {
+        "rank": 4,
+        "score": -6.923,
+        "heavy_atom_rmsd_angstrom": 7.599793494965898
+      },
+      {
+        "rank": 5,
+        "score": -6.79,
+        "heavy_atom_rmsd_angstrom": 7.66594792385977
+      },
+      {
+        "rank": 6,
+        "score": -6.739,
+        "heavy_atom_rmsd_angstrom": 7.73015372727121
+      },
+      {
+        "rank": 7,
+        "score": -6.729,
+        "heavy_atom_rmsd_angstrom": 7.056911403145149
+      },
+      {
+        "rank": 8,
+        "score": -6.578,
+        "heavy_atom_rmsd_angstrom": 7.756554609950342
+      },
+      {
+        "rank": 9,
+        "score": -6.345,
+        "heavy_atom_rmsd_angstrom": 7.780101289938316
+      }
+    ],
+    "top1_pass_2A": true,
+    "any_pass_2A": true
+  },
+  {
+    "structure": "6SWP",
+    "compound": "GSK046",
+    "seed": 20261214,
+    "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.254,
+        "heavy_atom_rmsd_angstrom": 10.576203274956146
+      },
+      {
+        "rank": 2,
+        "score": -8.229,
+        "heavy_atom_rmsd_angstrom": 8.82026239342644
+      },
+      {
+        "rank": 3,
+        "score": -7.839,
+        "heavy_atom_rmsd_angstrom": 7.375275518673621
+      },
+      {
+        "rank": 4,
+        "score": -7.822,
+        "heavy_atom_rmsd_angstrom": 4.74042357345222
+      },
+      {
+        "rank": 5,
+        "score": -7.482,
+        "heavy_atom_rmsd_angstrom": 5.8231844646682065
+      },
+      {
+        "rank": 6,
+        "score": -7.38,
+        "heavy_atom_rmsd_angstrom": 0.7675742443303964
+      },
+      {
+        "rank": 7,
+        "score": -7.355,
+        "heavy_atom_rmsd_angstrom": 8.01246228079634
+      },
+      {
+        "rank": 8,
+        "score": -7.163,
+        "heavy_atom_rmsd_angstrom": 2.846227602982359
+      },
+      {
+        "rank": 9,
+        "score": -6.974,
+        "heavy_atom_rmsd_angstrom": 9.13520039638762
+      }
+    ],
+    "top1_pass_2A": false,
+    "any_pass_2A": true
+  },
+  {
+    "structure": "6SWP",
+    "compound": "GSK046",
+    "seed": 20261215,
+    "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.343,
+        "heavy_atom_rmsd_angstrom": 10.495178302552452
+      },
+      {
+        "rank": 2,
+        "score": -8.281,
+        "heavy_atom_rmsd_angstrom": 7.538865132734793
+      },
+      {
+        "rank": 3,
+        "score": -8.123,
+        "heavy_atom_rmsd_angstrom": 8.84678364951421
+      },
+      {
+        "rank": 4,
+        "score": -7.978,
+        "heavy_atom_rmsd_angstrom": 8.981108604874716
+      },
+      {
+        "rank": 5,
+        "score": -7.978,
+        "heavy_atom_rmsd_angstrom": 0.6142669102889914
+      },
+      {
+        "rank": 6,
+        "score": -7.757,
+        "heavy_atom_rmsd_angstrom": 4.7640246472326915
+      },
+      {
+        "rank": 7,
+        "score": -7.619,
+        "heavy_atom_rmsd_angstrom": 7.374172396430413
+      },
+      {
+        "rank": 8,
+        "score": -7.594,
+        "heavy_atom_rmsd_angstrom": 8.297838653498713
+      },
+      {
+        "rank": 9,
+        "score": -7.558,
+        "heavy_atom_rmsd_angstrom": 7.221869247723021
+      }
+    ],
+    "top1_pass_2A": false,
+    "any_pass_2A": true
+  },
+  {
+    "structure": "6SWP",
+    "compound": "GSK046",
+    "seed": 20261216,
+    "method": "RDKit symmetry-aware CalcRMS in the receptor frame; no pose alignment",
+    "poses": [
+      {
+        "rank": 1,
+        "score": -8.242,
+        "heavy_atom_rmsd_angstrom": 10.144402491317194
+      },
+      {
+        "rank": 2,
+        "score": -8.187,
+        "heavy_atom_rmsd_angstrom": 7.63052165970998
+      },
+      {
+        "rank": 3,
+        "score": -7.997,
+        "heavy_atom_rmsd_angstrom": 9.00676840540473
+      },
+      {
+        "rank": 4,
+        "score": -7.957,
+        "heavy_atom_rmsd_angstrom": 4.708712406283061
+      },
+      {
+        "rank": 5,
+        "score": -7.774,
+        "heavy_atom_rmsd_angstrom": 0.7116077556203582
+      },
+      {
+        "rank": 6,
+        "score": -7.743,
+        "heavy_atom_rmsd_angstrom": 10.205593417937829
+      },
+      {
+        "rank": 7,
+        "score": -7.341,
+        "heavy_atom_rmsd_angstrom": 7.218874609170786
+      },
+      {
+        "rank": 8,
+        "score": -7.307,
+        "heavy_atom_rmsd_angstrom": 2.4287614446183117
+      },
+      {
+        "rank": 9,
+        "score": -7.296,
+        "heavy_atom_rmsd_angstrom": 8.976611784179761
+      }
+    ],
+    "top1_pass_2A": false,
+    "any_pass_2A": true
+  }
+]

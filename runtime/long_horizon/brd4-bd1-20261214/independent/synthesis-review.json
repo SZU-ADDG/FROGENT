@@ -1,0 +1,203 @@
+{
+  "review_type": "bounded_independent_synthesis_route_review",
+  "status": "saved; retrosynthetic proposals reviewed; no experimental or complete-route success claim",
+  "model": {
+    "name": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "configuration": "inherited as explicitly requested"
+  },
+  "scope": {
+    "routes": [
+      "gsk778_hydroxymethyl / generate_routes_explorer / routes 1",
+      "gsk778_hydroxymethyl / generate_routes_explorer / routes 2",
+      "gsk778_hydroxymethyl / generate_routes_explorer / routes 3",
+      "gsk778_hydroxymethyl / generate_routes_explorer / routes 4",
+      "GSK778 / generate_routes_flash / routes 1"
+    ],
+    "raw_route_outputs_modified": false,
+    "network_access": false,
+    "subagents_created": false
+  },
+  "source_snapshots": {
+    "gsk778_hydroxymethyl_explorer": {
+      "path": "synthesis/gsk778_hydroxymethyl/generate_routes_explorer.json",
+      "recorded_at": "2026-12-14T10:33:30.117057+00:00"
+    },
+    "gsk778_flash": {
+      "path": "synthesis/GSK778/generate_routes_flash.json",
+      "recorded_at": "2026-12-14T10:33:22.178402+00:00"
+    },
+    "reaction_replays": {
+      "path": "synthesis/reaction-replays.json",
+      "latest_observed_recorded_at": "2026-12-14T10:46:49.374849+00:00",
+      "latest_observed_counts": {
+        "routes": 63,
+        "steps": 180,
+        "exact_template_reconstructions": 75,
+        "exact_root_identities": 63,
+        "suzuki_template_evaluations": 15,
+        "suzuki_exact_product_graphs": 0,
+        "suzuki_connectivity_only": 14,
+        "suzuki_without_connectivity_match": 1
+      },
+      "concurrent_snapshot_change_observed": [
+        {
+          "recorded_at": "2026-12-14T10:40:16.046005+00:00",
+          "routes": 45,
+          "steps": 142,
+          "exact_template_reconstructions": 56
+        },
+        {
+          "recorded_at": "2026-12-14T10:46:49.374849+00:00",
+          "routes": 63,
+          "steps": 180,
+          "exact_template_reconstructions": 75
+        }
+      ],
+      "scope_note": "The replay file changed while the parent task was populating it. Route chemistry review remains limited to the five routes listed above. Exact target-root identity does not establish that any route step is feasible or completed."
+    },
+    "precursor_stereo_repairs": {
+      "path": "synthesis/precursor-stereo-repairs.json",
+      "recorded_at": "2026-12-14T10:50:44.150959+00:00",
+      "artifact_claim": "8 unique Suzuki transforms proposed with the remote precursor stereocenter corrected; one representative was independently rebuilt with local RDKit in this review."
+    }
+  },
+  "scientific_finding": {
+    "decision": "The four gsk778_hydroxymethyl Explorer routes are stereochemically wrong as recorded: each Suzuki aryl-halide partner encodes the N-1-phenylethyl center as S while the requested product has R. Suzuki coupling leaves that remote center unchanged. Replacing that precursor with the R stereoisomer repairs the representative product graph exactly. GSK778 Flash route 1 has internally consistent encoded stereochemistry and a plausible phenoxide/primary-tosylate ether-forming disconnection, but its advanced phenol and chiral tosylate have no preparation sequences in the route record. None of the five is a demonstrated complete synthesis.",
+    "rdkit_representative_check": {
+      "runtime": "local case venv; RDKit 2026.03.3",
+      "reaction_smarts_used": "[c:1][Br:2].[c:3][B:4]>>[c:1]-[c:3]",
+      "boronate": "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1",
+      "original_aryl_bromide": "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+      "original_aryl_bromide_inchikey": "WLWZRCLZZSCUOA-OALUTQOASA-N",
+      "original_precursor_cip": {
+        "N_1_phenylethyl_center": "S",
+        "pyrrolidine_center": "S"
+      },
+      "expected_boc_product_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N",
+      "product_from_original_precursor_inchikey": "BSGHSPWXFNKAOE-GMAHTHKFSA-N",
+      "original_reaction_outcome": "Same connectivity as expected product, wrong N-1-phenylethyl stereochemistry: product CIP S rather than R; pyrrolidine remains S.",
+      "corrected_aryl_bromide": "C[C@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21",
+      "corrected_aryl_bromide_inchikey": "WLWZRCLZZSCUOA-MOPGFXCFSA-N",
+      "corrected_precursor_cip": {
+        "N_1_phenylethyl_center": "R",
+        "pyrrolidine_center": "S"
+      },
+      "product_from_corrected_precursor_inchikey": "BSGHSPWXFNKAOE-GGAORHGYSA-N",
+      "corrected_product_matches_expected_exactly": true,
+      "basis": "RDKit parsed both structures, assigned CIP labels, and ran the stated aryl-Br/aryl-B graph transform. The original and repaired products have identical non-isomeric canonical connectivity; only the remote phenylethyl center differs. The repaired product InChIKey equals the recorded expected product InChIKey."
+    }
+  },
+  "route_assessments": [
+    {
+      "candidate": "gsk778_hydroxymethyl",
+      "route_id": "routes 1",
+      "route_file": "synthesis/gsk778_hydroxymethyl/generate_routes_explorer.json",
+      "target_inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-N",
+      "forward_outline": "Suzuki of the dimethylisoxazolyl pinacol boronate with the advanced aryl bromide, followed by pyrrolidine N-Boc removal.",
+      "key_precursors": [
+        "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1",
+        "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+      ],
+      "judgment": "The C-Br to isoxazolyl C-B coupling position is consistent with the target connectivity. The advanced aryl bromide has the wrong remote N-1-phenylethyl configuration (S instead of target R), so this exact precursor cannot produce the specified stereoisomer by Suzuki. Correct that precursor to the R enantiomer. N-Boc protection of the secondary pyrrolidine and final deprotection are structurally coherent; no conditions or compatibility data are supplied.",
+      "complex_building_block_boundary": "Both the fused heteroaryl bromide bearing the phenethyl stereocenter, CH2OH, and Boc-pyrrolidine ether, and the substituted isoxazole boronate are terminal inputs. Neither is prepared in this route."
+    },
+    {
+      "candidate": "gsk778_hydroxymethyl",
+      "route_id": "routes 2",
+      "route_file": "synthesis/gsk778_hydroxymethyl/generate_routes_explorer.json",
+      "target_inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-N",
+      "forward_outline": "Suzuki of the dimethylisoxazolyl pinacol boronate with the advanced aryl chloride, followed by pyrrolidine N-Boc removal.",
+      "key_precursors": [
+        "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1",
+        "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Cl)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+      ],
+      "judgment": "The chloride-bearing carbon maps to the target aryl-isoxazole bond, but the advanced aryl chloride has the same wrong S phenethyl configuration. The route supplies no catalytic conditions establishing selective coupling at this aryl chloride. Correct the precursor to R and establish the chloride coupling experimentally before prioritizing this branch.",
+      "complex_building_block_boundary": "The highly elaborated fused aryl chloride and the substituted isoxazole boronate are terminal inputs with no preparation routes or availability evidence."
+    },
+    {
+      "candidate": "gsk778_hydroxymethyl",
+      "route_id": "routes 3",
+      "route_file": "synthesis/gsk778_hydroxymethyl/generate_routes_explorer.json",
+      "target_inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-N",
+      "forward_outline": "Suzuki of the dimethylisoxazolyl boronic acid with the advanced aryl bromide, followed by pyrrolidine N-Boc removal.",
+      "key_precursors": [
+        "Cc1noc(C)c1B(O)O",
+        "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(OC[C@H]4CCN(C(=O)OC(C)(C)C)C4)cc3c21"
+      ],
+      "judgment": "The C-Br/C-B bond disconnection is consistent with target connectivity. The advanced bromide again encodes S where the target requires R, so it cannot yield the target stereoisomer without replacing the precursor enantiomer. The boronic acid variant has no preparation or stability evidence in the route record; no empirical comparison with route 1 is available.",
+      "complex_building_block_boundary": "The advanced fused aryl bromide and the substituted isoxazole boronic acid are terminal inputs; neither is synthesized in the route."
+    },
+    {
+      "candidate": "gsk778_hydroxymethyl",
+      "route_id": "routes 4",
+      "route_file": "synthesis/gsk778_hydroxymethyl/generate_routes_explorer.json",
+      "target_inchikey": "ZVXDMPXORVVUHX-QUCCMNQESA-N",
+      "forward_outline": "SNAr of the advanced bromofluoro fused core with N-Boc hydroxymethylpyrrolidine to install the aryl ether; Suzuki at the retained aryl bromide with the dimethylisoxazole boronate; final N-Boc removal.",
+      "key_precursors": [
+        "CC(C)(C)OC(=O)N1CC[C@H](CO)C1",
+        "C[C@@H](c1ccccc1)n1c(CO)nc2cnc3cc(Br)c(F)cc3c21",
+        "Cc1noc(C)c1B1OC(C)(C)C(C)(C)O1"
+      ],
+      "judgment": "The proposed SNAr replaces the designated aryl F with the hydroxymethylpyrrolidine oxygen while retaining Br for Suzuki; the recorded SNAr graph transform reconstructs that intermediate. The aryl bromofluoride core still has the wrong S phenethyl center and needs the R precursor. The core CH2OH is left unprotected while a second alcohol is used for SNAr, so chemoselective O-arylation is unestablished; protect the core alcohol if needed, then verify F substitution over Br retention. The route adds one useful disconnection but does not prepare the advanced halogenated core.",
+      "complex_building_block_boundary": "The fused bromofluoro core is a terminal complex input. The N-Boc hydroxymethylpyrrolidine is also not prepared in the route; the isoxazole boronate remains an unprepared terminal input."
+    },
+    {
+      "candidate": "GSK778",
+      "route_id": "routes 1",
+      "route_file": "synthesis/GSK778/generate_routes_flash.json",
+      "target_inchikey": "ZORLJXWXFABTPZ-CTNGQTDRSA-N",
+      "forward_outline": "Williamson ether formation from the advanced phenol and the primary O-tosylate of N-Boc hydroxymethylpyrrolidine, followed by pyrrolidine N-Boc removal.",
+      "key_precursors": [
+        "COCc1nc2cnc3cc(-c4c(C)noc4C)c(O)cc3c2n1[C@H](C)c1ccccc1",
+        "Cc1ccc(S(=O)(=O)OC[C@H]2CCN(C(=O)OC(C)(C)C)C2)cc1"
+      ],
+      "judgment": "The phenoxide-to-primary-CH2OTs bond formation is a chemically coherent ether disconnection. RDKit assigns R to the phenethyl center in the advanced phenol and target, and S to the pyrrolidine center in the tosylate and target; the reaction occurs at the terminal CH2 and does not break either stereogenic C-H framework. N-Boc protection and final deprotection are structurally coherent. The route record has no conditions, yields, or preparation of either advanced fragment.",
+      "complex_building_block_boundary": "The fully elaborated phenolic fused heteroaryl core and the enantioenriched N-Boc pyrrolidinylmethyl tosylate are terminal inputs. The route does not show their synthesis or establish their availability."
+    }
+  ],
+  "actionable_corrections": [
+    "For Explorer routes 1-4, replace the recorded S N-1-phenylethyl aryl-halide precursor with the R stereoisomer; verify the forward product against target InChIKey BSGHSPWXFNKAOE-GGAORHGYSA-N. The Suzuki step itself cannot invert this remote center.",
+    "Keep reaction validation split into connectivity, stereochemistry, and exact InChIKey checks. Count the original Suzuki outcomes as connectivity-only, not exact product reconstructions.",
+    "For route 4, establish selective aryl-F SNAr with aryl-Br retention and address the unprotected core CH2OH before treating the O-arylation as selective.",
+    "Extend each chosen route back from its complex terminal fragments: document or prepare the fused phenol/halide cores, chiral N-Boc pyrrolidinylmethyl tosylate or alcohol, and the substituted isoxazole boron reagent. Add actual conditions and protecting-group compatibility before describing a route as executable."
+  ],
+  "tool_invocations": {
+    "network_calls": 0,
+    "commands": [
+      {
+        "tool": "exec_command / jq",
+        "invocation": "jq -r '.response.result.content[0].text' synthesis/gsk778_hydroxymethyl/generate_routes_explorer.json; jq -r '.response.result.content[0].text' synthesis/GSK778/generate_routes_flash.json",
+        "purpose": "Read the two raw route-generation outputs; they were not modified.",
+        "artifact_timestamps_utc": [
+          "2026-12-14T10:33:30.117057+00:00",
+          "2026-12-14T10:33:22.178402+00:00"
+        ],
+        "command_execution_timestamp": "not exposed by exec tool"
+      },
+      {
+        "tool": "exec_command / jq",
+        "invocation": "jq '{recorded_at,interpretation,route_count,step_count,recovered_step_count,root_exact_identity_count}' synthesis/reaction-replays.json; jq '{recorded_at,unique_transforms,repaired_transforms,repairs:(.repairs|.[0])}' synthesis/precursor-stereo-repairs.json",
+        "purpose": "Read replay counters and the representative proposed precursor stereochemistry repair.",
+        "artifact_timestamps_utc": [
+          "2026-12-14T10:46:49.374849+00:00",
+          "2026-12-14T10:50:44.150959+00:00"
+        ],
+        "command_execution_timestamp": "not exposed by exec tool"
+      },
+      {
+        "tool": "exec_command / local RDKit Python",
+        "executable": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/venv/bin/python",
+        "environment": {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "TMPDIR": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/tmp"
+        },
+        "invocation": "PYTHONDONTWRITEBYTECODE=1 TMPDIR=/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/tmp /Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/venv/bin/python -c '<RDKit parse, CIP assignment, and reaction execution using [c:1][Br:2].[c:3][B:4]>>[c:1]-[c:3] on original_S and repaired_R precursor inputs>'",
+        "purpose": "Independently compare the original S precursor and proposed R precursor under the same Suzuki graph transform.",
+        "observed_result": "Original precursor gives BSGHSPWXFNKAOE-GMAHTHKFSA-N; corrected precursor gives exact target BSGHSPWXFNKAOE-GGAORHGYSA-N.",
+        "command_execution_timestamp": "not exposed by exec tool"
+      }
+    ],
+    "local_query_failures": "Two early jq probes assumed fields were always non-null and returned Cannot iterate over null; safe optional-field queries then read the same raw files successfully. No source artifact was altered."
+  }
+}

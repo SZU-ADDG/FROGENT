@@ -1,0 +1,57 @@
+{
+  "status": "proposed_experiments_not_executed",
+  "purpose": "Falsify the property-optimization hypotheses while testing retention of BRD4 BD1 binding and domain selectivity.",
+  "matched_design": {
+    "parent": "GSK778",
+    "primary_single_edit": "gsk778_hydroxymethyl",
+    "single_edit_comparator": "gsk778_para_aza",
+    "combined_edit": "r1_hydroxymethyl_para_aza",
+    "mechanistic_control": "gsk778_n_acetyl_control",
+    "domain_control": "GSK046",
+    "exploratory_generator_design": "fraggen_03"
+  },
+  "assays": [
+    {
+      "order": 1,
+      "measurement": "Confirm identity, purity, absolute stereochemistry and actual soluble assay concentration for each prepared material.",
+      "decision": "Do not interpret binding curves or solubility results from an unidentified, impure, stereochemically ambiguous or precipitated preparation."
+    },
+    {
+      "order": 2,
+      "measurement": "Run matched concentration-response BRD4 BD1 and BRD4 BD2 competition assays, followed by orthogonal SPR for advancing molecules. Include same-batch GSK778 and GSK046 curves and assay-interference controls.",
+      "decision": "Advance the property hypothesis only if BD1 binding remains within threefold of the parent and the measured BRD4 BD2/BD1 ratio remains within threefold of the parent ratio. These are proposed project decision margins, not thresholds inferred from docking or a regulatory standard.",
+      "rationale": "The current structural counter-screen uses BRD2 BD2, and Vina failed the domain-selective reference test. Same-protein BRD4 domain measurements are needed."
+    },
+    {
+      "order": 3,
+      "measurement": "Measure LC-MS kinetic aqueous solubility at matched pH 6.5 and 7.4 with identical preparation and equilibration; use independent preparations with variability reported.",
+      "decision": "Require at least threefold measured solubility improvement over GSK778 for the hydroxymethyl hypothesis. Test whether the combined aza edit adds benefit relative to the hydroxymethyl analog. Model logS outputs do not satisfy this criterion."
+    },
+    {
+      "order": 4,
+      "measurement": "Measure permeability and efflux for compounds that meet the binding and solubility decisions; examine hydroxymethyl oxidation or conjugation with microsomal or hepatocyte metabolite profiling.",
+      "decision": "Reorder compounds if the added polarity causes an exposure liability. Negative predicted clearance values are excluded from this decision."
+    },
+    {
+      "order": 5,
+      "measurement": "Use concentration-response electrophysiology for hERG and relevant CYP3A4 inhibition measurements before advancing a translational lead.",
+      "decision": "The common high hERG/CYP model signals remain unresolved. No safety improvement is assigned from small differences between model classification outputs."
+    }
+  ],
+  "synthesis_follow_up": "Prepare or source the advanced fused-core and chiral pyrrolidine building blocks with verified stereochemistry; use the repaired R phenylethyl precursor for the proposed Suzuki disconnection, then establish conditions, compatibility and yields. Current graph transforms do not establish a complete synthesis.",
+  "experimental_replication": "Choose independent preparation and assay replication using the selected assay's observed variance; report the resulting uncertainty. No experimental sample size or success rate is claimed here.",
+  "finalized_at": "2026-12-14T15:24:14.476264+00:00",
+  "additional_exploratory_designs": [
+    {
+      "id": "r2_hydroxymethyl_cyclopropylethyl",
+      "first_experiment": "先测 BRD4 BD1 直接结合并与母体比较，再决定是否投入完整性质测试。",
+      "failure_mode": "独立 BD1 构象中的位置变化较大，hERG 模型信号仍高；合成路线使用经修正的手性前体。"
+    },
+    {
+      "id": "trio_08_assigned",
+      "first_experiment": "先确认溶解的实际测定浓度，再测 BRD4 BD1/BD2 结合并作正交 SPR 与干扰排查。",
+      "failure_mode": "溶解度模型输出较差，PPBR 超出物理范围；缺少实验活性及同蛋白域选择性证据。"
+    }
+  ],
+  "synthesis_route_review": "Nine stereochemical precursor corrections and one constitutional precursor correction have exact forward-graph support. Original provider routes are retained. Conditions, yields, advanced-intermediate preparation and availability remain unverified."
+}

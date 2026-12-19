@@ -1,0 +1,49 @@
+{
+  "provider": "admet",
+  "tool": "calculate_admet_properties",
+  "arguments": {
+    "smiles": "O=C(c1ccc2c(c1)OCCN2c1ccn2c(=O)n(CC(F)F)nc2c1)N1CCC(F)(F)CC1",
+    "proper_lst": [
+      "Solubility_AqSolDB",
+      "Caco2_Wang",
+      "PAMPA_NCATS",
+      "Pgp_Broccatelli",
+      "Clearance_Hepatocyte_AZ",
+      "Clearance_Microsome_AZ",
+      "hERG",
+      "AMES",
+      "DILI",
+      "CYP3A4_Veith",
+      "CYP2D6_Veith",
+      "PPBR_AZ"
+    ]
+  },
+  "recorded_at": "2026-12-15T05:45:49.125788+00:00",
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 6,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"AMES\":0.33551028072834016,\"CYP2D6_Veith\":0.05446404442191124,\"CYP3A4_Veith\":0.33213909566402433,\"DILI\":0.9132156848907471,\"PAMPA_NCATS\":0.9262349247932434,\"Pgp_Broccatelli\":0.6614494085311889,\"hERG\":0.7076727986335755,\"Caco2_Wang\":-4.644955391064834,\"Clearance_Hepatocyte_AZ\":20.93765584374978,\"Clearance_Microsome_AZ\":20.40656996276393,\"PPBR_AZ\":87.44379220600698,\"Solubility_AqSolDB\":-4.0658887491313385}"
+        }
+      ],
+      "structuredContent": {
+        "AMES": 0.33551028072834016,
+        "CYP2D6_Veith": 0.05446404442191124,
+        "CYP3A4_Veith": 0.33213909566402433,
+        "DILI": 0.9132156848907471,
+        "PAMPA_NCATS": 0.9262349247932434,
+        "Pgp_Broccatelli": 0.6614494085311889,
+        "hERG": 0.7076727986335755,
+        "Caco2_Wang": -4.644955391064834,
+        "Clearance_Hepatocyte_AZ": 20.93765584374978,
+        "Clearance_Microsome_AZ": 20.40656996276393,
+        "PPBR_AZ": 87.44379220600698,
+        "Solubility_AqSolDB": -4.0658887491313385
+      },
+      "isError": false
+    }
+  }
+}

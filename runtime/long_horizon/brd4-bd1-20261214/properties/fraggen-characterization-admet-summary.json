@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fraggen_01",
+    "inchikey": "ODSPDZVYECJYSA-QUCCMNQESA-M",
+    "prediction": {
+      "AMES": 0.5586909055709839,
+      "CYP2D6_Veith": 0.053487423621118066,
+      "CYP3A4_Veith": 0.42187461256980896,
+      "DILI": 0.8600522756576539,
+      "PAMPA_NCATS": 0.6150353670120239,
+      "Pgp_Broccatelli": 0.7686123847961426,
+      "hERG": 0.6466036081314087,
+      "Caco2_Wang": -5.641565681876019,
+      "Clearance_Hepatocyte_AZ": -4.3705152245600285,
+      "Clearance_Microsome_AZ": -4.205093458788139,
+      "PPBR_AZ": 78.08469445372357,
+      "Solubility_AqSolDB": -3.668087051051297
+    }
+  },
+  {
+    "id": "fraggen_02",
+    "inchikey": "WSRBDCQQKRJPRC-KNQAVFIVSA-O",
+    "prediction": {
+      "AMES": 0.35905340909957884,
+      "CYP2D6_Veith": 0.25061924904584887,
+      "CYP3A4_Veith": 0.7695429801940918,
+      "DILI": 0.47926204204559325,
+      "PAMPA_NCATS": 0.7883632898330688,
+      "Pgp_Broccatelli": 0.8548767924308777,
+      "hERG": 0.9406688213348389,
+      "Caco2_Wang": -5.805191291191689,
+      "Clearance_Hepatocyte_AZ": -6.253911434259616,
+      "Clearance_Microsome_AZ": 25.454330172863365,
+      "PPBR_AZ": 78.8220315597458,
+      "Solubility_AqSolDB": -2.4518390247113064
+    }
+  },
+  {
+    "id": "fraggen_03",
+    "inchikey": "YHJWQPAORPAHMK-QUCCMNQESA-N",
+    "prediction": {
+      "AMES": 0.5120859026908875,
+      "CYP2D6_Veith": 0.09059703722596169,
+      "CYP3A4_Veith": 0.7480253934860229,
+      "DILI": 0.7863925337791443,
+      "PAMPA_NCATS": 0.9052543401718139,
+      "Pgp_Broccatelli": 0.8786198139190674,
+      "hERG": 0.8679768323898316,
+      "Caco2_Wang": -5.603498073022979,
+      "Clearance_Hepatocyte_AZ": -6.553632742619319,
+      "Clearance_Microsome_AZ": 59.92456454251352,
+      "PPBR_AZ": 85.21739758282476,
+      "Solubility_AqSolDB": -3.6680575592304527
+    }
+  },
+  {
+    "id": "fraggen_04",
+    "inchikey": "NZFHIHIVKBYHLA-KNQAVFIVSA-N",
+    "prediction": {
+      "AMES": 0.5189648568630219,
+      "CYP2D6_Veith": 0.17724914401769637,
+      "CYP3A4_Veith": 0.8098284959793091,
+      "DILI": 0.6938593626022339,
+      "PAMPA_NCATS": 0.8572390913963318,
+      "Pgp_Broccatelli": 0.9329895377159119,
+      "hERG": 0.9516875386238098,
+      "Caco2_Wang": -5.451470063123256,
+      "Clearance_Hepatocyte_AZ": -7.712194034910103,
+      "Clearance_Microsome_AZ": 33.33159894510057,
+      "PPBR_AZ": 87.05467571991646,
+      "Solubility_AqSolDB": -3.507771101486488
+    }
+  },
+  {
+    "id": "fraggen_05",
+    "inchikey": "URIPYVNNQJLESU-IRLDBZIGSA-N",
+    "prediction": {
+      "AMES": 0.5555655300617218,
+      "CYP2D6_Veith": 0.09253956824541092,
+      "CYP3A4_Veith": 0.8775737047195434,
+      "DILI": 0.8169430613517761,
+      "PAMPA_NCATS": 0.9304818391799927,
+      "Pgp_Broccatelli": 0.9472554922103882,
+      "hERG": 0.941287386417389,
+      "Caco2_Wang": -5.412193244068394,
+      "Clearance_Hepatocyte_AZ": -0.8142400785689631,
+      "Clearance_Microsome_AZ": 36.612412678827944,
+      "PPBR_AZ": 84.28203898924718,
+      "Solubility_AqSolDB": -3.468747869898344
+    }
+  }
+]

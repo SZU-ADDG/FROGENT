@@ -1,0 +1,9 @@
+{
+  "task_id": "task-bfddef1ee209d16fe265d611",
+  "artifact_id": "artifact-d042fb189e0b17ed1eba",
+  "filename": "search_trajectory.jsonl",
+  "byte_size": 25828101,
+  "sha256": "24197f5e515ba15c25b089862be0a6dc1cfc97b76180257f9fda0d890953a0f4",
+  "local_path": "/Users/dongxu/projects/FROGENT/runtime/trio-workspace/artifacts/task-bfddef1ee209d16fe265d611/artifact-d042fb189e0b17ed1eba/search_trajectory.jsonl",
+  "content_type": "application/octet-stream"
+}

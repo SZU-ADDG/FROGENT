@@ -1,0 +1,1746 @@
+[
+  {
+    "gene": "GDF5",
+    "uniprot": "P43026",
+    "sequence_length": 501,
+    "function": [
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P43027"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "11276205"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15530414"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19229295"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19956691"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "21976273"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "24098149"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "25092592"
+              }
+            ],
+            "value": "Growth factor involved in bone and cartilage formation. During cartilage development regulates differentiation of chondrogenic tissue through two pathways. Firstly, positively regulates differentiation of chondrogenic tissue through its binding of high affinity with BMPR1B and of less affinity with BMPR1A, leading to induction of SMAD1-SMAD5-SMAD8 complex phosphorylation and then SMAD protein signaling transduction (PubMed:15530414, PubMed:21976273, PubMed:24098149, PubMed:25092592). Secondly, negatively regulates chondrogenic differentiation through its interaction with NOG (PubMed:21976273). Required to prevent excessive muscle loss upon denervation. This function requires SMAD4 and is mediated by phosphorylated SMAD1/5/8 (By similarity). Binds bacterial lipopolysaccharide (LPS) and mediates LPS-induced inflammatory response, including TNF secretion by monocytes (PubMed:11276205)"
+          }
+        ],
+        "commentType": "FUNCTION"
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Acromesomelic dysplasia 2A",
+          "diseaseAccession": "DI-00031",
+          "acronym": "AMD2A",
+          "description": "A form of acromesomelic dysplasia, a skeletal disorder characterized by short stature, very short limbs and hand/foot malformations. The severity of limb abnormalities increases from proximal to distal with profoundly affected hands and feet showing brachydactyly and/or rudimentary fingers (knob-like fingers). AMD2A is an autosomal recessive form characterized by normal axial skeletons and missing or fused skeletal elements within the hands and feet.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "200700"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9288098"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Acromesomelic dysplasia 2C",
+          "diseaseAccession": "DI-00032",
+          "acronym": "AMD2C",
+          "description": "A form of acromesomelic dysplasia, a skeletal disorder characterized by short stature, very short limbs and hand/foot malformations. The severity of limb abnormalities increases from proximal to distal with profoundly affected hands and feet showing brachydactyly and/or rudimentary fingers (knob-like fingers). AMD2C is an autosomal recessive form characterized by skeletal abnormalities restricted to the limbs. The craniofacial skeleton and axial skeletal structures are normal.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "201250"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "8589725"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Brachydactyly C",
+          "diseaseAccession": "DI-00197",
+          "acronym": "BDC",
+          "description": "A form of brachydactyly. Brachydactyly defines a group of inherited malformations characterized by shortening of the digits due to abnormal development of the phalanges and/or the metacarpals. Brachydactyly type C is characterized by deformity of the middle and proximal phalanges of the second and third fingers, sometimes with hypersegmentation of the proximal phalanx. The ring finger may be essentially normal and project beyond the others.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "113100"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "14735582"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "22828468"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25092592"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25820810"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000269",
+                  "source": "PubMed",
+                  "id": "22828468"
+                }
+              ],
+              "value": "The disease is caused by variants affecting the gene represented in this entry. Some BDC patients with GDF5 mutations also manifest clinical features of ASPED angel-shaped phalango-epiphyseal dysplasia (ASPED), an autosomal dominant skeletal abnormality characterized by a typical angel-shaped phalanx, brachydactyly, specific radiological findings, abnormal dentition, hip dysplasia, and delayed bone age. This suggests that BDC and ASPED are part of the same clinical spectrum (PubMed:22828468)"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Acromesomelic dysplasia 2B",
+          "diseaseAccession": "DI-01505",
+          "acronym": "AMD2B",
+          "description": "A form of acromesomelic dysplasia, a skeletal disorder characterized by short stature, very short limbs and hand/foot malformations. The severity of limb abnormalities increases from proximal to distal with profoundly affected hands and feet showing brachydactyly and/or rudimentary fingers (knob-like fingers). AMD2B is an autosomal recessive form characterized by acromesomelic limb shortening with severe reduction or absence of the fibula, and severe hand and feet abnormalities including complex brachydactyly.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "228900"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "12121354"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16222676"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18629880"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Symphalangism, proximal 1B",
+          "diseaseAccession": "DI-03804",
+          "acronym": "SYM1B",
+          "description": "A disease characterized by the hereditary absence of the proximal interphalangeal joints. Distal interphalangeal joints are less frequently involved and metacarpophalangeal joints are rarely affected whereas carpal bone malformation and fusion are common. In the lower extremities, tarsal bone coalition is common. Conductive hearing loss is seen and is due to fusion of the stapes to the petrous part of the temporal bone.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "615298"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16127465"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16892395"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18283415"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Multiple synostoses syndrome 2",
+          "diseaseAccession": "DI-02011",
+          "acronym": "SYNS2",
+          "description": "A bone disease characterized by multiple progressive joint fusions that commonly involve proximal interphalangeal, tarsal-carpal, humeroradial and cervical spine joints. Additional features can include progressive conductive deafness and facial dysmorphism.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "610017"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16532400"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "19956691"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "21976273"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "24098149"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "Reference",
+              "id": "Ref.19"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Brachydactyly A2",
+          "diseaseAccession": "DI-00195",
+          "acronym": "BDA2",
+          "description": "A form of brachydactyly. Brachydactyly defines a group of inherited malformations characterized by shortening of the digits due to abnormal development of the phalanges and/or the metacarpals. In brachydactyly type A2 shortening of the middle phalanges is confined to the index finger and the second toe, all other digits being more or less normal. Because of a rhomboid or triangular shape of the affected middle phalanx, the end of the second finger usually deviates radially.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "112600"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16127465"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18203755"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "21976273"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Osteoarthritis 5",
+          "diseaseAccession": "DI-02644",
+          "acronym": "OS5",
+          "description": "A degenerative disease of the joints characterized by degradation of the hyaline articular cartilage and remodeling of the subchondral bone with sclerosis. Clinical symptoms include pain and joint stiffness often leading to significant disability and joint replacement.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "612400"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "17384641"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "Disease susceptibility is associated with variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Brachydactyly A1, C",
+          "diseaseAccession": "DI-03654",
+          "acronym": "BDA1C",
+          "description": "A form of brachydactyly type A1. Brachydactyly defines a group of inherited malformations characterized by shortening of the digits due to abnormal development of the phalanges and/or the metacarpals. Brachydactyly type A1 is characterized by middle phalanges of all the digits rudimentary or fused with the terminal phalanges. The proximal phalanges of the thumbs and big toes are short. BDA1C inheritance can be autosomal dominant or autosomal recessive. Autosomal dominant BDA1C has a milder phenotype.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "615072"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20683927"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "24098149"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "gene": "ALDH1A2",
+    "uniprot": "O94788",
+    "sequence_length": 518,
+    "function": [
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q63639"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "29240402"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "33565183"
+              },
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22075477"
+              }
+            ],
+            "value": "Catalyzes the NAD-dependent oxidation of aldehyde substrates, such as all-trans-retinal and all-trans-13,14-dihydroretinal, to their corresponding carboxylic acids, all-trans-retinoate and all-trans-13,14-dihydroretinoate, respectively (PubMed:29240402, PubMed:33565183). Retinoate signaling is critical for the transcriptional control of many genes, for instance it is crucial for initiation of meiosis in both male and female (Probable) (PubMed:33565183). Recognizes retinal as substrate, both in its free form and when bound to cellular retinol-binding protein (By similarity). Can metabolize octanal and decanal, but has only very low activity with benzaldehyde, acetaldehyde and propanal (By similarity). Displays complete lack of activity with citral (By similarity)"
+          }
+        ],
+        "commentType": "FUNCTION"
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "retinal + NAD(+) + H2O = retinoate + NADH + 2 H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:16177"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15035"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15036"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15377"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            }
+          ],
+          "ecNumber": "1.2.1.36",
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "29240402"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "33565183"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:16178"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "29240402"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "33565183"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "all-trans-retinal + NAD(+) + H2O = all-trans-retinoate + NADH + 2 H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:42080"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15377"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:17898"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:35291"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            }
+          ],
+          "ecNumber": "1.2.1.36",
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000250",
+              "source": "UniProtKB",
+              "id": "Q62148"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:42081"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q62148"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "all-trans-13,14-dihydroretinal + NAD(+) + H2O = all-trans-13,14-dihydroretinoate + NADH + 2 H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:75119"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15377"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:194182"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:194183"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000250",
+              "source": "UniProtKB",
+              "id": "Q62148"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:75120"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q62148"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Diaphragmatic hernia 4, with cardiovascular defects",
+          "diseaseAccession": "DI-06500",
+          "acronym": "DIH4",
+          "description": "An autosomal recessive form of congenital diaphragmatic hernia, a posterolateral defect of the diaphragm, generally located on the left side, that permits the herniation of abdominal viscera into the thorax. The lungs are hypoplastic and have abnormal vessels that cause respiratory insufficiency and persistent pulmonary hypertension with high mortality. About one third of cases have cardiovascular malformations and lesser proportions have skeletal, neural, genitourinary, gastrointestinal or other defects.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "620025"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "33565183"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "36263470"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "gene": "FGF18",
+    "uniprot": "O76093",
+    "sequence_length": 207,
+    "function": [
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "16597617"
+              }
+            ],
+            "value": "Plays an important role in the regulation of cell proliferation, cell differentiation and cell migration. Required for normal ossification and bone development. Stimulates hepatic and intestinal proliferation"
+          }
+        ],
+        "commentType": "FUNCTION"
+      }
+    ]
+  },
+  {
+    "gene": "HPGD",
+    "uniprot": "P15428",
+    "sequence_length": 266,
+    "function": [
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10837478"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15574495"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "16757471"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "16828555"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "21916491"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22844113"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "25586183"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "8086429"
+              }
+            ],
+            "value": "Catalyzes the NAD-dependent dehydrogenation (oxidation) of a broad array of hydroxylated polyunsaturated fatty acids (mainly eicosanoids and docosanoids, including prostaglandins, lipoxins and resolvins), yielding their corresponding keto (oxo) metabolites (PubMed:10837478, PubMed:16757471, PubMed:16828555, PubMed:21916491, PubMed:25586183, PubMed:8086429). Decreases the levels of the pro-proliferative prostaglandins such as prostaglandin E2 (whose activity is increased in cancer because of an increase in the expression of cyclooxygenase 2) and generates oxo-fatty acid products that can profoundly influence cell function by abrogating pro-inflammatory cytokine expression (PubMed:15574495, PubMed:25586183). Converts resolvins E1, D1 and D2 to their oxo products, which represents a mode of resolvin inactivation. Resolvin E1 plays important roles during the resolution phase of acute inflammation, while resolvins D1 and D2 have a unique role in obesity-induced adipose inflammation (PubMed:16757471, PubMed:22844113)"
+          }
+        ],
+        "commentType": "FUNCTION"
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "prostaglandin E2 + NAD(+) = 15-oxoprostaglandin E2 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:11876"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57400"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:606564"
+            }
+          ],
+          "ecNumber": "1.1.1.141",
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15044627"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15574495"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16757471"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16828555"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25586183"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "8086429"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:11877"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "15574495"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "16828555"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "25586183"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "(15S)-hydroxy-(5Z,8Z,11Z,13E)-eicosatetraenoate + NAD(+) = 15-oxo-(5Z,8Z,11Z,13E)-eicosatetraenoate + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:23260"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57409"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57410"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            }
+          ],
+          "ecNumber": "1.1.1.232",
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "21916491"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:23261"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "21916491"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "(11R)-hydroxy-(5Z,8Z,12E,14Z)-eicosatetraenoate + NAD(+) = 11-oxo-(5Z,8Z,12E,14Z)-eicosatetraenoate + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:48640"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:78836"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:90697"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "21916491"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:48641"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "21916491"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "lipoxin A4 + NAD(+) = 15-oxo-(5S,6R)-dihydroxy-(7E,9E,11Z,13E)-eicosatetraenoate + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:41572"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:67026"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:78311"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "10837478"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:41573"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "10837478"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "15-oxo-(5S,6R)-dihydroxy-(7E,9E,11Z)-eicosatrienoate + NADH + H(+) = (5S,6R,15S)-trihydroxy-(7E,9E,11Z)-eicosatrienoate + NAD(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:41596"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:78325"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:78329"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "10837478"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:41597"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "10837478"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "prostaglandin A1 + NAD(+) = 15-oxo-prostaglandin A1 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:41263"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57398"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:85072"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "8086429"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:41264"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "8086429"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "prostaglandin E1 + NAD(+) = 15-oxoprostaglandin E1 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:16477"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57397"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57401"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "8086429"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:16478"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "8086429"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "14-hydroxy-(4Z,7Z,10Z,12E,16Z,19Z)-docosahexaenoate + NAD(+) = 14-oxo-(4Z,7Z,10Z,12E,16Z,19Z)-docosahexaenoate + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:48952"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:90866"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:90867"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25586183"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:48953"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "25586183"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "resolvin E1 + NAD(+) = 18-oxo-resolvin E1 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:49244"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:91000"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:91001"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "16757471"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:49245"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "16757471"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "resolvin D1 + NAD(+) = 8-oxoresolvin D1 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:50124"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:132079"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:132080"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "22844113"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:50125"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22844113"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "resolvin D1 + NAD(+) = 17-oxoresolvin D1 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:50128"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:132079"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:132081"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "22844113"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:50129"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22844113"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "resolvin D2 + NAD(+) = 7-oxoresolvin D2 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:53584"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:133367"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:137497"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "22844113"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:53585"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22844113"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "resolvin D2 + NAD(+) = 16-oxoresolvin D2 + NADH + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:53588"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57540"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:57945"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:133367"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:137498"
+            }
+          ],
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "22844113"
+            }
+          ]
+        },
+        "physiologicalReactions": [
+          {
+            "directionType": "left-to-right",
+            "reactionCrossReference": {
+              "database": "Rhea",
+              "id": "RHEA:53589"
+            },
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22844113"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Hypertrophic osteoarthropathy, primary, autosomal recessive, 1",
+          "diseaseAccession": "DI-02204",
+          "acronym": "PHOAR1",
+          "description": "A disease characterized by digital clubbing, periostosis, acroosteolysis, painful joint enlargement, and variable features of pachydermia that include thickened facial skin and a thickened scalp. Other developmental anomalies include delayed closure of the cranial sutures and congenital heart disease.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "259100"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18500342"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Cranioosteoarthropathy",
+          "diseaseAccession": "DI-01446",
+          "acronym": "COA",
+          "description": "A form of osteoarthropathy characterized by swelling of the joints, digital clubbing, hyperhidrosis, delayed closure of the fontanels, periostosis, and variable patent ductus arteriosus. Pachydermia is not a prominent feature.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "259100"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18500342"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      },
+      {
+        "commentType": "DISEASE",
+        "disease": {
+          "diseaseId": "Digital clubbing, isolated congenital",
+          "diseaseAccession": "DI-02474",
+          "acronym": "DIGC",
+          "description": "A rare genodermatosis characterized by enlargement of the nail plate and terminal segments of the fingers and toes, resulting from proliferation of the connective tissues between the nail matrix and the distal phalanx. It is usually symmetrical and bilateral (in some cases unilateral). In nail clubbing usually the distal end of the nail matrix is relatively high compared to the proximal end, while the nail plate is complete but its dimensions and diameter more or less vary in comparison to normal. There may be different fingers and toes involved to varying degrees. Some fingers or toes are spared, but the thumbs are almost always involved.",
+          "diseaseCrossReference": {
+            "database": "MIM",
+            "id": "119900"
+          },
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18805827"
+            }
+          ]
+        },
+        "note": {
+          "texts": [
+            {
+              "value": "The disease is caused by variants affecting the gene represented in this entry"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "gene": "CLK2",
+    "uniprot": "P49760",
+    "sequence_length": 499,
+    "function": [
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10480872"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19168442"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "28289210"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "8910305"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9637771"
+              }
+            ],
+            "value": "Dual specificity kinase acting on both serine/threonine and tyrosine-containing substrates. Phosphorylates serine- and arginine-rich (SR) proteins of the spliceosomal complex. May be a constituent of a network of regulatory mechanisms that enable SR proteins to control RNA splicing and can cause redistribution of SR proteins from speckles to a diffuse nucleoplasmic distribution. Acts as a suppressor of hepatic gluconeogenesis and glucose output by repressing PPARGC1A transcriptional activity on gluconeogenic genes via its phosphorylation. Phosphorylates PPP2R5B thereby stimulating the assembly of PP2A phosphatase with the PPP2R5B-AKT1 complex leading to dephosphorylation of AKT1. Phosphorylates: PTPN1, SRSF1 and SRSF3. Regulates the alternative splicing of tissue factor (F3) pre-mRNA in endothelial cells. Phosphorylates PAGE4 at several serine and threonine residues and this phosphorylation attenuates the ability of PAGE4 to potentiate the transcriptional activator activity of JUN (PubMed:28289210)"
+          }
+        ],
+        "commentType": "FUNCTION"
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "L-seryl-[protein] + ATP = O-phospho-L-seryl-[protein] + ADP + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:17989"
+            },
+            {
+              "database": "Rhea",
+              "id": "RHEA-COMP:9863"
+            },
+            {
+              "database": "Rhea",
+              "id": "RHEA-COMP:11604"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:29999"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:30616"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:83421"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:456216"
+            }
+          ],
+          "ecNumber": "2.7.12.1"
+        }
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "L-threonyl-[protein] + ATP = O-phospho-L-threonyl-[protein] + ADP + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:46608"
+            },
+            {
+              "database": "Rhea",
+              "id": "RHEA-COMP:11060"
+            },
+            {
+              "database": "Rhea",
+              "id": "RHEA-COMP:11605"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:30013"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:30616"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:61977"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:456216"
+            }
+          ],
+          "ecNumber": "2.7.12.1"
+        }
+      },
+      {
+        "commentType": "CATALYTIC ACTIVITY",
+        "reaction": {
+          "name": "L-tyrosyl-[protein] + ATP = O-phospho-L-tyrosyl-[protein] + ADP + H(+)",
+          "reactionCrossReferences": [
+            {
+              "database": "Rhea",
+              "id": "RHEA:10596"
+            },
+            {
+              "database": "Rhea",
+              "id": "RHEA-COMP:10136"
+            },
+            {
+              "database": "Rhea",
+              "id": "RHEA-COMP:20101"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:15378"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:30616"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:46858"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:61978"
+            },
+            {
+              "database": "ChEBI",
+              "id": "CHEBI:456216"
+            }
+          ],
+          "ecNumber": "2.7.12.1"
+        }
+      }
+    ]
+  },
+  {
+    "gene": "ADAMTS5",
+    "uniprot": "Q9UNA0",
+    "sequence_length": 930,
+    "function": [
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q9R001"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "16133547"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "18992360"
+              }
+            ],
+            "value": "Metalloproteinase that plays an important role in connective tissue organization, development, inflammation and cell migration. Extracellular matrix (ECM) degrading enzyme that show proteolytic activity toward the hyalectan group of chondroitin sulfate proteoglycans (CSPGs) including ACAN, VCAN, BCAN and NCAN (PubMed:16133547, PubMed:18992360). Cleavage within the hyalectans occurs at Glu-Xaa recognition motifs. Plays a role in embryonic development, including limb and cardiac morphogenesis, and skeletal muscle development through its VCAN remodeling properties. Cleaves VCAN in the pericellular matrix surrounding myoblasts, facilitating myoblast contact and fusion which is required for skeletal muscle development and regeneration (By similarity). Participates in development of brown adipose tissue and browning of white adipose tissue (By similarity). Plays an important role for T-lymphocyte migration from draining lymph nodes following viral infection"
+          }
+        ],
+        "commentType": "FUNCTION"
+      }
+    ]
+  }
+]

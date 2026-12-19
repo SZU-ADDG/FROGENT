@@ -1,0 +1,37 @@
+{
+  "recorded_at": "2026-12-14T13:13:35.276526+00:00",
+  "comparisons": [
+    {
+      "structure": "6SWN",
+      "seed_pairs": 3,
+      "positive_score_mean": -9.029666666666666,
+      "positive_score_seed_sd": 0.09239769116884551,
+      "negative_score_mean": -8.602333333333334,
+      "negative_score_seed_sd": 0.08582152022268884,
+      "positive_minus_negative_scores": [
+        -0.379999999999999,
+        -0.3620000000000001,
+        -0.5400000000000009
+      ],
+      "positive_Asn_anchor_count": 0,
+      "negative_Asn_anchor_count": 0
+    },
+    {
+      "structure": "6SWP",
+      "seed_pairs": 3,
+      "positive_score_mean": -8.527,
+      "positive_score_seed_sd": 0.21954270655159552,
+      "negative_score_mean": -8.485,
+      "negative_score_seed_sd": 0.10645186705737,
+      "positive_minus_negative_scores": [
+        -0.29300000000000104,
+        0.049999999999998934,
+        0.1169999999999991
+      ],
+      "positive_Asn_anchor_count": 3,
+      "negative_Asn_anchor_count": 0
+    }
+  ],
+  "decision": "The neutral positive control recovers the conserved-Asn contact in all three BRD2 BD2 searches, while the opposite enantiomer does not. Their score distributions overlap and two BD2 seed pairs favor the weak/inactive enantiomer by score alone. In BRD4 BD1 the expected positive-control Asn contact is absent in all three searches. Retain a receptor- and scaffold-dependent pose limitation and reject score-only potency or selectivity ranking.",
+  "uncertainty": "Seed SD measures search variability rather than experimental uncertainty. No JQ1 native-pose RMSD is claimed for these heterologous reference structures."
+}

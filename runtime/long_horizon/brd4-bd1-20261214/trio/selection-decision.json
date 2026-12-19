@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-12-14T14:53:50.953796+00:00",
+  "selected_parent_ids": [
+    "trio_01",
+    "trio_08"
+  ],
+  "explicit_form_ids": [
+    "trio_01_R",
+    "trio_01_S",
+    "trio_08_assigned"
+  ],
+  "rationale": {
+    "trio_01": "Compact cyclopropanecarboxamide/pyrazole hypothesis with MW 281, cLogP 3.16 and TPSA 46.92, no detected alerts and a plausible carbonyl recognition element. Explicitly compare both unresolved tetralin configurations.",
+    "trio_08": "Distinct carbonyl-rich heteroaromatic hypothesis with MW 416, cLogP 4.01 and TPSA 78.15, no detected alerts and no unresolved stereochemistry. Tests a larger alternative scaffold with two carbonyl recognition opportunities."
+  },
+  "policy_deviations": [],
+  "selection_scope": "Two structurally distinct, alert-free parents selected by the recorded chemical and target-recognition preferences. Source composite reward does not determine the ranking; biochemical binding remains unmeasured.",
+  "nonselected_scope": "Other returned structures remain in the complete intake. Some contain reactive or halogen alerts, lack an interpretable polar recognition element, or provide less useful diversity within the bounded two-parent follow-up."
+}

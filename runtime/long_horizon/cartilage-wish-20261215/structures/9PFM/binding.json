@@ -1,0 +1,105 @@
+{
+  "specification": {
+    "ligand": "LIG",
+    "original_ccd": "SWL",
+    "compound": "SW209415",
+    "uniprot": "P15428"
+  },
+  "target": {
+    "kind": "pdb",
+    "identifier": "9PFM",
+    "chains": [
+      "A"
+    ],
+    "structure_artifact": {
+      "id": "9PFM-HPGD-chain-A",
+      "name": "9PFM-chain-A.pdb",
+      "media_type": "chemical/x-pdb",
+      "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/9PFM-chain-A.pdb"
+    },
+    "provider": "rcsb-pdb",
+    "provider_version": "official-mmcif",
+    "requested_value": "9PFM",
+    "metadata_url": "https://www.rcsb.org/structure/9PFM",
+    "coordinate_url": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/source.cif.gz"
+  },
+  "pocket": {
+    "pocket_id": "9PFM-HPGD",
+    "target_identifier": "9PFM",
+    "chain": "A",
+    "numbering_scheme": "pdb_auth",
+    "source_kind": "reference_ligand",
+    "residues": [],
+    "artifact": {
+      "id": "rcsb-pocket-9PFM-HPGD",
+      "name": "9PFM-HPGD.json",
+      "media_type": "application/json",
+      "uri": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/pockets/9PFM/pockets/9PFM-HPGD.json"
+    },
+    "provider": "rcsb-pdb-pocket",
+    "provider_version": "pdb-auth-v1",
+    "target_artifact_id": "9PFM-HPGD-chain-A",
+    "reference_ligand": "LIG:A:302",
+    "box": {
+      "center": [
+        27.817,
+        -16.417,
+        8.532
+      ],
+      "size": [
+        25.23,
+        18.588,
+        20.822
+      ],
+      "units": "angstrom",
+      "method": "verified_reference_ligand_bounding_box",
+      "margin": 6.0
+    }
+  },
+  "reference_ligand": "LIG:A:302",
+  "native_sdf": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/native.sdf",
+  "smiles": "CCCC[S@@](=O)c1sc2nc(-c3nccs3)cc(-c3cnc(C)n3C)c2c1N",
+  "inchikey": "LKPKDKDBZLBUIC-MUUNZHRXSA-N",
+  "cofactor_sdf": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/NAD-native.sdf",
+  "cofactor_identity": "NAD:A:301",
+  "cofactor_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](CO[P@](=O)([O-])O[P@@](=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+  "cofactor_inchikey": "BAWFJGJZGIEFAR-NNYOXOHSSA-N",
+  "cofactor_formal_charge": 0,
+  "source": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/cartilage-wish-20261215/structures/9PFM/source.cif.gz",
+  "resolution_angstrom": "1.88",
+  "protein_domain_mappings": [
+    {
+      "align_id": "1",
+      "ref_id": "1",
+      "pdbx_PDB_id_code": "9PFM",
+      "pdbx_strand_id": "A",
+      "seq_align_beg": "2",
+      "pdbx_seq_align_beg_ins_code": null,
+      "seq_align_end": "259",
+      "pdbx_seq_align_end_ins_code": null,
+      "pdbx_db_accession": "P15428",
+      "db_align_beg": "2",
+      "pdbx_db_align_beg_ins_code": null,
+      "db_align_end": "259",
+      "pdbx_db_align_end_ins_code": null,
+      "pdbx_auth_seq_align_beg": "2",
+      "pdbx_auth_seq_align_end": "259"
+    }
+  ],
+  "other_chain_minimum_distance_angstrom": null,
+  "removed_alternate_atoms": 35,
+  "removable_components": [
+    "NAD:A:301",
+    "EDO:A:303",
+    "EDO:A:304"
+  ],
+  "normalization": {
+    "deposited_inchikey": "UNHFBUMWCMKPAQ-UHFFFAOYSA-N",
+    "published_inchikey": "LKPKDKDBZLBUIC-MUUNZHRXSA-N",
+    "method": "Apply PubChem CID129281194 bond orders and formal charges to the same 28 deposited heavy atoms; independently assign 3D stereochemistry; no coordinate movement.",
+    "reason": "CCD SWL hydrogen/oxidation representation differs from the published neutral R-sulfoxide."
+  },
+  "water_policy": "Remove crystallographic waters in docking; retain source and evaluate paper water-mediated contacts separately.",
+  "redox_scope": "Deposited component is NAD; author methods report NADH incubation. This discrepancy limits electrostatic/redox interpretation and will be preserved.",
+  "prepared_at": "2026-12-15T05:32:40.899363+00:00"
+}

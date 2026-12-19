@@ -1,0 +1,30 @@
+{
+  "arguments": {
+    "task_name": "BRD4 BD1 long-horizon pocket generation",
+    "target_name": "BRD4_BD1_6SWN",
+    "receptor_pdb_path": "/Users/dongxu/projects/FROGENT/runtime/long_horizon/brd4-bd1-20261214/trio/BRD4-BD1-receptor.pdb",
+    "center": [
+      13.227,
+      14.661,
+      1.752
+    ],
+    "size": [
+      22.857,
+      19.126,
+      21.207
+    ],
+    "candidate_count": 10,
+    "search_budget": 200,
+    "seed": 20261214,
+    "notes": "Prospective case; pocket-conditioned generation; downstream independent multiseed validation. Experimental potency not measured."
+  },
+  "receptor_selection": [
+    "selected_chain=A",
+    "polymer_atom_records=1043",
+    "removed:configured_component:EDO:A:203=4",
+    "removed:configured_component:GLU:A:201=9",
+    "removed:reference_ligand:LWB:A:202=38",
+    "removed:waters=270"
+  ],
+  "dropped_records": 321
+}

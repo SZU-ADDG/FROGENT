@@ -1,0 +1,98 @@
+{
+  "recorded_at": "2026-12-15T06:40:12.304167+00:00",
+  "valid_endpoint_outputs": 219,
+  "out_of_range": [
+    {
+      "id": "Dodda13",
+      "endpoint": "Clearance_Microsome_AZ",
+      "value": -5.677424469695053,
+      "units": "uL/min/mg",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "SW033291",
+      "endpoint": "PPBR_AZ",
+      "value": 110.25300972682996,
+      "units": "%",
+      "allowed_range": [
+        "0",
+        "100"
+      ]
+    },
+    {
+      "id": "r1_NH",
+      "endpoint": "Clearance_Microsome_AZ",
+      "value": -1.0781474151827197,
+      "units": "uL/min/mg",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r1_Nhydroxyethyl",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -1.3764224808096928,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r2_Ndimethylaminoethyl_Hplus",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -9.110953335151468,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r2_Ndimethylaminoethyl_Hplus",
+      "endpoint": "Clearance_Microsome_AZ",
+      "value": -10.155519302886264,
+      "units": "uL/min/mg",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r2_Nhydroxypropyl",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -0.8137712734593634,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r2_Nmethylaminoethyl_Hplus",
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "value": -5.439566523017432,
+      "units": "uL/min/10^6 cells",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "id": "r2_Nmethylaminoethyl_Hplus",
+      "endpoint": "Clearance_Microsome_AZ",
+      "value": -6.798343770982312,
+      "units": "uL/min/mg",
+      "allowed_range": [
+        "0",
+        "inf"
+      ]
+    }
+  ],
+  "policy": "Preserve raw values; exclude out-of-range predictions from ranking. Do not clip or interpret negative clearance as biological benefit.",
+  "screening_interpretation": "Classification outputs are model screening signals, not calibrated individual risk. ADMET-AI point estimates have no case-specific uncertainty estimate. Small endpoint differences do not establish improvement."
+}

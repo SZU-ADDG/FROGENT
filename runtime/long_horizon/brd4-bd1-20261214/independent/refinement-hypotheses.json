@@ -1,0 +1,56 @@
+{
+  "case_id": "brd4-bd1-20261214",
+  "round": 1,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "max",
+  "model_context": {
+    "source": "runtime/long_horizon/brd4-bd1-20261214/properties/admet-summary.json",
+    "hydroxymethyl_solubility_delta_vs_GSK778": 0.7826,
+    "para_aza_solubility_delta_vs_GSK778": 1.1573,
+    "hERG_model_output_range_round0": [0.9325, 0.9665],
+    "interpretation": "These are ADMET-AI model outputs, not experimental results. The two solubility shifts are from separate round-0 analogues; no additivity or combined-analogue prediction is assumed. The round-0 hERG outputs are close and do not distinguish these designs."
+  },
+  "designs": [
+    {
+      "id": "r1_hydroxymethyl_para_aza",
+      "parent_id": "gsk778_hydroxymethyl",
+      "edit": "On the hydroxymethyl parent, replace the para phenyl C-H of the 1-phenylethyl substituent with ring nitrogen to give 4-pyridyl. Retain the pyrrolidine N-H, linker, dimethylisoxazole, imidazoquinoline core, and both stereocentres.",
+      "rank": 1,
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CCNC4)cc3c2n1[C@H](C)c1ccncc1",
+      "inchikey": "IWXKHISHZFAQEX-MJGOQNOKSA-N",
+      "CIP": {
+        "pyrrolidine_linker": "S",
+        "1-phenylethyl": "R"
+      },
+      "expected_benefit": "Combines the two round-0 edits whose individual AqSolDB model outputs improved versus GSK778, while leaving the reported pyrrolidine water-network group intact. The combined solubility change is unknown until this structure is scored or measured; no additive gain is claimed.",
+      "failure_mode": "The combined polarity increase may reduce permeability or weaken hydrophobic binding; the para aza edit may alter protonation and the combined solubility output may be non-additive.",
+      "falsification": "Measure kinetic solubility at matched pH and BRD4 BD1/BD2 binding side by side with the hydroxymethyl parent and GSK778. Reject if solubility fails to improve over the hydroxymethyl parent or BD1 binding/selectivity falls outside the prespecified project margin."
+    },
+    {
+      "id": "r1_hydroxymethyl_alpha_gem_difluoropyrrolidine",
+      "parent_id": "gsk778_hydroxymethyl",
+      "edit": "Replace the pyrrolidine carbon alpha to N on the longer ring path, distal from the linker stereocentre, with CF2: OC[C@H]4CCNC4 -> OC[C@H]4CC(F)(F)NC4. Retain the secondary N-H, dimethylisoxazole, imidazoquinoline core, and both stereocentres.",
+      "rank": 2,
+      "smiles": "OCc1nc2cnc3cc(-c4c(C)noc4C)c(OC[C@H]4CC(F)(F)NC4)cc3c2n1[C@H](C)c1ccccc1",
+      "inchikey": "ZMTRAIRQAYXTBU-MJGOQNOKSA-N",
+      "CIP": {
+        "pyrrolidine_linker": "S",
+        "1-phenylethyl": "R"
+      },
+      "expected_benefit": "Alpha gem-difluorination is a testable inductive strategy to lower pyrrolidine basicity while preserving N-H and the water-network donor geometry. A pKa decrease is a hypothesis requiring measurement. RDKit predicts MW 533.579 and neutral-form Crippen cLogP 5.539; these do not establish pKa or ADMET benefit.",
+      "failure_mode": "The pKa may not decrease meaningfully, or reduced protonation may weaken the Asp144/Asp145 water-network interaction and BD1 selectivity. Added mass and altered ring conformation may also impair exposure or binding.",
+      "falsification": "Measure aqueous pKa and matched BRD4 BD1/BD2 binding against the hydroxymethyl parent and GSK778. No measurable pKa decrease, or loss of BD1 binding/selectivity beyond the prespecified project margin, falsifies the design rationale. Use an experimental hERG patch-clamp assay before claiming reduced hERG liability; ADMET-AI output is not a substitute."
+    }
+  ],
+  "rdkit_validation": {
+    "status": "both structures parsed and sanitized",
+    "version": "2026.03.3",
+    "python": "/Users/dongxu/miniconda3/bin/python3.13",
+    "both_candidates": {
+      "two_assigned_stereocentres": true,
+      "CIP_labels_match_parent": ["S", "R"],
+      "dimethylisoxazole_and_imidazoquinoline_retained": true,
+      "pyrrolidine_NH_retained": true
+    }
+  }
+}
