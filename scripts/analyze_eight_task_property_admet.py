@@ -14,8 +14,6 @@ import time
 from pathlib import Path
 from typing import Any
 
-from admet_ai import ADMETModel
-from rdkit import Chem, rdBase
 from scipy.stats import spearmanr
 
 
@@ -60,6 +58,9 @@ def _regression_metrics(gold: list[float], predicted: list[float]) -> dict[str, 
 
 
 def run(source_csv: Path) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    from admet_ai import ADMETModel
+    from rdkit import Chem, rdBase
+
     with source_csv.open(newline="", encoding="utf-8-sig") as handle:
         source_rows = list(csv.DictReader(handle))
     if len(source_rows) != 20:

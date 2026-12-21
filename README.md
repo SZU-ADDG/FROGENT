@@ -212,6 +212,10 @@ python3 -m unittest discover -s tests -p 'test_networked_three_seed_comparison.p
 
 These checks use the published model inputs and recorded aggregate results. Rescoring new predictions requires the separate reference answers.
 
+The ADMET metric tests run independently of model inference. To reproduce predictions, install [ADMET-AI](https://github.com/swansonk14/admet_ai) from upstream using the version range in `requirements.txt`. The full installation above includes this dependency. FROGENT does not redistribute model weights. Obtain any required model access or credentials directly from the provider under its terms.
+
+The two rigid-cofactor integration tests use AutoDock Vina 1.2.7 at `runtime/tools/vina/1.2.7/vina` and the Meeko executables `mk_prepare_ligand.py` and `mk_prepare_receptor.py` under `runtime/long_horizon/brd4-bd1-20261214/venv/bin/`. These local tools are excluded from Git. The adapter import test runs with Python site packages disabled.
+
 ---
 
 ## 📚 Documentation
