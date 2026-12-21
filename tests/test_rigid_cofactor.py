@@ -4,24 +4,17 @@ import sys
 import tempfile
 import unittest
 from dataclasses import replace
+from importlib.util import find_spec
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-try:
+HAS_RIGID_COFACTOR_DEPS = all(find_spec(name) is not None for name in ("gemmi", "meeko", "rdkit"))
+if HAS_RIGID_COFACTOR_DEPS:
     import gemmi
     import meeko
     from rdkit import Chem
-    from agent.docking.rigid_cofactor import (
-        RigidCofactorIdentity,
-        RigidCofactorInputPreparer,
-        RigidCofactorSpec,
-        _find_residue,
-    )
-    HAS_RIGID_COFACTOR_DEPS = True
-except ImportError:
-    HAS_RIGID_COFACTOR_DEPS = False
 
 from agent.core.contracts import ArtifactRef  # noqa: E402
 from agent.docking.docking_conformer import RDKitConformerBuilder  # noqa: E402
@@ -31,12 +24,16 @@ from agent.docking.docking_types import (  # noqa: E402
 from agent.docking.dynamic_receptor import ReceptorComponentPolicy  # noqa: E402
 from agent.docking.dynamic_vina import DynamicVinaConfig, DynamicVinaInputPreparer  # noqa: E402
 from agent.docking.pocket_geometry import PocketGeometry  # noqa: E402
+from agent.docking.rigid_cofactor import (  # noqa: E402
+    RigidCofactorIdentity, RigidCofactorInputPreparer, RigidCofactorSpec, _find_residue,
+)
 from agent.molecular.molecular_binding import MolecularInputBinding  # noqa: E402
 
 
 CASE = ROOT / "runtime/long_horizon/cartilage-wish-20261215"
 STRUCTURE = CASE / "structures/9PFL/9PFL-chain-A.pdb"
 BINDING_PATH = CASE / "structures/9PFL/binding.json"
+POCKET_PATH = CASE / "pockets/9PFL/pockets/9PFL-HPGD.json"
 NAD_SDF = CASE / "structures/9PFL/NAD-native.sdf"
 VINA_BIN = ROOT / "runtime/tools/vina/1.2.7/vina"
 VENV = CASE.parent / "brd4-bd1-20261214/venv"
@@ -48,6 +45,16 @@ HAS_LOCAL_TOOLS = (
     and (VENV / "bin/mk_prepare_ligand.py").is_file()
     and (VENV / "bin/mk_prepare_receptor.py").is_file()
 )
+
+
+class RigidCofactorImportTests(unittest.TestCase):
+    def test_adapter_imports_without_scientific_packages(self):
+        code = (
+            "import sys; sys.path.insert(0, sys.argv[1]); "
+            "from agent.docking.rigid_cofactor import RigidCofactorInputPreparer; "
+            "assert {'gemmi', 'meeko', 'rdkit'}.isdisjoint(sys.modules)"
+        )
+        subprocess.run([sys.executable, "-I", "-S", "-B", "-c", code, str(ROOT)], check=True)
 
 
 @unittest.skipUnless(
@@ -63,7 +70,10 @@ class RigidCofactorTests(unittest.TestCase):
         cls.heavy_atom_names = tuple(sorted(
             atom.name.strip() for atom in cls.nad
             if atom.element.name.upper() not in {"H", "D"}))
-        cls.target_artifact = ArtifactRef(**cls.binding["target"]["structure_artifact"])
+        cls.target_artifact = replace(
+            ArtifactRef(**cls.binding["target"]["structure_artifact"]),
+            uri=str(STRUCTURE.resolve(strict=True)),
+        )
         cls.nad_artifact = ArtifactRef(
             "9PFL-NAD-A-302", NAD_SDF.name, "chemical/x-mdl-sdfile", str(NAD_SDF.resolve()))
         cls.identity = RigidCofactorIdentity(
@@ -180,7 +190,9 @@ def _docking_input(target_artifact):
         target_artifact, target_data["provider"], target_data["provider_version"],
         target_data["requested_value"], target_data["metadata_url"],
         target_data["coordinate_url"])
-    pocket_artifact = ArtifactRef(**pocket_data["artifact"])
+    pocket_artifact = replace(
+        ArtifactRef(**pocket_data["artifact"]), uri=str(POCKET_PATH.resolve(strict=True))
+    )
     box = pocket_data["box"]
     pocket = PocketBinding(
         pocket_data["pocket_id"], pocket_data["target_identifier"], pocket_data["chain"],

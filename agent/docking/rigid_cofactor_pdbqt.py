@@ -1,11 +1,7 @@
 import math
 import re
 from pathlib import Path
-
-import gemmi
-import meeko
-from meeko import MoleculePreparation, PDBQTWriterLegacy
-from rdkit import Chem
+from types import ModuleType
 
 from agent.core.contracts import ArtifactRef
 from agent.docking.docking_local import VinaPreparedInput
@@ -42,7 +38,7 @@ def _selector_removals(prepared: VinaPreparedInput) -> set[str]:
     return values
 
 
-def _find_residue(structure: gemmi.Structure, identity: str) -> gemmi.Residue:
+def _find_residue(structure, identity: str):
     component, chain_name, number, insertion_code = _parse_residue_identity(identity)
     found = [residue for chain in structure[0] if chain.name == chain_name
              for residue in chain if residue.name == component and residue.seqid.num == number
@@ -56,7 +52,7 @@ def _find_residue(structure: gemmi.Structure, identity: str) -> gemmi.Residue:
     return residue
 
 
-def _heavy_atoms(residue: gemmi.Residue) -> dict[str, tuple[str, tuple[float, float, float]]]:
+def _heavy_atoms(residue) -> dict[str, tuple[str, tuple[float, float, float]]]:
     values = {}
     for atom in residue:
         element = atom.element.name.upper()
@@ -70,9 +66,8 @@ def _heavy_atoms(residue: gemmi.Residue) -> dict[str, tuple[str, tuple[float, fl
     return values
 
 
-def _load_and_validate(spec, residue: gemmi.Residue,
-                       path: Path) -> tuple[Chem.Mol, dict[str, tuple[str, tuple[float, float, float]]]]:
-    supplier = Chem.SDMolSupplier(str(path), sanitize=True, removeHs=False)
+def _load_and_validate(spec, residue, path: Path, *, chem: ModuleType):
+    supplier = chem.SDMolSupplier(str(path), sanitize=True, removeHs=False)
     molecules = [molecule for molecule in supplier if molecule is not None]
     if len(molecules) != 1:
         raise ValueError("cofactor SDF must contain exactly one readable molecule")
@@ -80,8 +75,8 @@ def _load_and_validate(spec, residue: gemmi.Residue,
     if molecule.GetNumConformers() != 1:
         raise ValueError("cofactor SDF must contain one deposited-coordinate conformer")
     identity = spec.expected_identity
-    smiles = Chem.MolToSmiles(molecule, canonical=True, isomericSmiles=True)
-    inchikey = Chem.MolToInchiKey(molecule)
+    smiles = chem.MolToSmiles(molecule, canonical=True, isomericSmiles=True)
+    inchikey = chem.MolToInchiKey(molecule)
     formal_charge = sum(atom.GetFormalCharge() for atom in molecule.GetAtoms())
     if (identity.component_id != residue.name or smiles != identity.canonical_isomeric_smiles
             or inchikey != identity.inchikey or formal_charge != identity.formal_charge
@@ -109,9 +104,9 @@ def _load_and_validate(spec, residue: gemmi.Residue,
     return molecule, {name: target_atoms[name] for name in identity.heavy_atom_names}
 
 
-def _set_pdb_info(atom: Chem.Atom, name: str, spec, serial: int) -> None:
+def _set_pdb_info(atom, name: str, spec, serial: int, *, chem: ModuleType) -> None:
     component, chain, number, _ = _parse_residue_identity(spec.residue_identity)
-    info = Chem.AtomPDBResidueInfo()
+    info = chem.AtomPDBResidueInfo()
     info.SetName(f" {name:<3}"[:4])
     info.SetResidueName(component)
     info.SetChainId(chain)
@@ -121,10 +116,10 @@ def _set_pdb_info(atom: Chem.Atom, name: str, spec, serial: int) -> None:
     atom.SetMonomerInfo(info)
 
 
-def _prepare_rigid_pdbqt(molecule: Chem.Mol,
+def _prepare_rigid_pdbqt(molecule,
                          heavy_atoms: dict[str, tuple[str, tuple[float, float, float]]],
-                         spec) -> tuple[list[str], list[str]]:
-    mol = Chem.Mol(molecule)
+                         spec, *, chem: ModuleType, meeko: ModuleType) -> tuple[list[str], list[str]]:
+    mol = chem.Mol(molecule)
     coordinates = mol.GetConformer().GetPositions()
     remaining = dict(heavy_atoms)
     for atom in mol.GetAtoms():
@@ -138,18 +133,18 @@ def _prepare_rigid_pdbqt(molecule: Chem.Mol,
         if len(candidates) != 1:
             raise ValueError("cofactor atom-name mapping is ambiguous")
         name = candidates[0]
-        _set_pdb_info(atom, name, spec, atom.GetIdx() + 1)
+        _set_pdb_info(atom, name, spec, atom.GetIdx() + 1, chem=chem)
         del remaining[name]
     if remaining:
         raise ValueError("cofactor heavy atom mapping is incomplete")
-    mol = Chem.AddHs(mol, addCoords=True)
+    mol = chem.AddHs(mol, addCoords=True)
     for atom in mol.GetAtoms():
         if atom.GetPDBResidueInfo() is None:
-            _set_pdb_info(atom, f"H{atom.GetIdx() % 1000:03d}", spec, atom.GetIdx() + 1)
-    preparation = MoleculePreparation(
+            _set_pdb_info(atom, f"H{atom.GetIdx() % 1000:03d}", spec, atom.GetIdx() + 1, chem=chem)
+    preparation = meeko.MoleculePreparation(
         rigidify_bonds_smarts=["[*]~[*]"], rigidify_bonds_indices=[(0, 1)])
     setup = preparation.prepare(mol)[0]
-    pdbqt, success, error = PDBQTWriterLegacy.write_string(setup, remove_smiles=True)
+    pdbqt, success, error = meeko.PDBQTWriterLegacy.write_string(setup, remove_smiles=True)
     if not success:
         raise ValueError(f"Meeko rigid cofactor preparation failed: {error}")
     lines = [line for line in pdbqt.splitlines() if line.strip()]
@@ -199,24 +194,23 @@ def _context_records(heavy_atoms, spec, first_serial: int) -> list[str]:
     return records
 
 
-def _polymer_coordinates(structure: gemmi.Structure, selected_chain: str):
+def _polymer_coordinates(structure, selected_chain: str):
     if len(structure) != 1:
         raise ValueError("polymer coordinate validation requires one model")
+    residues = (
+        residue for chain in structure[0] if chain.name == selected_chain
+        for residue in chain if residue.het_flag == "A"
+    )
     values = {}
-    for chain in structure[0]:
-        if chain.name != selected_chain:
-            continue
-        for residue in chain:
-            if residue.het_flag != "A":
+    for residue in residues:
+        for atom in residue:
+            if atom.element.name.upper() in {"H", "D"}:
                 continue
-            for atom in residue:
-                if atom.element.name.upper() in {"H", "D"}:
-                    continue
-                key = (chain.name, residue.name, residue.seqid.num,
-                       residue.seqid.icode.strip(), atom.name.strip())
-                if key in values:
-                    raise ValueError("polymer heavy atom identity is duplicated")
-                values[key] = (float(atom.pos.x), float(atom.pos.y), float(atom.pos.z))
+            key = (selected_chain, residue.name, residue.seqid.num,
+                   residue.seqid.icode.strip(), atom.name.strip())
+            if key in values:
+                raise ValueError("polymer heavy atom identity is duplicated")
+            values[key] = (float(atom.pos.x), float(atom.pos.y), float(atom.pos.z))
     return values
 
 

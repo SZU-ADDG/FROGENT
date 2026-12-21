@@ -1,9 +1,6 @@
 from dataclasses import dataclass, replace
+from importlib import import_module
 from pathlib import Path
-
-import gemmi
-import meeko
-from rdkit import rdBase
 
 from agent.core.contracts import ArtifactRef
 from agent.docking.docking_local import VinaPreparedInput, contained_file
@@ -88,6 +85,11 @@ class RigidCofactorInputPreparer:
             if spec.target_artifact != value.target.structure_artifact:
                 raise ValueError("rigid cofactor target artifact lineage mismatch")
 
+        # 仅在执行准备时加载科学计算库，依赖缺失时不生成中间文件。
+        gemmi = import_module("gemmi")
+        meeko = import_module("meeko")
+        chem = import_module("rdkit.Chem")
+        rd_base = import_module("rdkit.rdBase")
         prepared = self.base_preparer.prepare(value)
         receptor_path = contained_file(root, prepared.receptor)
         output_dir = prepared.output_directory.resolve(strict=True)
@@ -117,10 +119,10 @@ class RigidCofactorInputPreparer:
                 raise ValueError("base selector did not explicitly remove native cofactor")
             if _has_pdbqt_residue(receptor_text, spec.residue_identity):
                 raise ValueError("base prepared receptor already contains native cofactor")
-            molecule, heavy_atoms = _load_and_validate(spec, residue,
-                                                       contained_file(root, spec.sdf_artifact))
+            molecule, heavy_atoms = _load_and_validate(
+                spec, residue, contained_file(root, spec.sdf_artifact), chem=chem)
             component_records, pdbqt_atoms = _prepare_rigid_pdbqt(
-                molecule, heavy_atoms, spec)
+                molecule, heavy_atoms, spec, chem=chem, meeko=meeko)
             _validate_pdbqt_heavy_atoms(pdbqt_atoms, heavy_atoms, spec)
             cofactor_records.extend(component_records)
             atom_count += len(heavy_atoms)
@@ -151,7 +153,7 @@ class RigidCofactorInputPreparer:
         sources = (value.target.structure_artifact,
                    *(item.sdf_artifact for item in self.cofactors), selected_pdb)
         provenance = PreparationProvenance(
-            "frogent-rigid-cofactor", f"meeko-{meeko.__version__};rdkit-{rdBase.rdkitVersion}",
+            "frogent-rigid-cofactor", f"meeko-{meeko.__version__};rdkit-{rd_base.rdkitVersion}",
             sources, (context_ref, receptor_ref),
             ("rdkit-add-polar-hydrogens", "meeko-rigidify-all-bonds",
              "merge-rigid-pdbqt-atoms"),
@@ -166,8 +168,7 @@ class RigidCofactorInputPreparer:
                                                provenance))
 
 
-def _context_cofactors_match(structure: gemmi.Structure,
-                             source: gemmi.Structure,
+def _context_cofactors_match(structure, source,
                              specs: tuple[RigidCofactorSpec, ...]) -> bool:
     for spec in specs:
         residue = _find_residue(structure, spec.residue_identity)
@@ -177,8 +178,7 @@ def _context_cofactors_match(structure: gemmi.Structure,
     return True
 
 
-def _validate_context_cofactors(structure: gemmi.Structure,
-                                source: gemmi.Structure,
+def _validate_context_cofactors(structure, source,
                                 specs: tuple[RigidCofactorSpec, ...]) -> None:
     if not _context_cofactors_match(structure, source, specs):
         raise ValueError("merged context PDB does not retain native cofactor identities")
