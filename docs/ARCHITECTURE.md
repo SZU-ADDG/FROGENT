@@ -1,15 +1,16 @@
 # FROGENT Agent Architecture
 
-## 产品边界
+## Product Boundary
 
-FROGENT 的产品核心由三类能力组成：
+FROGENT's core product comprises three capabilities:
 
-1. retrieval 与 Deep Research；
-2. 定性科学判断和方案优先级；
-3. 科学工具的可靠执行与结果解释。
+1. Biomedical retrieval and deep literature research;
+2. Qualitative scientific judgment and hypothesis prioritization;
+3. Reliable execution and interpretation of scientific tools.
 
-Harness 统一管理 context、policy、memory、evidence、tool budget、events、停止条件
-和恢复。App、Skills 与 MCP 都通过这条边界进入 runtime。
+The harness unifies context assembly, policy enforcement, memory, evidence admission, tool budgets,
+typed events, stop conditions, and recovery. The web app, Skills, and MCP servers all enter the
+runtime through this boundary.
 
 ```text
 User / web app / Skill

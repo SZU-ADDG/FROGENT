@@ -1,12 +1,12 @@
 # FROGENT Harness
 
-## 定义
+## Definition
 
-FROGENT harness 是围绕模型、Agents、Skills、Apps 和 MCP providers 的控制系统。它负责一次 job 的 context 装配、规划、路由、策略检查、工具执行、evidence 准入、状态推进、事件输出、停止判断与恢复。
+The FROGENT harness is the control plane surrounding models, Agents, Skills, web apps, and MCP providers. It governs per-job context assembly, planning, routing, policy checks, tool execution, evidence admission, state transitions, typed event emission, stopping rules, and recovery.
 
-模型负责提出下一步意图。harness 决定该意图能否执行、执行结果进入哪个数据层、哪些内容允许进入工作 memory，以及 job 何时结束。
+The language model proposes the next intent; the harness determines whether that intent is permitted, which data layer stores the output, which records qualify for working memory, and when the job terminates.
 
-## 当前闭环
+## Current Control Loop
 
 ```mermaid
 flowchart LR
@@ -29,25 +29,18 @@ flowchart LR
     N --> L
 ```
 
-当前 runtime 已具备 typed research、design、molecular 与 docking paths，bounded conversation context，
-evidence admission/revocation、project-contained artifacts、persistent research/conversation/design memory、
-typed events、safe partial failures，以及默认无固定墙钟 timeout 的 provider 与模型边界。
+The current runtime supports typed research, design, molecular, and docking paths; bounded conversation context; evidence admission and revocation; project-contained artifacts; persistent research, conversation, and design memory; typed events; safe partial failures; and provider/model boundaries without arbitrary default wall-clock timeouts.
 
-TrioWorkspace 通过 project-contained stdio MCP 接入五个私有异步引擎。Harness 先保存 typed
-submission 与 task ID，再轮询 owner-isolated 状态；成功结果只以 byte-size/SHA-256 校验后的
-project-local artifact references 进入后续判断。HMAC secret 在远端一次性 relay 内使用，本地
-runtime、Skills、events 和模型上下文都不接触该凭据。
+TrioWorkspace integrates five private asynchronous engines through a project-contained stdio MCP adapter. The harness stores typed submissions and task IDs, polls owner-isolated status, and admits completed outputs only as byte-size and SHA-256 verified project-local artifact references. The HMAC secret stays inside a one-shot remote relay and is never exposed to the local runtime, Skills, events, or model context.
 
-当前仍需继续收敛的架构点：
+Remaining architectural convergence items:
 
-- 混合 research + design + molecular/docking 请求需要组合能力计划，当前自动路由仍以单一路径为主。
-- `DesignCalibrator` 已提供 typed production hook，具体 calibration request 只有在适配的 executor
-  已配置并且结构、target、pocket 或 evidence 输入充分时才执行。
-- Quantitative design 已生成 typed optimizer handoff；实际 evolutionary、Bayesian optimization 或 RL
-  executor 仍需稳定 capability 与结果回流接口。
-- Attachment metadata 已进入 app boundary，design 与 molecular reasoning 仍需按 artifact policy 选择内容。
+- Mixed research + design + molecular/docking requests require composed multi-capability plans; automatic routing currently prioritizes single primary paths.
+- `DesignCalibrator` provides a typed production hook; concrete calibration requests run only when a matching executor is configured and verified structure, target, pocket, or evidence inputs are available.
+- Quantitative design produces typed optimizer handoffs; live evolutionary, Bayesian optimization, or RL executors require stable capability and result-feedback contracts.
+- Attachment metadata enters the app boundary; design and molecular reasoning should select attachment contents strictly by artifact policy.
 
-## 目标组件
+## Target Components
 
 ```mermaid
 flowchart LR
@@ -129,8 +122,8 @@ Deterministic tests cover transitions, capability allowlists, budgets, memory ad
 
 Useful trace metrics include unsupported factual-claim rate, citation precision, anchor recall, screening agreement, hypothesis diversity, recommendation stability after calibration, hard-block accuracy, experiment value, memory admission count, evidence revocations, tool failure rate, and time to an acceptance condition.
 
-定性科学判断的逐层实现矩阵、五案例语义评估及其 claim limits 见
-[QUALITATIVE_JUDGMENT.md](QUALITATIVE_JUDGMENT.md)。
+For the layered implementation matrix, five-case semantic evaluation, and claim boundaries of qualitative scientific judgment, see
+[QUALITATIVE_JUDGMENT.md](QUALITATIVE_JUDGMENT.md).
 
 ## Remaining integration sequence
 

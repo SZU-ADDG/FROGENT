@@ -17,7 +17,6 @@
   <a href="#-architecture--active-tool-space">Architecture</a> &bull;
   <a href="#-eight-task-benchmark-evaluation">Benchmarks</a> &bull;
   <a href="#-instrumented-long-horizon-campaigns">Long-Horizon Campaigns</a> &bull;
-  <a href="#-failure-auditing--scientific-boundaries">Failure Auditing</a> &bull;
   <a href="#-installation--quick-start">Quick Start</a> &bull;
   <a href="#-verification--reproducibility">Verification</a>
 </p>
@@ -144,18 +143,6 @@ Beyond unit benchmarks, we archived two fully instrumented multi-hour prospectiv
     </td>
   </tr>
 </table>
-
----
-
-## 🔍 Failure Auditing & Scientific Boundaries
-
-FROGENT explicitly preserves tool failures, out-of-range predictions, and unsupported schema classes rather than silently masking them. Below are two documented tool-level failure modes motivating FROGENT's fail-closed admission gates, medicinal-chemistry filtering, and forward reaction-graph verification:
-
-<div align="center">
-  <img src="docs/assets/frogent-limitations-audit.png" alt="Illustrative Failure Cases of Integrated Scientific Tools" width="96%" />
-  <br />
-  <sub><b>Audited scientific-tool failure modes:</b> (a) Pocket2Mol generating chemically unstable peroxide (–O–O–) motifs in the ERK2 binding site (PDB: 8AOJ); (b) DirectMultiStep proposing a non-optimal reductive amination relying on a more complex precursor than the target, contrasted with the established S<sub>N</sub>Ar coupling route.</sub>
-</div>
 
 ---
 

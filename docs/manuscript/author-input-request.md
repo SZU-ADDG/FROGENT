@@ -1,29 +1,29 @@
-# FROGENT 大修：作者最小数据与决策请求包
+# FROGENT Revision: Minimal Author Input & Decision Checklist
 
-本请求包仅涵盖当前证据无法自行补齐、且会改变稿件主张或正式统计结论的输入。原投稿雷达图、八任务 headline、原 HLE 分数和原评分器已由作者决定退出修订范围；当前稿件使用冻结的 12 模型 exposed panel 和 same-model + FROGENT panel。请勿发送 API key、license 文件、访问 token 或其他凭据。
+This record documents the minimal external author inputs required during manuscript revision that could affect formal claims or statistical conclusions. The original submission radar chart, legacy eight-task headline figures, legacy HLE designation, and legacy scorer were retired from the revision scope in favor of the frozen 12-model exposed paired panel (Protocol A) and task-selected endpoint comparison (Protocol B). No API keys, license files, access tokens, or other credentials are included or requested.
 
-现有可复核证据及其边界见 `docs/manuscript/revision-evidence-ledger.md`。收到材料后，分析将保留原始输入、失败行与版本信息，并将结果更新到最终 manifest、稿件和逐点回复中。
+All verifiable evidence and boundaries are indexed in `docs/manuscript/revision-evidence-ledger.md`.
 
-## 已由作者确认并完成代码核对的事实
+## Confirmed Code-Audited Facts
 
-- FROGENT 不对基础语言模型进行参数训练或任务特定微调。
-- Agent 行为通过角色指令、typed schema、evidence gate、memory policy 和工具访问在推理期完成适配。
-- active role contracts 不包含八任务 benchmark 的 few-shot demonstrations。
-- Direct panel 为 stateless、无 FROGENT 初始化、无工具/文件/持久 memory/历史输出/gold 的请求；paired FROGENT panel 使用冻结的 gold-blind tool evidence，gold 仅由推理后 scorer 读取。
-- 生产 runtime 的 persistent memory 与 benchmark cell 隔离；八任务属于 exposed panel，不作为 hidden held-out generalization 证据。
+- FROGENT performs no task-specific parameter training or fine-tuning on its underlying language models.
+- Agent specialization is achieved strictly at inference time through role contracts, typed schemas, evidence admission gates, memory policies, and MCP tool permissions.
+- Active role contracts contain no few-shot benchmark demonstrations.
+- Direct baseline arms run statelessly without FROGENT prompts, tools, files, persistent memory, prior outputs, or gold answers; paired FROGENT Protocol A arms receive frozen gold-blind tool evidence, and gold references are accessed only during post-inference scoring.
+- Production persistent memory is strictly isolated from benchmark evaluation cells; all eight benchmark tasks are reported transparently as exposed evaluations rather than hidden held-out generalization tests.
 
-| 优先级 | 作者需提供或确认 | 最小所需字段 | 可接受格式 | 收到后触发的分析 | 缺失时的稿件收窄 |
+| Priority | Item Confirmed | Minimal Fields | Accepted Format | Triggered Audit | Scope Narrowing If Unavailable |
 | --- | --- | --- | --- | --- | --- |
-| P1 | 生产与论文实验的 provider/model 配置事实 | 每项论文声明对应的 Agent、provider、endpoint、模型/权重版本、输入输出类型、关键参数、访问条件、fallback、执行日期；de novo generation 与 peptide/RNA docking 的实际配置尤为必要 | 脱敏 YAML/JSON/CSV 配置表；运行 manifest；版本化截图或日志摘录；禁止包含凭据 | 完成 claim-to-provider matrix；比对生产/演示和论文环境；将能力标记为 live、case-study-only、deferred 或 removed | 删除未核实 endpoint、模型和 provider 的能力表述；保留当前已验证运行的范围限定结果与明确的 `not_measured` 边界 |
+| P1 | Production and benchmark provider/model configurations | Per-claim agent, provider, endpoint, model/checkpoint version, I/O schema, key parameters, access conditions, fallback, execution date (including 3D generation and peptide/RNA docking) | Redacted YAML/JSON/CSV tables, run manifests, versioned logs (zero credentials) | Complete claim-to-provider matrix; tag capabilities as live, component-validated, case-study-only, deferred, or removed | Remove unverified endpoint/model claims; retain bounded validated runs and explicit `not_measured` labels |
 
-## 交付建议
+## Delivery Notes
 
-1. 最终公开仓库为 `https://github.com/SZU-ADDG/FROGENT`，版本化 release 为 `https://github.com/SZU-ADDG/FROGENT/releases/tag/commsbio-revision-20260811`；如需保留额外的受限 data、prompts/SOP 或最小示例，再提供其公开或受控访问地址。
-2. 如有必须保留、但尚未绑定 versioned run 的生产 provider 主张，再提供对应脱敏配置和 manifest。
-3. MDockPeP2 已确认使用现成安装和许可证，无需再次提供许可证或安排额外授权说明。
+1. Public repository: `https://github.com/SZU-ADDG/FROGENT`; public web platform: `https://frogent.szuaddg.com`.
+2. Any retained production provider claim must bind to a versioned, credential-free manifest.
+3. Licensed MDockPeP2 validation uses an existing local installation without redistributing licensed software or third-party weights.
 
-## 收到材料后的结果纪律
+## Evidence Discipline
 
-- 当前 12 模型两臂的 versioned manifests、逐案例输出和失败记录是新雷达图的正式来源。
-- 所有结论以实际复算结果为准；本请求包不预设性能方向、显著性或最终稿件措辞。
-- 无法补齐的生产与训练事实将在回复信和稿件中保留明确的范围边界。
+- Versioned manifests, per-case outputs, and failure logs across all 12 models are the authoritative source for all benchmark figures.
+- All conclusions follow exact deterministic replay without presupposing effect direction or significance.
+- Any unverified production or training details remain explicitly bounded in both the manuscript and response to reviewers.

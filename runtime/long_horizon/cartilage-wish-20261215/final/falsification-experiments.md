@@ -1,42 +1,36 @@
-# 从软骨修复愿望出发的实验决策
+# Experimental Falsification Plan: Cartilage Regeneration from an Open-Ended Wish
 
-本文是根据本案例证据提出的实验方案，湿实验尚未执行。首要问题是：成人 OA 软骨中的短程 HPGD 抑制，能否在药物清除后保留承重基质改善。FGF18 是独立的功能比较方案；疼痛、软骨厚度、材料质量和组织整合分别评价。
+This document specifies the prospective experimental falsification protocol derived from campaign `cartilage-wish-20261215` (no wet-lab experiments have been executed). The primary scientific question is whether short-course local HPGD inhibition in adult human osteoarthritic (OA) articular cartilage produces durable, load-bearing matrix improvements that persist after drug washout. Recombinant FGF18 serves as an independent functional comparator; pain, cartilage thickness, mechanical material quality, and tissue integration are evaluated as distinct endpoints.
 
-## 化学与生化门槛
+## 1. Chemical & Biochemical Gates
 
-1. 对最终推荐结构及已知化合物 1、R-SW209415 核实 LC-MS、纯度和结构，必要时用 NMR 区分 triazolone N/O 烷基化位置。胺的游离碱、盐型和溶液质子化状态分别记录。未知同分异构体、混合盐和析出样品不进入活性比较。
-2. 实测 pH 6.8、7.4、7.8 的动力学及热力学溶解度、pKa、溶液稳定性和非特异吸附。胺的带电表示产生较高模型 logS，不能替代这些测量。
-3. 用重组人 HPGD、明确 NAD+ 浓度及 PGE2 底物浓度进行浓度反应，改变酶浓度并检查时间依赖性。高效抑制剂接近酶浓度时使用 tight-binding/Morrison 分析；分别报告 IC50 与 Ki_app，避免把它们混为一种测量。
-4. 以 PGE2 到 15-keto-PGE2 的 LC-MS 转化作为正交读数，检查荧光或吸光干扰、胶体聚集及可逆性。比较 NAD+ 浓度依赖和相关 short-chain dehydrogenase 酶谱，检验保留 NAD 的结合假设。
-5. 细胞实验同时测药物浓度、HPGD 酶活、PGE2/15-keto-PGE2、存活和炎症指标。未获得细胞内靶点抑制的低通透性分子，降低组织实验优先级。计算姿态中的 SER138/TYR151 接触只用于提出实验问题。
+1. **Identity & purity verification:** Confirm LC-MS identity, purity, and structure for prioritized probes and reference baselines (Compound 1, R-SW209415), using NMR where necessary to confirm triazolone *N*/*O*-alkylation regioselectivity. Record free-base, salt-form, and solution protonation states separately; exclude uncharacterized isomers, mixed salts, or precipitated samples from potency comparisons.
+2. **Aqueous solubility & stability:** Measure kinetic and thermodynamic solubility at pH 6.8, 7.4, and 7.8 alongside pKa, solution stability, and non-specific adsorption. High predicted model logS values for protonated amine forms do not substitute for measured solubility.
+3. **Recombinant human HPGD enzymology:** Run concentration–response curves with defined $\text{NAD}^+$ and $\text{PGE}_2$ concentrations, varying enzyme concentration and testing time-dependence. Apply tight-binding/Morrison analysis when potency approaches enzyme concentration, reporting $\text{IC}_{50}$ and $K_{i,\text{app}}$ separately.
+4. **Orthogonal readout & cofactor dependence:** Confirm $\text{PGE}_2 \rightarrow \text{15-keto-PGE}_2$ conversion by LC-MS to exclude optical interference, colloidal aggregation, or irreversibility. Test $\text{NAD}^+$-concentration dependence and selectivity across related short-chain dehydrogenases to test the $\text{NAD}^+$-retained binding hypothesis.
+5. **Cellular target engagement:** Measure intracellular drug concentration, HPGD activity, $\text{PGE}_2/\text{15-keto-PGE}_2$ ratio, viability, and inflammatory markers concurrently. Deprioritize low-permeability probes failing cellular target engagement before explant studies; docked SER138/TYR151 contacts serve strictly to motivate experiments.
 
-## 成人软骨中的因果检验
+## 2. Causal Testing in Adult Human OA Cartilage Explants
 
-探索阶段计划纳入 12 名独立成人 OA 膝关节供者。供者是统计单位，同一供者的相邻完整厚度外植体按损伤位置、厚度和基线状态分块随机。记录年龄、性别、关节部位、病程与病理分级。关节置换来源偏向较晚病程，结论范围据此限定；后续用保留软骨的较早病程材料复核。
+- **Exploratory cohort:** Enroll **12 independent adult knee OA donors** (donor as the statistical unit), block-randomizing adjacent full-thickness explants per donor by lesion location, thickness, and baseline state. Record age, sex, compartment, disease stage, and histopathological grade; note arthroplasty late-stage bias and plan early-OA replication.
+- **Paired initial comparison:** Compare one prioritized design, known R-SW209415, FGF18, and vehicle before expanding chemical probes. Test 6-h pulse, 24-h pulse, and 7-day continuous exposure (every-other-day media replenishment matching the published human explant protocol), verifying washout by measured tissue drug concentration and enzyme-activity recovery.
+- **Genetic causality control:** Perform targeted HPGD knockdown with wild-type rescue in primary human chondrocytes, quantifying knockdown efficiency, protein abundance, and catalytic activity. Because F185A impairs catalysis, validate any putative resistance mutant for intact catalytic and structural function before use as a rescue control.
 
-先用一个设计候选、已知 R-SW209415、FGF18 和 vehicle 完成可解释的配对比较，再根据结果扩展化学候选。HPGD 抑制剂比较 6 小时脉冲、24 小时脉冲以及七日持续暴露；七日方案按原始人外植体研究隔日补药。脉冲之后以实测浓度和酶活恢复确认洗脱。药物处理量、游离暴露和培养液更换对照完整记录，持续暴露不能仅凭名义剂量与脉冲比较。
+## 3. Depth-Resolved Exposure & Mechanical Matrix Quality
 
-对 HPGD 的独立因果验证采用原代软骨细胞中的靶向降低及野生型恢复，并验证干预效率、蛋白量和实际催化活性。恢复蛋白的表达水平需要控制。F185A 已知影响酶活，不能直接充当保留正常功能的耐药恢复对照；任何新突变体先证明催化与结构功能合格。
+- Measure total drug by LC-MS across superficial, middle, and deep cartilage zones plus media, paired with equilibrium dialysis or validated tissue free-fraction assays to quantify cell-accessible free exposure alongside depth-matched enzyme activity, eicosanoids, viability, and matrix synthesis. If total retention rises without deep target engagement, reject total-tissue retention as a delivery claim.
+- Evaluate donor-matched tissue at baseline and Days **1, 7, 14, and 28** post-treatment. Pre-specify **Day-28 post-washout equilibrium compressive modulus** as the primary mechanical endpoint, supported by nascent matrix labeling, retained/released sGAG, and COL2/ACAN, while monitoring COL1, COL10, RUNX2, MMP13, cell death, and pathological mineralization for fibrosis, hypertrophy, or degradation.
+- Verify durability under standardized cyclic loading, evaluate interfacial integration separately in defect-edge models, blind all imaging/mechanical/biochemical analyses, and retain all donor-level raw data and failed samples.
 
-## 暴露与基质质量
+## 4. Decision-Changing Falsification Criteria
 
-用 LC-MS 在表层、中层、深层软骨及培养液中测量总药物；配合平衡透析或经验证的组织游离分数测定，估计细胞可接近的游离暴露。同步测量各深度的酶活、脂质代谢产物、存活和基质合成。总组织滞留增加且深层靶点抑制不足时，停止用总浓度支持递送优势。
-
-处理前使用同供者匹配样本；在处理后第 1、7、14、28 日评价组织。预先指定第 28 日洗脱后的平衡压缩模量为主要机械终点，稳定同位素或其他经验证的新生基质标记、组织内与释放到培养液的 sGAG、COL2/ACAN 为支持终点。COL1、COL10、RUNX2、MMP13、细胞死亡和病理性矿化监测纤维化、肥大与基质破坏。单纯增加细胞数、组织含水量或厚度不能替代力学终点。
-
-在标准化循环载荷下复核力学保持和表面损伤。组织整合需另设缺损边缘/相邻组织模型测定界面强度；完整外植体上的模量变化不作为整合证据。图像、力学与生化分析对分组设盲，保留供者级原始结果及失效样本。
-
-## 直接改变优先级的结果
-
-| 假设 | 最有信息量的证伪结果 | 决策 |
+| Hypothesis | Most Informative Falsification Outcome | Resulting Decision |
 |---|---|---|
-| HPGD 抑制引起成人软骨功能修复 | 酶活与 PGE2 转化已证实改变，洗脱后的新生基质与力学没有改善，或相反干预不能复核 | 降低 HPGD 再生机制优先级，保留阴性供者与暴露记录 |
-| 短脉冲足以减少反复给药 | 脉冲已达到靶点暴露，作用在洗脱后消失，而持续暴露才能维持效果 | 撤回稀疏给药假设；根据持续暴露的痛敏和关节安全性决定是否继续 |
-| 极性中性修饰改善可用性 | 实测溶解度或深层游离暴露未改善，或细胞抑制显著下降 | 返回已知母体，停止仅由模型 logS 支持的结构修改 |
-| 带正电侧链改善局部递送 | 总组织药量增加，但游离深层药量、细胞抑制或洗脱可逆性变差 | 降低带电方案优先级，优先中性方案 |
-| 第二构象中的姿态偏移反映结合脆弱性 | 真实细胞活性与结构验证支持稳定结合 | 下调该对接几何信号的决策权重，并记录校准范围 |
-| FGF18 可作为材料质量比较方案 | 厚度增加而压缩模量、新生 COL2 或组织整合未改善 | 将结构增长与功能修复分开报告 |
+| HPGD inhibition drives functional adult cartilage repair | Confirmed enzyme & $\text{PGE}_2$ engagement without post-washout nascent matrix or compressive-modulus gain, or failure to replicate under genetic perturbation | Deprioritize HPGD regeneration mechanism; preserve negative donor and exposure records |
+| Short pulses reduce repeat-injection frequency | Pulses achieve target exposure, but effects disappear after washout while only continuous exposure persists | Withdraw sparse-dosing hypothesis; evaluate continuous-exposure pain/joint safety before proceeding |
+| Neutral polar edits improve usability | No improvement in measured solubility or deep free exposure, or significant loss of cellular inhibition | Revert to parent scaffold; stop edits driven solely by model logS |
+| Positively charged side chain improves local delivery | Higher total tissue retention accompanied by worse deep free exposure, cellular inhibition, or washout reversibility | Deprioritize charged series in favor of neutral analogues |
+| Secondary-conformation pose shift predicts binding fragility | Experimental cellular potency and structural data confirm stable binding | Down-weight dry-receptor docking geometry sensitivity and log calibration scope |
+| FGF18 serves as a material-quality comparator | Thickness increases without improved compressive modulus, nascent COL2, or tissue integration | Report morphological thickening separately from functional mechanical restoration |
 
-确认性样本量由探索阶段供者内差异、供者间异质性和预设最小机械改善量估计，分析方案在确认试验前冻结。主要分析采用供者分组的配对或混合效应模型，报告效应及置信区间；技术重复不能增加独立供者样本量。没有通过机械和暴露门槛时不进入动物给药优化。
-
-动物阶段比较等总剂量的短脉冲、已发表重复方案和有限释放方案，纵向测定血浆与关节暴露、PGE2 相关读数、疼痛敏感性、滑膜炎、骨赘与软骨下骨改变。长期持续释放只有在真实深层暴露及关节安全性结果支持时才保留。临床注射间隔始终由真实 PK/PD 和停药后功能数据决定。
+Freeze confirmatory sample sizes and donor-clustered paired/mixed-effects analysis plans based on exploratory within-donor and between-donor variance before confirmatory trials (technical replicates never inflate donor *n*). Advance to in vivo equal-dose pulse vs. repeat vs. finite-release studies—monitoring plasma/joint exposure, $\text{PGE}_2$ readouts, pain sensitization, synovitis, osteophytes, and subchondral bone—only after passing human explant exposure and mechanical gates.
