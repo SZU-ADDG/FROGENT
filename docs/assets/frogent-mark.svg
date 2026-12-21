@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 124" width="114" height="124" role="img" aria-labelledby="title">
+  <title id="title">FROGENT</title>
+  <style>
+    svg { color: #0e5e45; --accent: #047861; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #6ee7b7; --accent: #a7f3d0; }
+    }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25.5 49Q8 63 5.5 85C16 65 38 57 48 66C59 77 41 93 23 97.5Q43 99 59 92"/>
+    <path d="M35 43L62 30.5C65 22 76 21 81 29C92 30 104 33 101.5 42C99 53 77 65 70 81C64 94 75 108 89 108"/>
+    <path d="M101.5 40Q86 50 70.5 53M64 68C56 83 57 100 74 108Q84 112 87 117"/>
+    <path d="M38 77L10 95Q3 101 13 103C27 104 37 109 40.5 117M23 97.5Q41 99 53 106M38 105L51.5 115"/>
+    <g stroke-width="3.6">
+      <path d="M79 70C75 88 108 89 106 109M106 70C110 87 85 90 79 105"/>
+      <path d="M84 65L91 73H106M81 81.5H104M83 99H93"/>
+    </g>
+    <g stroke="var(--accent, currentColor)" stroke-width="3.8">
+      <path d="M20 21.5L37 16.5M18.5 28L25 38.5M32 38L40 21"/>
+      <circle cx="14.5" cy="23.5" r="5.8"/>
+      <circle cx="42.5" cy="15.5" r="5.8"/>
+      <circle cx="29" cy="44" r="5.8"/>
+    </g>
+  </g>
+  <g fill="currentColor">
+    <circle cx="72.5" cy="34.5" r="5"/>
+    <circle cx="40.5" cy="117" r="3.4"/>
+    <circle cx="51.5" cy="115" r="3.4"/>
+    <circle cx="53" cy="106" r="3.4"/>
+    <circle cx="87" cy="117" r="3.4"/>
+    <circle cx="89" cy="108" r="3.4"/>
+  </g>
+</svg>

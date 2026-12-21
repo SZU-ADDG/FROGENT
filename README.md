@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/assets/frog.png" alt="FROGENT frog logo" width="84" />
+<img src="docs/assets/frogent-mark.svg" alt="FROGENT frog logo" width="88" />
 
 # FROGENT
 
