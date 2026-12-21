@@ -1,83 +1,209 @@
-# FROGENT: An End-to-End Full-Process Drug Design Multi-Agent System
+<div align="center">
 
-[![Web Platform](https://img.shields.io/badge/Web%20Platform-frogent.szuaddg.com-2ea44f)](https://frogent.szuaddg.com)
+<img src="app/assets/logo.png" alt="FROGENT Logo" width="84" />
 
-**FROGENT** (**F**ull-p**ro**cess dru**g** d**e**sign multi-age**nt** system) is an open-source, training-free, model-agnostic multi-agent framework and publicly accessible web platform for computational drug discovery. Built around a typed **Global Context**, schema-gated evidence admission, and standardized **Model Context Protocol (MCP)** tool interfaces, FROGENT coordinates eight computational drug-discovery stages spanning open-ended target discovery, structured retrieval, small-molecule and peptide design, structural/ADMET evaluation, and multistep retrosynthesis planning.
+# FROGENT
 
-- **Public Web Server:** [https://frogent.szuaddg.com](https://frogent.szuaddg.com)
-- **Repository:** [https://github.com/SZU-ADDG/FROGENT](https://github.com/SZU-ADDG/FROGENT)
+### An End-to-End Full-Process Drug Design Multi-Agent System
 
----
+[![Web Platform](https://img.shields.io/badge/Live%20Web%20Platform-frogent.szuaddg.com-2ea44f?style=for-the-badge)](https://frogent.szuaddg.com)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-3776ab?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
+[![MCP](https://img.shields.io/badge/Protocol-MCP%20Tools-6f42c1?style=for-the-badge)](mcp/)
+[![Benchmarks](https://img.shields.io/badge/Benchmarks-8%20Tasks%20%C2%B7%2012%20LLMs-0969da?style=for-the-badge)](evaluation/)
+[![Long-Horizon](https://img.shields.io/badge/Long--Horizon-2%20Campaigns%20%C2%B7%2018--22%20Stages-d97706?style=for-the-badge)](docs/case-studies/README.md)
 
-## Core Architecture & Capabilities
+<p>
+  <a href="#-end-to-end-workflow">Workflow</a> &bull;
+  <a href="#-architecture--active-tool-space">Architecture</a> &bull;
+  <a href="#-eight-task-benchmark-evaluation">Benchmarks</a> &bull;
+  <a href="#-instrumented-long-horizon-campaigns">Long-Horizon Campaigns</a> &bull;
+  <a href="#-failure-auditing--scientific-boundaries">Failure Auditing</a> &bull;
+  <a href="#-installation--quick-start">Quick Start</a> &bull;
+  <a href="#-verification--reproducibility">Verification</a>
+</p>
 
-FROGENT specializes four collaborating agents strictly at inference time via role contracts, typed input/output schemas, fail-closed admission gates, and MCP tool permissions (no task-specific parameter fine-tuning):
-
-- **Orchestrate Agent (`O`)**: Decomposes user goals into structured task graphs under standard operating procedures (SOPs), manages the project-scoped typed **Global Context**, enforces schema/provenance admission (retaining conflicts as contested, revoking only on versioned counter-evidence), and coordinates closed-loop refinement and human oversight.
-- **Retrieve Agent (`R`)**: Queries 10 biomedical literature, structured database, and web resources—PubMed/Europe PMC, bioRxiv, arXiv, UniProt, Open Targets, RCSB PDB, operational DrugBank, E-TSN, Enamine Building Blocks, and configured Tavily search—preserving persistent identifiers, quoted support, and preprint/peer-reviewed separation.
-- **Forge Agent (`F`)**: Executes 6 active generative and synthesis-planning providers—P2Rank (binding-site detection), SAFE (fragment-based editing), TargetDiff, DiffSBDD, and Pocket2Mol (3D structure-based generation), and DirectMultiStep (multistep retrosynthesis)—alongside RDKit and PLIP inspection utilities.
-- **Gauge Agent (`G`)**: Executes 9 active evaluation and structural-analysis providers—RDKit (deterministic physicochemical descriptors and chemical-identity checks), ADMET-AI (learned ADMET endpoints), QVina/Vina (small-molecule docking with native rigid-cofactor retention), rDock v24.03.192 via MCP (RNA–ligand docking), PLIP (typed non-covalent interaction profiling), ADCP and licensed MDockPeP2 (peptide docking), ESMFold and AlphaFold 3 (peptide/complex structure prediction), and sandboxed Python execution.
-- **Agent Harness & MCP Control Plane**: Unified context management, tool budgets, event logging, evidence gating, cross-session memory, checkpoint/resume, and read-only TrioWorkspace integration.
-
----
-
-## Instrumented Long-Horizon Discovery Campaigns
-
-To demonstrate sustained multi-hour, multi-stage orchestration beyond unit benchmarks, this repository archives the protocols, execution/audit scripts, regression tests, reports, and curated artifacts for two fully instrumented prospective discovery campaigns (reported in Supplementary Section 3.3 and Supplementary Figures 2–4 of the manuscript; see [docs/case-studies/README.md](docs/case-studies/README.md)):
-
-| Campaign | Scope | Stages & Runtime | Logged Tool Events | Artifacts & Report |
-|---|---|---:|---|---|
-| **Campaign 1: Open-Ended Cartilage Regeneration** (`cartilage-wish-20261215`) | Unconstrained clinical wish for adult knee OA cartilage regeneration (target, modality, and ligand unspecified) → GEO transcriptomics re-analysis (GSE114007, GSE57218, GSE104782), $\text{NAD}^+$-retained HPGD docking calibration (PDB 9PFL/9PFM), 72 cartilage transport scenarios, and 45 graph-audited synthesis routes | 22 stages, 2.51 h (`9,035.8 s`) | 451 outer / 852 total tool-start events across 52 tool interfaces | [Case Index](docs/case-studies/README.md), [Report](docs/case-studies/cartilage-wish-20261215.md), [Protocol](evaluation/long_horizon/cartilage-wish.json), [Curated Artifacts](runtime/long_horizon/cartilage-wish-20261215/final/) |
-| **Campaign 2: Selective BRD4-BD1 Design** (`brd4-bd1-20261214`) | Selective BRD4-BD1 (PDB 6SWN/6SWQ) optimization vs. BD2 (PDB 6SWP/6SWO) → automatic docking-inference revocation after GSK046 and $(S)$/$(R)$-JQ1 calibration failures, 1,323 stereochemistry-verified poses, 288 physical-range-audited ADMET outputs, and 10 graph-repaired synthesis precursors across 78 routes | 18 stages, 5.53 h (`19,897.0 s`) | 1,574 outer tool-start events across 51 tool interfaces + 4,485 reconciled remote `qvina` backend calls | [Case Index](docs/case-studies/README.md), [Report](docs/case-studies/brd4-bd1-20261214.md), [Protocol](evaluation/long_horizon/brd4-bd1.json), [Curated Artifacts](runtime/long_horizon/brd4-bd1-20261214/final/) |
+</div>
 
 ---
 
-## Repository Structure
-
-| Path | Responsibility |
-|---|---|
-| `agent/` | Core agent runtime organized by `app`, `core`, `research`, `design`, `molecular`, `docking` (including rigid-cofactor retention), `llm`, and `evaluation` |
-| `skills/` | Executable research skills (including open-ended target discovery in `skills/discover-target/`) |
-| `mcp/` | Standardized MCP servers (`chemistry_mcp`, `structured_retrieval_mcp`) and TrioWorkspace control-plane adapters |
-| `app/` | Flask web application, HTML templates, static assets, and Markdown/PDF/OOXML Word report export |
-| `evaluation/` | Eight-task benchmark code, exposed case packs, qualitative judgment suites, and long-horizon campaign protocols (`evaluation/long_horizon/`) |
-| `scripts/` | Application launcher, regression check (`check.py`), repository audit (`audit_repository.py`), and long-horizon execution/audit scripts |
-| `tests/` | Unit, workflow, safety-contract, chemical-identity, rigid-cofactor, and failure-recovery regression tests |
-| `docs/` | Architecture, harness, retrieval, model policy, manuscript evidence ledger, and archived long-horizon case studies (`docs/case-studies/`) |
-| `runtime/` | Local environments, caches, and tool binaries (ignored by Git), alongside versioned curated benchmark (`runtime/evaluation/`) and long-horizon campaign (`runtime/long_horizon/`) audit artifacts |
-
-Plugin manifests reside at the repository root (`.codex-plugin/`, `.mcp.json`, and `.app.json`). Credentials, licensed third-party software, model weights, runtime databases, bulky raw third-party downloads, and user conversation data are excluded from this repository.
+**FROGENT** (**F**ull-p**ro**cess dru**g** d**e**sign multi-age**nt** system) is an open-source, training-free, model-agnostic multi-agent framework and publicly accessible web platform ([https://frogent.szuaddg.com](https://frogent.szuaddg.com)) for computational drug discovery. Built on a typed **Global Context**, schema-gated evidence admission, and standardized **Model Context Protocol (MCP)** wrappers, FROGENT coordinates **8 drug-discovery stages** across small-molecule and peptide modalities—unifying **10 biomedical data resources** and **15 executable scientific tools** from open-ended therapeutic goals to falsifiable experimental plans.
 
 ---
 
-## Installation & Quick Start
+## 🔄 End-to-End Workflow
+
+<div align="center">
+  <img src="docs/assets/frogent-workflow-overview.png" alt="FROGENT Four-Stage Multi-Agent Workflow" width="100%" />
+  <br />
+  <sub><b>FROGENT four-stage orchestration pipeline:</b> (1) goal decomposition &amp; typed Global Context, (2) literature/database target discovery &amp; pocket-conditioned hit generation, (3) closed-loop molecule optimization &amp; retrosynthesis repair, and (4) 15 MCP tool wrappers with a fail-closed Evidence Gate.</sub>
+</div>
+
+<br />
+
+### Key Innovations
+- **Training-Free, Model-Agnostic Harness:** Specializes agents purely at inference time through role contracts, typed schemas, evidence admission, and MCP tool permissions—improving the eight-task macro score across **all 12 evaluated frontier and open-weight LLMs** under a controlled frozen-evidence protocol.
+- **Typed Global Context & Fail-Closed Evidence Admission:** Every specialist returns a structured stage record carrying provider/version metadata, persistent identifiers, immutable artifact IDs, provenance citations, and uncertainty. Conflicting claims are retained simultaneously as *contested* and revoked only upon versioned counter-evidence.
+- **Sustained Multi-Hour Long-Horizon Orchestration:** Demonstrated across **18–22 interdependent stages** running continuously for **2.51–5.53 hours**, logging **451–1,574 outer tool-start events** across **51–52 distinct tool interfaces** and reconciling **4,485 remote `qvina` docking calls**, with automatic calibration-failure rejection and forward reaction-graph synthesis repair.
+
+---
+
+## 🧩 Architecture & Active Tool Space
+
+| Agent | Role | Active Resources & Executable MCP Providers | Structured Stage Outputs |
+| :---: | :--- | :--- | :--- |
+| **O**<br />`Orchestrate` | Constrained SOP planning, delegation, budget control, and synthesis | Typed **Global Context**, schema/provenance Evidence Gate, retry/fallback & closed-loop feedback control | Task graph, delegated specs, conflict/revocation log, cited final synthesis |
+| **R**<br />`Retrieve` | Literature, database, and building-block evidence reconciliation | **10 resources:** PubMed/Europe PMC, bioRxiv, arXiv, UniProt, Open Targets, RCSB PDB, operational DrugBank, E-TSN, Enamine Building Blocks, configured Tavily search | Source-bound evidence records, normalized IDs, quoted passages, preprint tags |
+| **F**<br />`Forge` | Binding-site detection, candidate generation/editing, and retrosynthesis | **6 executable tools:** P2Rank, SAFE, TargetDiff, DiffSBDD, Pocket2Mol, DirectMultiStep *(plus RDKit/PLIP inspection)* | Coordinate-bearing small molecules, peptide variants, candidate synthesis trees |
+| **G**<br />`Gauge` | Quantitative scoring, docking, interaction profiling, and validation | **9 executable tools:** RDKit, ADMET-AI, QVina/Vina *(with native rigid-cofactor retention)*, rDock v24.03.192 (MCP), PLIP, ADCP, licensed MDockPeP2, ESMFold, AlphaFold 3 *(plus sandboxed Python)* | Descriptors, ADMET range audits, docked poses, typed PLIP contacts, reallocation feedback |
+
+### Evidence-Gated Coordination Loop
+
+```mermaid
+flowchart LR
+    U(["User Therapeutic Goal"]) --> O["Orchestrate Agent (O)<br/>SOP &amp; Task Graph"]
+    O --> R["Retrieve Agent (R)<br/>10 Bio-Data &amp; Web Sources"]
+    O --> F["Forge Agent (F)<br/>6 Gen. &amp; Retro. Tools"]
+    O --> G["Gauge Agent (G)<br/>9 Eval. &amp; Struct. Tools"]
+
+    R & F & G --> GATE{"Schema &amp; Provenance<br/>Evidence Gate"}
+    GATE -->|"Malformed / Missing Artifact"| RETRY["Bounded Retry (<=1)<br/>or Fail-Closed Reject"]
+    RETRY -.-> O
+    GATE -->|"Valid Stage Record"| GC[("Typed Global Context (C)<br/>Artifacts · Citations · Contested Log")]
+    GC -->|"Feedback Reallocation /<br/>Synthesis Repair"| O
+    GC -->|"Admitted Records Only"| OUT(["Audited Solution &amp;<br/>Falsifiable Experimental Plan"])
+```
+
+---
+
+## 📊 Eight-Task Benchmark Evaluation
+
+<div align="center">
+  <img src="docs/assets/frogent-benchmark-protocol-ab.png" alt="FROGENT Eight-Task Benchmark Evaluation across Protocol A and Protocol B" width="100%" />
+  <br />
+  <sub><b>Protocol A (b–d) &amp; Protocol B (e–g):</b> Paired frozen one-pass evaluation across 12 base models (159 equal-task case units), Protocol A &rarr; Protocol B task-selected endpoint trajectory under GPT-5.6 Sol, and comparison against stateless direct LLMs and external agent adaptations (CLADD, Prompt-to-Pill, Robin).</sub>
+</div>
+
+<br />
+
+- **Protocol A (Controlled 12-Model Paired Frozen Panel, panels b–d):** FROGENT increased the equal-task macro mean from **0.3714** to **0.4660** (**+0.0946** absolute gain on the 0–1 scale; 95% cluster-bootstrap CI `0.0678–0.1201`), improving **12/12** evaluated models (`+0.0467` to `+0.1895`).
+- **Protocol B (Task-Selected Endpoint Comparison, panels e–g):** FROGENT is the only evaluated system covering **8/8** pipeline tasks, with cell-by-cell provenance transparently disclosed (`r02` deterministic structured-record binding for T2–T3; `GPT-5.6 Sol / max` chemistry-MCP runs using RDKit/frozen evidence for T4, T5, T7 vs. `Sol / high` external adaptations; paired Protocol A carried for T1, T6, T8). Live ADMET-AI, AutoDock Vina, PLIP XML, DirectMultiStep, and 3D generator executions are audited separately in component-level panels.
+- **Closed-Loop Forge–Gauge Budget Allocation:** Under a strictly matched budget of 1,500 generation attempts across 15 pocket–seed cells, one Forge–Gauge feedback reallocation round improved valid rate by **+0.260** (`15/15` positive; Wilcoxon *p* = `6.10e-5`) and top-50 score by **+0.066** (*p* = `0.0020`) over uniform single-pass allocation.
+
+<details>
+<summary><b>Click to expand the 8-task benchmark overview &amp; frozen scoring contracts</b></summary>
+
+| # | Benchmark Task | Source / Cases | Frozen 0–1 Metric | Key Evaluation Boundary |
+| :-: | :--- | :--- | :--- | :--- |
+| **T1** | Foundational biomedical knowledge | Exposed Q&A (20) | Normalized exact match | Exposed items; exact match without LLM judge |
+| **T2** | Known-drug retrieval | UniProt / DrugBank (20) | Top-5 DrugBank ID hit rate | Top-5 deduplicated IDs only; SMILES unscored |
+| **T3** | Known-target retrieval | Open Targets / UniProtKB (20) | Case-level exact set $F_1$ | Exact normalized string match without alias remapping |
+| **T4** | Molecular properties | QED + 4 ADMET endpoints (20) | Equal-weight 5-endpoint composite | Native regression/classification metrics audited separately |
+| **T5** | Virtual screening | DAVIS kinase panels (19 valid) | Exact top-1 SMILES hit rate | 1 source row retained as `null`; ABL1 Vina affinity audited separately |
+| **T6** | Binding mechanism | RCSB PDB complexes (20) | Exact 5-field interaction count match | 12-complex typed PLIP XML audit fails closed on metal/water identities |
+| **T7** | Molecular design | CrossDocked pockets (20) | 2D validity, uniqueness, QED, SA easiness | 3D pocket/clash, novelty &amp; 6-seed stability audited across 90 jobs |
+| **T8** | Retrosynthesis planning | USPTO-50k / PaRoutes-style (20) | $(B_i + \mathrm{recall}_i)/2$ | Parse errors score 0; unmatched routes not judged chemically invalid |
+
+</details>
+
+---
+
+## 🧬 Instrumented Long-Horizon Campaigns
+
+Beyond unit benchmarks, we archived two fully instrumented multi-hour prospective discovery campaigns with per-call tool traces, stage ledgers, verified candidate structures, self-calibration rejections, and falsification protocols (see [docs/case-studies/README.md](docs/case-studies/README.md)):
+
+| Campaign | Starting Goal | Stages &amp; Wall Time | Instrumented Tool Telemetry | Key Self-Corrections &amp; Deliverables | Artifacts |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Campaign 1: Cartilage Regeneration**<br />`cartilage-wish-20261215` | Unconstrained adult knee OA cartilage-regeneration wish *(target, modality &amp; ligand unspecified)* | **22 stages**<br />2.51 h (`9,035.8 s`)<br />`4,985.2 s` child CPU | **451 outer** / **852 total** events (`841` ok, `11` failed retained, `0` unclosed) across **52 tools** | Rejected bulk OA *HPGD* overexpression via 3 GEO cohorts; calibrated $\text{NAD}^+$-retained HPGD (9PFL/9PFM, 6/6 < 2 Å); audited 1,077 poses, 228 ADMET outputs (9 excluded), 72 transport scenarios &amp; 45 routes (2 precursor repairs) &rarr; **4 probes + 12-donor explant plan** | [Index](docs/case-studies/README.md) · [Report](docs/case-studies/cartilage-wish-20261215.md) · [Protocol](evaluation/long_horizon/cartilage-wish.json) · [Outputs](runtime/long_horizon/cartilage-wish-20261215/final/) |
+| **Campaign 2: Selective BRD4-BD1 Design**<br />`brd4-bd1-20261214` | Selective BRD4-BD1 (6SWN/6SWQ) optimization vs. BD2 (6SWP/6SWO) | **18 stages**<br />5.53 h (`19,897.0 s`)<br />`8,290.1 s` child CPU | **1,574 outer** events (`1,558` ok, `16` failed retained, `0` unclosed) across **51 tools** + **4,485 remote `qvina` calls** | Auto-revoked docking affinity/selectivity inference after GSK046 (~10 Å shift) &amp; $(S)$/$(R)$-JQ1 inversion; verified 1,323 3D poses, 150 PLIP runs, 288 ADMET outputs (17 excluded) &amp; 78 routes (10 precursor repairs) &rarr; **5 designs + 6 matched controls** | [Index](docs/case-studies/README.md) · [Report](docs/case-studies/brd4-bd1-20261214.md) · [Protocol](evaluation/long_horizon/brd4-bd1.json) · [Outputs](runtime/long_horizon/brd4-bd1-20261214/final/) |
+
+### Visual Evidence Gallery (Campaign 1: `cartilage-wish-20261215`)
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="runtime/long_horizon/cartilage-wish-20261215/figures/target-expression.png" alt="GEO Human Cartilage Differential Expression Re-Analysis" width="100%" />
+      <br />
+      <sub><b>Independent GEO Transcriptomics Audit:</b> Covariate-adjusted GSE114007 (<i>n</i>=38) &amp; donor-paired GSE57218 (33 pairs) rejecting unqualified bulk <i>HPGD</i> overexpression.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="runtime/long_horizon/cartilage-wish-20261215/figures/native-redocking.png" alt="NAD+-Retained Native Redocking Calibration" width="100%" />
+      <br />
+      <sub><b>Native Rigid-Cofactor Calibration:</b> Explicit NAD<sup>+</sup>-retained redocking on PDB 9PFL &amp; 9PFM (6/6 seeds &lt; 2 &Aring; heavy-atom RMSD).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="runtime/long_horizon/cartilage-wish-20261215/figures/exposure-scenarios.png" alt="Cartilage Reaction-Diffusion-Binding-Clearance Scenarios" width="100%" />
+      <br />
+      <sub><b>Quantitative Dosing Falsification:</b> 72 equal-dose reaction–diffusion–binding–clearance simulations in thin (0.07 mm) vs. thick (2 mm) cartilage.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="runtime/long_horizon/cartilage-wish-20261215/candidates/round2-identity-grid.png" alt="Verified Round 2 HPGD Probe Structures" width="100%" />
+      <br />
+      <sub><b>Stereochemistry-Verified Round 2 Probes:</b> Explicit chemical forms audited via canonical SMILES, InChIKey, and 3D coordinate stereo-reconstruction.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔍 Failure Auditing & Scientific Boundaries
+
+FROGENT explicitly preserves tool failures, out-of-range predictions, and unsupported schema classes rather than silently masking them. Below are two documented tool-level failure modes motivating FROGENT's fail-closed admission gates, medicinal-chemistry filtering, and forward reaction-graph verification:
+
+<div align="center">
+  <img src="docs/assets/frogent-limitations-audit.png" alt="Illustrative Failure Cases of Integrated Scientific Tools" width="96%" />
+  <br />
+  <sub><b>Audited scientific-tool failure modes:</b> (a) Pocket2Mol generating chemically unstable peroxide (–O–O–) motifs in the ERK2 binding site (PDB: 8AOJ); (b) DirectMultiStep proposing a non-optimal reductive amination relying on a more complex precursor than the target, contrasted with the established S<sub>N</sub>Ar coupling route.</sub>
+</div>
+
+---
+
+## 📂 Repository Structure
+
+```text
+FROGENT/
+├── agent/              # Core agent runtime (app, core, research, design, molecular, docking, llm, evaluation)
+│   └── docking/        # Dynamic Vina/PLIP adapters, microstates, pose validation & native rigid-cofactor retention
+├── skills/             # Executable research skills (including open-ended target discovery)
+├── mcp/                # Standardized MCP servers (chemistry_mcp, structured_retrieval_mcp, TrioWorkspace)
+├── app/                # Flask web platform, 3D viewer, SSE streaming & Markdown/PDF/OOXML Word export
+├── evaluation/         # Eight-task benchmark suite, exposed case packs & long-horizon campaign protocols
+├── scripts/            # Web launcher, regression checks, repository audit & long-horizon execution/audit scripts
+├── tests/              # Unit, workflow, safety-contract, chemical-identity & rigid-cofactor regression tests
+├── docs/               # Architecture, harness, model policy, manuscript ledger, visual assets & case studies
+└── runtime/            # Local environments/caches (gitignored) + curated benchmark & long-horizon audit artifacts
+```
+
+Plugin manifests reside at the repository root (`.codex-plugin/`, `.mcp.json`, and `.app.json`). Credentials, licensed software, model weights, runtime databases, bulky third-party downloads, and generated user data are excluded from this repository.
+
+---
+
+## 🚀 Installation & Quick Start
 
 FROGENT requires **Python 3.12+** (and **Node.js** for OOXML Word report export).
 
-1. **Clone the repository and install dependencies:**
-   ```bash
-   git clone https://github.com/SZU-ADDG/FROGENT.git
-   cd FROGENT
-   python3 -m pip install -r requirements.txt
-   npm ci --ignore-scripts
-   ```
+```bash
+# 1. Clone the repository
+git clone https://github.com/SZU-ADDG/FROGENT.git
+cd FROGENT
 
-2. **Configure environment variables:**
-   Copy `.env.example` to a local `.env` file and populate only the API keys or endpoints required by the external providers you intend to call:
-   ```bash
-   cp .env.example .env
-   ```
-   *(An OpenAI API key is not required for local core/harness verification or non-OpenAI provider runs; configure only the credentials needed by your chosen providers.)*
+# 2. Install Python and Node dependencies
+python3 -m pip install -r requirements.txt
+npm ci --ignore-scripts
 
-3. **Launch the local web platform:**
-   ```bash
-   python3 scripts/run_app.py
-   ```
-   The Flask web server exposes login, owner-scoped sessions and file attachments, Markdown/PDF/Word report export, 3D coordinate viewing, and SSE streaming backed by the `agent/` orchestration runtime.
+# 3. Configure local provider credentials (only for external services you plan to call)
+cp .env.example .env
+
+# 4. Launch the local FROGENT web server
+python3 scripts/run_app.py
+```
+
+> **Note:** An OpenAI API key is **not** required to run the credential-free core harness, regression tests, or frozen benchmark replay. Configure only the credentials needed by your chosen external providers, or try the hosted web platform directly at [https://frogent.szuaddg.com](https://frogent.szuaddg.com).
 
 ---
 
-## Verification & Reproducibility
+## ✅ Verification & Reproducibility
 
 Run the credential-free regression suite, exact frozen evaluation replay, and repository boundary audit:
 
@@ -86,25 +212,19 @@ python3 scripts/check.py
 python3 scripts/audit_repository.py
 ```
 
-- `scripts/check.py` verifies JavaScript syntax, executes the unit and workflow regression test suite under `tests/`, and replays the committed frozen evaluation manifest (`evaluation/cases/research-eval-v1.manifest.json`). Tests requiring optional local chemistry binaries (`rdkit`, `meeko`, `gemmi`, or local Vina) skip cleanly when those optional dependencies are absent.
-- `scripts/audit_repository.py` validates the top-level repository layout, tracked `runtime/` boundaries, 10 MiB per-file limit, module size cap (<=260 lines), and absence of symlinks or retired snapshot references.
+- `scripts/check.py` verifies frontend JavaScript syntax, executes the unit and workflow test suite under `tests/` (cleanly skipping optional chemistry-binary tests when `rdkit`/`meeko`/`gemmi`/local Vina are not installed), and replays the committed frozen evaluation manifest (`evaluation/cases/research-eval-v1.manifest.json`).
+- `scripts/audit_repository.py` validates the repository directory structure, tracked `runtime/` boundaries, 10 MiB per-file limit, module size cap (<= 260 lines), and absence of symlinks or retired snapshot paths.
 
 ---
 
-## Documentation
+## 📚 Documentation
 
-- System architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-- Agent harness & evidence admission: [docs/HARNESS.md](docs/HARNESS.md)
-- Literature intelligence & retrieval: [docs/LITERATURE_INTELLIGENCE.md](docs/LITERATURE_INTELLIGENCE.md)
-- Qualitative scientific judgment: [docs/QUALITATIVE_JUDGMENT.md](docs/QUALITATIVE_JUDGMENT.md)
-- Model roles & benchmark isolation policy: [docs/MODEL_POLICY.md](docs/MODEL_POLICY.md)
-- Evaluation protocols: [docs/EVALUATION.md](docs/EVALUATION.md)
-- Instrumented long-horizon discovery campaigns: [docs/case-studies/README.md](docs/case-studies/README.md)
-
----
-
-## Version Control Guidelines
-
-- Develop new features and maintenance updates on dedicated feature branches;
-- Keep coherent capability blocks as atomic commits;
-- Keep local environments, caches, credentials, and raw third-party downloads outside Git; track only source code, configuration templates, tests, documentation, and curated reproducible evidence ledgers.
+| Topic | Document |
+| :--- | :--- |
+| System architecture &amp; module boundaries | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
+| Agent harness, Global Context &amp; Evidence Gate | [docs/HARNESS.md](docs/HARNESS.md) |
+| Literature intelligence &amp; provenance retrieval | [docs/LITERATURE_INTELLIGENCE.md](docs/LITERATURE_INTELLIGENCE.md) |
+| Qualitative scientific judgment &amp; hypothesis ranking | [docs/QUALITATIVE_JUDGMENT.md](docs/QUALITATIVE_JUDGMENT.md) |
+| Model roles &amp; benchmark isolation policy | [docs/MODEL_POLICY.md](docs/MODEL_POLICY.md) |
+| Evaluation protocols &amp; scoring contracts | [docs/EVALUATION.md](docs/EVALUATION.md) |
+| Instrumented long-horizon discovery campaigns | [docs/case-studies/README.md](docs/case-studies/README.md) |
