@@ -13,12 +13,14 @@
 [![Long-Horizon](https://img.shields.io/badge/Long--Horizon-2%20Campaigns%20%C2%B7%2018--22%20Stages-d97706?style=for-the-badge)](docs/case-studies/README.md)
 
 <p>
+  <a href="https://arxiv.org/abs/2508.10760">Paper</a> &bull;
   <a href="#-end-to-end-workflow">Workflow</a> &bull;
   <a href="#-architecture--active-tool-space">Architecture</a> &bull;
   <a href="#-eight-task-benchmark-evaluation">Benchmarks</a> &bull;
   <a href="#-instrumented-long-horizon-campaigns">Long-Horizon Campaigns</a> &bull;
   <a href="#-installation--quick-start">Quick Start</a> &bull;
-  <a href="#-verification--reproducibility">Verification</a>
+  <a href="#-verification--reproducibility">Verification</a> &bull;
+  <a href="#citation">Citation</a>
 </p>
 
 </div>
@@ -229,3 +231,25 @@ The two rigid-cofactor integration tests use AutoDock Vina 1.2.7 at `runtime/too
 | Model roles &amp; benchmark isolation policy | [docs/MODEL_POLICY.md](docs/MODEL_POLICY.md) |
 | Evaluation protocols &amp; scoring contracts | [docs/EVALUATION.md](docs/EVALUATION.md) |
 | Instrumented long-horizon discovery campaigns | [docs/case-studies/README.md](docs/case-studies/README.md) |
+
+---
+
+## Citation
+
+If you use FROGENT, its benchmarks, or its case studies in your research, please cite our paper.
+
+Qihua Pan, Dong Xu, Qianwei Yang, Jenna Xinyi Yao, Sisi Yuan, Zexuan Zhu, Jianqiang Li, and Junkai Ji. **[FROGENT: An End-to-End Full-process Drug Design Multi-Agent System](https://arxiv.org/abs/2508.10760)**. arXiv:2508.10760v2 (2026). [DOI](https://doi.org/10.48550/arXiv.2508.10760)
+
+```bibtex
+@misc{pan2026frogent,
+  title         = {{FROGENT}: An End-to-End Full-process Drug Design Multi-Agent System},
+  author        = {Pan, Qihua and Xu, Dong and Yang, Qianwei and Yao, Jenna Xinyi and
+                   Yuan, Sisi and Zhu, Zexuan and Li, Jianqiang and Ji, Junkai},
+  year          = {2026},
+  eprint        = {2508.10760},
+  archivePrefix = {arXiv},
+  primaryClass  = {q-bio.BM},
+  doi           = {10.48550/arXiv.2508.10760},
+  url           = {https://arxiv.org/abs/2508.10760}
+}
+```
