@@ -79,13 +79,13 @@ flowchart LR
 <div align="center">
   <img src="docs/assets/frogent-benchmark-protocol-ab.png" alt="FROGENT Eight-Task Benchmark Evaluation across Protocol A and Protocol B" width="100%" />
   <br />
-  <sub><b>Protocol A (b–d) &amp; Protocol B (e–g):</b> Paired frozen one-pass evaluation across 12 base models (159 equal-task case units), Protocol A &rarr; Protocol B task-selected endpoint trajectory under GPT-5.6 Sol, and comparison against stateless direct LLMs and external agent adaptations (CLADD, Prompt-to-Pill, Robin).</sub>
+  <sub><b>Protocol A (a–c) &amp; Protocol B (d–f):</b> Paired frozen one-pass evaluation across 12 base models (159 equal-task case units), Protocol A &rarr; Protocol B task-selected endpoint trajectory under GPT-5.6 Sol, and comparison against stateless direct LLMs and external agent adaptations (CLADD, Prompt-to-Pill, Robin).</sub>
 </div>
 
 <br />
 
-- **Protocol A (Controlled 12-Model Paired Frozen Panel, panels b–d):** FROGENT increased the equal-task macro mean from **0.3714** to **0.4660** (**+0.0946** absolute gain on the 0–1 scale; 95% cluster-bootstrap CI `0.0678–0.1201`), improving **12/12** evaluated models (`+0.0467` to `+0.1895`).
-- **Protocol B (Task-Selected Endpoint Comparison, panels e–g):** FROGENT is the only evaluated system covering **8/8** pipeline tasks, with cell-by-cell provenance transparently disclosed (`r02` deterministic structured-record binding for T2–T3; `GPT-5.6 Sol / max` chemistry-MCP runs using RDKit/frozen evidence for T4, T5, T7 vs. `Sol / high` external adaptations; paired Protocol A carried for T1, T6, T8). Live ADMET-AI, AutoDock Vina, PLIP XML, DirectMultiStep, and 3D generator executions are audited separately in component-level panels.
+- **Protocol A (Controlled 12-Model Paired Frozen Panel, panels a–c):** FROGENT increased the equal-task macro mean from **0.3714** to **0.4660** (**+0.0946** absolute gain on the 0–1 scale; 95% cluster-bootstrap CI `0.0678–0.1201`), improving **12/12** evaluated models (`+0.0467` to `+0.1895`).
+- **Protocol B (Task-Selected Endpoint Comparison, panels d–f):** FROGENT is the only evaluated system covering **8/8** pipeline tasks, with cell-by-cell provenance transparently disclosed (`r02` deterministic structured-record binding for T2–T3; `GPT-5.6 Sol / max` chemistry-MCP runs using RDKit/frozen evidence for T4, T5, T7 vs. `Sol / high` external adaptations; paired Protocol A carried for T1, T6, T8). Live ADMET-AI, AutoDock Vina, PLIP XML, DirectMultiStep, and 3D generator executions are audited separately in component-level panels.
 - **Closed-Loop Forge–Gauge Budget Allocation:** Under a strictly matched budget of 1,500 generation attempts across 15 pocket–seed cells, one Forge–Gauge feedback reallocation round improved valid rate by **+0.260** (`15/15` positive; Wilcoxon *p* = `6.10e-5`) and top-50 score by **+0.066** (*p* = `0.0020`) over uniform single-pass allocation.
 
 <details>
