@@ -1,0 +1,42 @@
+{
+  "cells": [
+    {
+      "measured_cases": 20,
+      "score": 0.8331240444501453,
+      "status": "scored",
+      "system": "FROGENT",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "measured_cases": 19,
+      "score": 0.8421052631578947,
+      "status": "scored",
+      "system": "FROGENT",
+      "task": "virtual_screening"
+    },
+    {
+      "measured_cases": 20,
+      "score": 0.9309378427329686,
+      "status": "scored",
+      "system": "FROGENT",
+      "task": "molecular_design"
+    },
+    {
+      "measured_cases": 20,
+      "score": 0.51,
+      "status": "scored",
+      "system": "FROGENT",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "measured_cases": 20,
+      "score": 0.26666666666666666,
+      "status": "scored",
+      "system": "FROGENT",
+      "task": "retrieve_known_targets"
+    }
+  ],
+  "claim_boundary": "Post-hoc exposed task-aligned comparison under one Sol/max model boundary. Descriptor evidence supports triage only and does not establish activity or affinity.",
+  "schema_version": "frogent-sol-max-chemistry-mcp-analysis-v1",
+  "status": "complete"
+}

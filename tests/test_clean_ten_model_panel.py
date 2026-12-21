@@ -25,6 +25,13 @@ SCORER = _load("clean_panel_scorer", ROOT / "scripts/score_clean_ten_model_panel
 
 
 class CleanPanelRunnerTest(unittest.TestCase):
+    def test_published_inputs_exclude_reference_columns(self):
+        for name in RUNNER.TASK_FILES.values():
+            if name.endswith(".csv"):
+                with self.subTest(name=name):
+                    columns = RUNNER._read_csv(name)[0].keys()
+                    self.assertTrue({"answer", "gold", "rationale"}.isdisjoint(columns))
+
     def test_all_task_payloads_have_twenty_gold_free_cases(self):
         for task in RUNNER.TASK_FILES:
             _, cases = RUNNER._task_payload(task)
@@ -35,6 +42,10 @@ class CleanPanelRunnerTest(unittest.TestCase):
             for case in cases:
                 self.assertNotIn("answer", case)
                 self.assertNotIn("gold", case)
+                if task == "binding_mechanism":
+                    self.assertIn("ATOM  ", case["pdb_binding_site_excerpt"])
+                if task == "molecular_design":
+                    self.assertIn("ATOM  ", case["pocket_pdb"])
 
     def test_chunk_schema_and_validation_use_expected_indices(self):
         schema = RUNNER._schema("retrieve_known_drugs", 5)

@@ -1,0 +1,3 @@
+# Keep embedded question line breaks and fixed-width PDB columns intact.
+test_data1.csv -text whitespace=-blank-at-eol
+*.pdb -text whitespace=-blank-at-eol

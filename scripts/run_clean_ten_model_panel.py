@@ -26,11 +26,7 @@ DEFAULT_RUN_ROOT = (
     ROOT
     / "runtime/evaluation/revision-20260805/clean-ten-model-panel-r01"
 )
-SOURCE_ROOT = (
-    ROOT
-    / "runtime/evaluation/revision-20260804/source-material/"
-    "eight-task-benchmark-r01/extracted"
-)
+SOURCE_ROOT = ROOT / "evaluation/benchmarks/data/eight-task"
 CODEX_EXECUTABLE = Path("/Applications/ChatGPT.app/Contents/Resources/codex")
 OPENROUTER_ENDPOINT = "https://openrouter.ai/api/v1/chat/completions"
 WRITE_LOCK = threading.Lock()

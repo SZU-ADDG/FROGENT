@@ -1,0 +1,103 @@
+{
+  "schema_version": "frogent-networked-three-seed-comparison-protocol-v1",
+  "status": "preregistered_before_outputs",
+  "frozen_at": "2026-08-07T09:16:53+08:00",
+  "seeds": [20260807, 20260808, 20260809],
+  "tasks": [
+    "molecular_property_prediction",
+    "virtual_screening",
+    "molecular_design",
+    "retrieve_known_drugs",
+    "retrieve_known_targets"
+  ],
+  "case_source": "author-supplied exposed eight-task archive",
+  "case_count_per_task": 20,
+  "gold_visibility": "withheld_during_inference",
+  "direct_models": [
+    {"display_name": "GPT-5.4", "transport": "codex", "model_id": "gpt-5.4", "reasoning": {"effort": "low"}},
+    {"display_name": "GPT-5.5", "transport": "codex", "model_id": "gpt-5.5", "reasoning": {"effort": "low"}},
+    {"display_name": "GPT-5.6 Sol", "transport": "codex", "model_id": "gpt-5.6-sol", "reasoning": {"effort": "low"}},
+    {"display_name": "DeepSeek V4 Flash", "transport": "openrouter", "model_id": "deepseek/deepseek-v4-flash-0731", "reasoning": {"enabled": false}},
+    {"display_name": "DeepSeek V4 Pro", "transport": "openrouter", "model_id": "deepseek/deepseek-v4-pro", "reasoning": {"enabled": false}},
+    {"display_name": "Kimi K2.5", "transport": "openrouter", "model_id": "moonshotai/kimi-k2.5", "reasoning": {"enabled": false}},
+    {"display_name": "Kimi K3", "transport": "openrouter", "model_id": "moonshotai/kimi-k3", "reasoning": {"enabled": false}},
+    {"display_name": "Qwen3.7 Plus", "transport": "openrouter", "model_id": "qwen/qwen3.7-plus", "reasoning": {"enabled": false}},
+    {"display_name": "Qwen3.8 Max", "transport": "openrouter", "model_id": "qwen/qwen3.8-max", "reasoning": {"effort": "low"}},
+    {"display_name": "GLM 5.2", "transport": "openrouter", "model_id": "z-ai/glm-5.2", "reasoning": {"effort": "low"}},
+    {"display_name": "MiniMax M3", "transport": "openrouter", "model_id": "minimax/minimax-m3", "reasoning": {"effort": "low"}},
+    {"display_name": "MiMo V2.5", "transport": "openrouter", "model_id": "xiaomi/mimo-v2.5", "reasoning": {"enabled": false}}
+  ],
+  "frogent": {
+    "display_name": "FROGENT",
+    "transport": "codex",
+    "model_id": "gpt-5.5",
+    "reasoning": {"effort": "low"},
+    "base_model_selection": "highest-scoring evaluated FROGENT configuration from the frozen preceding panel",
+    "allowed_resources": [
+      "FROGENT task routing",
+      "FROGENT real-tool evidence cache",
+      "FROGENT evidence-grounded synthesis",
+      "strict structured output"
+    ]
+  },
+  "external_systems": [
+    {
+      "name": "CLADD",
+      "repository": "https://github.com/Genentech/CLADD",
+      "commit": "a7ee2e5d5b35368e6a3b791b4d89d85cee84951a",
+      "source_root": "runtime/evaluation/revision-20260807/external-current-model-adaptations-r01/sources/cladd",
+      "adapted_model": "deepseek/deepseek-v4-flash-0731",
+      "alignable_tasks": ["molecular_property_prediction"]
+    },
+    {
+      "name": "Prompt-to-Pill",
+      "repository": "https://github.com/ChatMED/Prompt-to-Pill",
+      "commit": "817e177e892f67e0089071321c09e9e360afb4d7",
+      "source_root": "runtime/evaluation/revision-20260807/external-current-model-adaptations-r01/sources/prompt-to-pill",
+      "adapted_model": "deepseek/deepseek-v4-flash-0731",
+      "alignable_tasks": ["molecular_property_prediction", "virtual_screening", "molecular_design"]
+    },
+    {
+      "name": "Robin",
+      "repository": "https://github.com/Future-House/robin",
+      "commit": "4a5cce310f3bc7663a67117db88af43b84733ffe",
+      "source_root": "runtime/evaluation/revision-20260807/external-current-model-adaptations-r01/sources/robin",
+      "adapted_model": "anthropic/claude-opus-4.6",
+      "alignable_tasks": ["retrieve_known_drugs", "retrieve_known_targets"]
+    }
+  ],
+  "direct_resource_policy": {
+    "allowed": ["base-model inference", "general public live web search"],
+    "prohibited": [
+      "FROGENT initialization",
+      "FROGENT tools or evidence cache",
+      "user project files",
+      "local shell",
+      "MCP tools",
+      "skills",
+      "plugins or apps",
+      "persistent memory",
+      "prior benchmark outputs",
+      "gold answers"
+    ],
+    "codex_isolation": "empty git workdir; project_doc_max_bytes=0; ignored user config and rules; skills instructions and bundled skills disabled; shell, MCP, plugins, apps and memory disabled; live web search retained",
+    "openrouter_isolation": "OpenRouter live web-search server tool is the sole exposed tool; no FROGENT or user tools/files are transmitted"
+  },
+  "external_resource_policy": {
+    "allowed": [
+      "the system's frozen public repository files",
+      "the system's locally usable native tools",
+      "general public live web search",
+      "the frozen current-model adaptation"
+    ],
+    "tool_use_accounting": "Record source files, native tool availability and actual native/web tool calls per cell. Unavailable proprietary services remain unavailable evidence and are never scored as zero.",
+    "robin_service_boundary": "Use the frozen Robin workflow and prompt files. If EDISON_API_KEY is unavailable before outputs, retain that fact and use the preregistered public-web retrieval adaptation; do not claim execution of the original paid Edison service."
+  },
+  "repeat_policy": {
+    "openrouter": "Pass the preregistered numeric seed in every request and seed the case order.",
+    "codex": "Run three fresh independent sessions and seed the case order. The bundled Codex transport exposes no provider sampling-seed parameter, so these are independent replicates rather than claims of server-side seeded sampling.",
+    "retry": "Retries replace failed requests within the same seed and never count as additional repeats. Successful cells are never overwritten."
+  },
+  "scoring": "Reuse the frozen deterministic per-case scorers. Report every seed, mean, sample standard deviation and measured-case count; retain failures and tool-use telemetry.",
+  "claim_boundary": "The external rows are current-model, network-enabled adaptations of public workflows rather than reproductions of paper-era models or scores. The Direct rows measure base models with public web search and without FROGENT resources."
+}

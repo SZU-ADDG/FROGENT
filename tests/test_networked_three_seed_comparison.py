@@ -61,6 +61,10 @@ class NetworkedThreeSeedProtocolTests(unittest.TestCase):
         self.assertTrue(resources["files"])
         self.assertTrue(all(record["sha256"] for record in resources["files"]))
         self.assertNotIn('"answer"', prompt)
+        self.assertEqual(resources["repository"], robin["repository"])
+        self.assertEqual(resources["commit"], robin["commit"])
+        self.assertEqual(sum(len(item["excerpt"]) for item in resources["files"]), 24000)
+        self.assertEqual(resources, runner._source_bundle(robin, "retrieve_known_drugs"))
 
 
 class NetworkedTransportTests(unittest.TestCase):

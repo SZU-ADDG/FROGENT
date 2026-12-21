@@ -1,0 +1,21 @@
+smiles,question
+CC(C)(C)C,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCN(CC)CC,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCOC(=O)C,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCO,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CC(C)CCO,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCC(=O)O,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+C1=CN=CN1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+C1=CC=CC=C1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+C1CCCCC1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CC(C)O,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCCCOc1ccc(Cc2cc(-c3cccnc3N)on2)cc1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+N=C(Nc1ccc2c(c1)SCCN2CCN1CCCC1)c1cccs1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCOc1cc(CN2CCC(Nc3nc4c(I)cccc4o3)CC2)cc(OCC)c1F,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+C[C@@H]1CCCN1CCc1cc2cc(-c3cccc(C(C)(C)O)c3)ccc2o1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+COC(=O)C1(NC(=O)c2ccc(C(F)(F)F)c(OC(C)=O)c2)Cc2ccccc2C1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+COC(=O)Cc1ccc(OCC(O)c2c(C)noc2C)cc1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCOc1cccnc1CSCCN=C(NC)NC#N,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+O=C1OCCN1CCOc1cncc(-c2cnc3c(c2)CCCN3)c1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+COC(=O)n1c(=O)c2c(n1C)NC1=C(C(=O)CC1)C2c1ccc(F)c(Br)c1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53
+CCCCNc1ccc(-c2nc(C(=O)Nc3nccs3)c(-c3ccc(OC)cc3)[nH]2)cc1,QED;Caco-2 Permeability;BBBP;CYP2D6-sub;SR-p53

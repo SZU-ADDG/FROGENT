@@ -1,0 +1,42 @@
+{
+  "schema_version": "frogent-external-current-model-adaptations-v1",
+  "frozen_at": "2026-08-07T00:00:00+08:00",
+  "status": "preregistered_before_adapted_outputs",
+  "source_classification": "author_requested_current-model_adaptations_of_public_systems",
+  "systems": [
+    {
+      "name": "CLADD",
+      "repository": "https://github.com/Genentech/CLADD",
+      "commit": "a7ee2e5d5b35368e6a3b791b4d89d85cee84951a",
+      "paper_model": "gpt-4o-mini",
+      "adapted_model": "deepseek/deepseek-v4-flash",
+      "alignable_tasks": ["molecular_property_prediction"],
+      "alignment_note": "The public CLADD molecular input contract aligns with molecular property prediction. Its drug-target task takes molecule-target pairs and is not treated as the disease-to-target retrieval benchmark."
+    },
+    {
+      "name": "Prompt-to-Pill",
+      "repository": "https://github.com/ChatMED/Prompt-to-Pill",
+      "commit": "817e177e892f67e0089071321c09e9e360afb4d7",
+      "paper_model": "o4-mini plus legacy component models",
+      "adapted_model": "deepseek/deepseek-v4-flash",
+      "alignable_tasks": ["molecular_property_prediction", "virtual_screening", "molecular_design"]
+    },
+    {
+      "name": "Robin",
+      "repository": "https://github.com/Future-House/robin",
+      "commit": "4a5cce310f3bc7663a67117db88af43b84733ffe",
+      "paper_model": "o4-mini with Edison literature agents",
+      "adapted_model": "anthropic/claude-opus-4.6",
+      "transport": "OpenRouter",
+      "alignable_tasks": ["retrieve_known_drugs", "retrieve_known_targets"],
+      "alignment_note": "Only the computational literature and hypothesis-generation stages are evaluated; Robin wet-lab execution is reported as not_measured."
+    }
+  ],
+  "case_source": "author-supplied exposed eight-task archive",
+  "case_count_per_task": 20,
+  "gold_visibility": "withheld_during_inference",
+  "scoring": "reuse frozen per-task deterministic scorers; report per-system task cells and failures",
+  "credential_policy": "environment variables only; never persist values",
+  "adaptation_boundary": "Results are current-model adapted implementations. They are not reproductions of paper-era models or original paper scores.",
+  "unavailable_components": "Record unavailable public assets, paid services, human work and wet-lab endpoints as not_measured. Never encode them as zero."
+}

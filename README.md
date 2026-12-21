@@ -202,6 +202,16 @@ python3 scripts/audit_repository.py
 - `scripts/check.py` verifies frontend JavaScript syntax, executes the unit and workflow test suite under `tests/` (cleanly skipping optional chemistry-binary tests when `rdkit`/`meeko`/`gemmi`/local Vina are not installed), and replays the committed frozen evaluation manifest (`evaluation/cases/research-eval-v1.manifest.json`).
 - `scripts/audit_repository.py` validates the repository directory structure, tracked `runtime/` boundaries, 10 MiB per-file limit, module size cap (<= 260 lines), and absence of symlinks or retired snapshot paths.
 
+The [eight-task regression inputs](evaluation/benchmarks/data/eight-task/) cover all 160 cases. A fresh clone includes the two comparison protocols, four score summaries and the recorded Robin resources used by these checks. To check prompt construction and comparison data offline, run the following commands from the repository root after installing the project dependencies.
+
+```bash
+python3 -m unittest discover -s tests -p 'test_clean_ten_model_panel.py'
+python3 -m unittest discover -s tests -p 'test_external_current_model_adaptations.py'
+python3 -m unittest discover -s tests -p 'test_networked_three_seed_comparison.py'
+```
+
+These checks use the published model inputs and recorded aggregate results. Rescoring new predictions requires the separate reference answers.
+
 ---
 
 ## 📚 Documentation

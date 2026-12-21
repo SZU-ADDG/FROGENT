@@ -1,0 +1,994 @@
+{
+  "claim_boundary": "Paired exposed-case comparison of direct model inference against the same exact base model inside the frozen FROGENT tool-evidence workflow.",
+  "frogent_cell_counts": {
+    "scored": 96
+  },
+  "frogent_run_roots": [
+    "runtime/evaluation/revision-20260805/paired-twelve-model-frogent-r20",
+    "runtime/evaluation/revision-20260805/paired-exact-retry-r22-dsv4pro-binding",
+    "runtime/evaluation/revision-20260805/paired-exact-retry-r22-qwen38-property",
+    "runtime/evaluation/revision-20260805/paired-exact-retry-r22-qwen38-targets",
+    "runtime/evaluation/revision-20260805/paired-exact-retry-r22-qwen37-design",
+    "runtime/evaluation/revision-20260805/paired-exact-retry-r22-minimax-drugs",
+    "runtime/evaluation/revision-20260805/paired-normalized-recovery-r25-minimax-binding",
+    "runtime/evaluation/revision-20260805/paired-normalized-recovery-r25-minimax-design",
+    "runtime/evaluation/revision-20260805/paired-first-result-recovery-r26-mimo-design",
+    "runtime/evaluation/revision-20260805/paired-first-result-recovery-r26-mimo-drugs",
+    "runtime/evaluation/revision-20260805/paired-resume-high-output-r31-qwen38-drugs",
+    "runtime/evaluation/revision-20260805/paired-provider-failover-r41-dsv4flash-drugs"
+  ],
+  "models": [
+    {
+      "direct_macro_mean": 0.34398586549267396,
+      "display_name": "GPT-5.4",
+      "frogent_macro_mean": 0.5335006076582607,
+      "mean_delta": 0.18951474216558664,
+      "model_id": "gpt-5.4",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.4494034416383026,
+      "display_name": "GPT-5.5",
+      "frogent_macro_mean": 0.5807340197789302,
+      "mean_delta": 0.13133057814062768,
+      "model_id": "gpt-5.5",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.44531174877728336,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_macro_mean": 0.557432759259319,
+      "mean_delta": 0.11212101048203568,
+      "model_id": "gpt-5.6-sol",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.32941622199974946,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_macro_mean": 0.3761421607329346,
+      "mean_delta": 0.0467259387331852,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.3419065360238083,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_macro_mean": 0.44624417251615744,
+      "mean_delta": 0.10433763649234909,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.3516472749065972,
+      "display_name": "Kimi K2.5",
+      "frogent_macro_mean": 0.41490779820090207,
+      "mean_delta": 0.0632605232943049,
+      "model_id": "moonshotai/kimi-k2.5",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.32435941935614526,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_macro_mean": 0.41385227212966275,
+      "mean_delta": 0.08949285277351753,
+      "model_id": "qwen/qwen3.7-plus",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.33024221864907705,
+      "display_name": "GLM 5.2",
+      "frogent_macro_mean": 0.38189166230761534,
+      "mean_delta": 0.051649443658538324,
+      "model_id": "z-ai/glm-5.2",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.40478394197253503,
+      "display_name": "MiniMax M3",
+      "frogent_macro_mean": 0.4840361962351895,
+      "mean_delta": 0.07925225426265448,
+      "model_id": "minimax/minimax-m3",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.3261900046575749,
+      "display_name": "MiMo V2.5",
+      "frogent_macro_mean": 0.4023122866442162,
+      "mean_delta": 0.07612228198664131,
+      "model_id": "xiaomi/mimo-v2.5",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.4640231926424934,
+      "display_name": "Kimi K3",
+      "frogent_macro_mean": 0.5350362342833793,
+      "mean_delta": 0.07101304164088597,
+      "model_id": "moonshotai/kimi-k3",
+      "paired_tasks": 8
+    },
+    {
+      "direct_macro_mean": 0.3455278778150887,
+      "display_name": "Qwen3.8 Max",
+      "frogent_macro_mean": 0.46644008291230576,
+      "mean_delta": 0.12091220509721705,
+      "model_id": "qwen/qwen3.8-max",
+      "paired_tasks": 8
+    }
+  ],
+  "paired_cells": [
+    {
+      "delta": 0.0,
+      "direct_score": 0.1,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.1,
+      "model_id": "gpt-5.4",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.16000000000000003,
+      "direct_score": 0.35,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.51,
+      "model_id": "gpt-5.4",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.06666666666666668,
+      "direct_score": 0.3,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.2333333333333333,
+      "model_id": "gpt-5.4",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.29075065566899605,
+      "direct_score": 0.5423733887811493,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.8331240444501453,
+      "model_id": "gpt-5.4",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": 0.05263157894736842,
+      "direct_score": 0.3157894736842105,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.3684210526315789,
+      "model_id": "gpt-5.4",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.42,
+      "direct_score": 0.19,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.61,
+      "model_id": "gpt-5.4",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": 0.016902369374995452,
+      "direct_score": 0.9037240614760321,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.9206264308510276,
+      "model_id": "gpt-5.4",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.6425,
+      "direct_score": 0.05,
+      "display_name": "GPT-5.4",
+      "frogent_score": 0.6925,
+      "model_id": "gpt-5.4",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": 0.05000000000000002,
+      "direct_score": 0.15,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.2,
+      "model_id": "gpt-5.5",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.06000000000000005,
+      "direct_score": 0.48,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.54,
+      "model_id": "gpt-5.5",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.033333333333333326,
+      "direct_score": 0.2833333333333333,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.25,
+      "model_id": "gpt-5.5",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.21032898801565036,
+      "direct_score": 0.622795056434495,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.8331240444501453,
+      "model_id": "gpt-5.5",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": 0.15789473684210525,
+      "direct_score": 0.3684210526315789,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.5263157894736842,
+      "model_id": "gpt-5.5",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.32999999999999996,
+      "direct_score": 0.28,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.61,
+      "model_id": "gpt-5.5",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": 0.0036709002672656865,
+      "direct_score": 0.9356780907070135,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.9393489909742792,
+      "model_id": "gpt-5.5",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.27208333333333334,
+      "direct_score": 0.475,
+      "display_name": "GPT-5.5",
+      "frogent_score": 0.7470833333333333,
+      "model_id": "gpt-5.5",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": 0.05000000000000002,
+      "direct_score": 0.15,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.2,
+      "model_id": "gpt-5.6-sol",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.30000000000000004,
+      "direct_score": 0.15,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.45,
+      "model_id": "gpt-5.6-sol",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.06666666666666665,
+      "direct_score": 0.31666666666666665,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.25,
+      "model_id": "gpt-5.6-sol",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.0668516509543956,
+      "direct_score": 0.7662723934957497,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.8331240444501453,
+      "model_id": "gpt-5.6-sol",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": -0.05263157894736842,
+      "direct_score": 0.42105263157894735,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.3684210526315789,
+      "model_id": "gpt-5.6-sol",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.28,
+      "direct_score": 0.32999999999999996,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.61,
+      "model_id": "gpt-5.6-sol",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": -0.0043353214840752274,
+      "direct_score": 0.928502298476903,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.9241669769928278,
+      "model_id": "gpt-5.6-sol",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.3237500000000001,
+      "direct_score": 0.5,
+      "display_name": "GPT-5.6 Sol",
+      "frogent_score": 0.8237500000000001,
+      "model_id": "gpt-5.6-sol",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": -0.04999999999999999,
+      "direct_score": 0.15,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.1,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.03,
+      "direct_score": 0.16,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.19,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.021666666666666667,
+      "direct_score": 0.2833333333333333,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.26166666666666666,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.2754323956364737,
+      "direct_score": 0.5577079294552496,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.8331403250917233,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": 0.0,
+      "direct_score": 0.0,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.0,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.37,
+      "direct_score": 0.24,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.61,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": 0.12004178089567452,
+      "direct_score": 0.7442885132094126,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.8643302941050871,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "molecular_design"
+    },
+    {
+      "delta": -0.35,
+      "direct_score": 0.5,
+      "display_name": "DeepSeek V4 Flash",
+      "frogent_score": 0.15,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": 0.0,
+      "direct_score": 0.05,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.05,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": -0.2925,
+      "direct_score": 0.6425,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.35,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.10666666666666672,
+      "direct_score": 0.32333333333333336,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.21666666666666665,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.4231227405979567,
+      "direct_score": 0.41,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.8331227405979567,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": -0.10526315789473684,
+      "direct_score": 0.10526315789473684,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.0,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.33999999999999997,
+      "direct_score": 0.27,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.61,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": -0.003158490764427091,
+      "direct_score": 0.9341557969623965,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.9309973061979694,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.5791666666666667,
+      "direct_score": 0.0,
+      "display_name": "DeepSeek V4 Pro",
+      "frogent_score": 0.5791666666666667,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": -0.04999999999999999,
+      "direct_score": 0.15,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.1,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": -0.010000000000000009,
+      "direct_score": 0.3,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.29,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.03833333333333336,
+      "direct_score": 0.2833333333333333,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.24499999999999997,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.07919439965623598,
+      "direct_score": 0.7539296447939093,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.8331240444501453,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": 0.0,
+      "direct_score": 0.05263157894736842,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.05263157894736842,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.37,
+      "direct_score": 0.24,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.61,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": -0.00727687996846349,
+      "direct_score": 0.9457836421781666,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.9385067622097031,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.1625,
+      "direct_score": 0.0875,
+      "display_name": "Kimi K2.5",
+      "frogent_score": 0.25,
+      "model_id": "moonshotai/kimi-k2.5",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": -0.05,
+      "direct_score": 0.05,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.0,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.0,
+      "direct_score": 0.0,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.0,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": 0.033333333333333326,
+      "direct_score": 0.25,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.2833333333333333,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.1433671193347501,
+      "direct_score": 0.6897569251153952,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.8331240444501453,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": 0.05263157894736842,
+      "direct_score": 0.10526315789473684,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.15789473684210525,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.31,
+      "direct_score": 0.3,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.61,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": -0.0975558760939782,
+      "direct_score": 0.9498552718390298,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.8522993957450516,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.3241666666666666,
+      "direct_score": 0.25,
+      "display_name": "Qwen3.7 Plus",
+      "frogent_score": 0.5741666666666666,
+      "model_id": "qwen/qwen3.7-plus",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": 0.0,
+      "direct_score": 0.1,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.1,
+      "model_id": "z-ai/glm-5.2",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.08,
+      "direct_score": 0.05,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.13,
+      "model_id": "z-ai/glm-5.2",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": 0.01666666666666669,
+      "direct_score": 0.2333333333333333,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.25,
+      "model_id": "z-ai/glm-5.2",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.2878818254795832,
+      "direct_score": 0.5452422189705621,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.8331240444501453,
+      "model_id": "z-ai/glm-5.2",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": -0.21052631578947367,
+      "direct_score": 0.2631578947368421,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.05263157894736842,
+      "model_id": "z-ai/glm-5.2",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.54,
+      "direct_score": 0.07,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.61,
+      "model_id": "z-ai/glm-5.2",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": 0.024173372911530322,
+      "direct_score": 0.9052043021518786,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.929377675063409,
+      "model_id": "z-ai/glm-5.2",
+      "task": "molecular_design"
+    },
+    {
+      "delta": -0.32499999999999996,
+      "direct_score": 0.475,
+      "display_name": "GLM 5.2",
+      "frogent_score": 0.15,
+      "model_id": "z-ai/glm-5.2",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": -0.04999999999999999,
+      "direct_score": 0.45,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.4,
+      "model_id": "minimax/minimax-m3",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.42000000000000004,
+      "direct_score": 0.17,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.5900000000000001,
+      "model_id": "minimax/minimax-m3",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.016666666666666663,
+      "direct_score": 0.2833333333333333,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.26666666666666666,
+      "model_id": "minimax/minimax-m3",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.07571984591605152,
+      "direct_score": 0.7374043625275783,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.8131242084436299,
+      "model_id": "minimax/minimax-m3",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": 0.05263157894736842,
+      "direct_score": 0.15789473684210525,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.21052631578947367,
+      "model_id": "minimax/minimax-m3",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.20999999999999996,
+      "direct_score": 0.4,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.61,
+      "model_id": "minimax/minimax-m3",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": -0.06600005742885084,
+      "direct_score": 0.9396391030772634,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.8736390456484125,
+      "model_id": "minimax/minimax-m3",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.008333333333333318,
+      "direct_score": 0.1,
+      "display_name": "MiniMax M3",
+      "frogent_score": 0.10833333333333332,
+      "model_id": "minimax/minimax-m3",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": 0.05,
+      "direct_score": 0.05,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.1,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": -0.0925,
+      "direct_score": 0.2425,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.15,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.10666666666666666,
+      "direct_score": 0.33999999999999997,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.2333333333333333,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.28332494421518684,
+      "direct_score": 0.5497977963827698,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.8331227405979567,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": -0.05263157894736842,
+      "direct_score": 0.10526315789473684,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.05263157894736842,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.43999999999999995,
+      "direct_score": 0.17,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.61,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": 0.07411822395864542,
+      "direct_score": 0.7269590829830926,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.8010773069417381,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.013333333333333308,
+      "direct_score": 0.425,
+      "display_name": "MiMo V2.5",
+      "frogent_score": 0.4383333333333333,
+      "model_id": "xiaomi/mimo-v2.5",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": 0.05,
+      "direct_score": 0.05,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.1,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": -0.1825,
+      "direct_score": 0.5525,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.37,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.033333333333333326,
+      "direct_score": 0.2833333333333333,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.25,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.12105502777734278,
+      "direct_score": 0.7120677128206139,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.8331227405979567,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": -0.05263157894736842,
+      "direct_score": 0.5263157894736842,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.47368421052631576,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.37,
+      "direct_score": 0.24,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.61,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": 0.022597550963780022,
+      "direct_score": 0.8979687055123158,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.9205662564760958,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.27291666666666664,
+      "direct_score": 0.45,
+      "display_name": "Kimi K3",
+      "frogent_score": 0.7229166666666667,
+      "model_id": "moonshotai/kimi-k3",
+      "task": "retrosynthesis_planning"
+    },
+    {
+      "delta": -0.05000000000000002,
+      "direct_score": 0.2,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.15,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "foundational_biomedical_knowledge"
+    },
+    {
+      "delta": 0.030000000000000027,
+      "direct_score": 0.22999999999999998,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.26,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "retrieve_known_drugs"
+    },
+    {
+      "delta": -0.016666666666666663,
+      "direct_score": 0.2833333333333333,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.26666666666666666,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "retrieve_known_targets"
+    },
+    {
+      "delta": 0.13574845398355295,
+      "direct_score": 0.6973755904665924,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.8331240444501453,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "molecular_property_prediction"
+    },
+    {
+      "delta": 0.0,
+      "direct_score": 0.10526315789473684,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.10526315789473684,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "virtual_screening"
+    },
+    {
+      "delta": 0.37,
+      "direct_score": 0.24,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.61,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "binding_mechanism"
+    },
+    {
+      "delta": 0.028215853460850093,
+      "direct_score": 0.8582509408260472,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.8864667942868973,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "molecular_design"
+    },
+    {
+      "delta": 0.47,
+      "direct_score": 0.15,
+      "display_name": "Qwen3.8 Max",
+      "frogent_score": 0.62,
+      "model_id": "qwen/qwen3.8-max",
+      "task": "retrosynthesis_planning"
+    }
+  ],
+  "schema_version": "frogent-paired-model-effect-v1",
+  "statistics": {
+    "bootstrap": {
+      "ci": "percentile_95",
+      "iterations": 10000,
+      "resampling_unit": "target_or_pocket_cluster_within_task",
+      "seed": 20260805
+    },
+    "estimand": "Macro mean across eight tasks of the case-level FROGENT-minus-direct delta, averaging the fixed 12-model panel within each exposed case.",
+    "inference_scope": "Exposed benchmark cases for the fixed model panel; this is not a claim about unseen tasks, providers, or biological efficacy.",
+    "overall": {
+      "case_task_units": 159,
+      "ci95": [
+        0.0677935659440194,
+        0.12011773627633622
+      ],
+      "observed_mean_delta": 0.09464437572729531,
+      "tasks": 8
+    },
+    "schema_version": "frogent-paired-case-cluster-bootstrap-v1",
+    "tasks": {
+      "binding_mechanism": {
+        "cases": 20,
+        "ci95": [
+          0.21916666666666665,
+          0.5058333333333334
+        ],
+        "clusters": 20,
+        "observed_mean_delta": 0.3625
+      },
+      "foundational_biomedical_knowledge": {
+        "cases": 20,
+        "ci95": [
+          -0.037500000000000006,
+          0.029166666666666667
+        ],
+        "clusters": 20,
+        "observed_mean_delta": -0.004166666666666668
+      },
+      "molecular_design": {
+        "cases": 20,
+        "ci95": [
+          -0.005250803484409279,
+          0.024334509963319723
+        ],
+        "clusters": 20,
+        "observed_mean_delta": 0.00928278550774551
+      },
+      "molecular_property_prediction": {
+        "cases": 20,
+        "ci95": [
+          0.1429315174967376,
+          0.2550585295144751
+        ],
+        "clusters": 20,
+        "observed_mean_delta": 0.19939817060301462
+      },
+      "retrieve_known_drugs": {
+        "cases": 20,
+        "ci95": [
+          -0.016458333333333335,
+          0.09749999999999999
+        ],
+        "clusters": 20,
+        "observed_mean_delta": 0.04187500000000001
+      },
+      "retrieve_known_targets": {
+        "cases": 20,
+        "ci95": [
+          -0.07694444444444445,
+          0.005000000000000014
+        ],
+        "clusters": 20,
+        "observed_mean_delta": -0.03805555555555555
+      },
+      "retrosynthesis_planning": {
+        "cases": 20,
+        "ci95": [
+          0.1072873263888889,
+          0.2899305555555556
+        ],
+        "clusters": 20,
+        "observed_mean_delta": 0.1994791666666667
+      },
+      "virtual_screening": {
+        "cases": 19,
+        "ci95": [
+          -0.08333333333333336,
+          0.06578947368421051
+        ],
+        "clusters": 19,
+        "observed_mean_delta": -0.013157894736842111
+      }
+    }
+  },
+  "status": "complete",
+  "tasks": [
+    "foundational_biomedical_knowledge",
+    "retrieve_known_drugs",
+    "retrieve_known_targets",
+    "molecular_property_prediction",
+    "virtual_screening",
+    "binding_mechanism",
+    "molecular_design",
+    "retrosynthesis_planning"
+  ]
+}

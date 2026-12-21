@@ -134,6 +134,17 @@ def _source_bundle(system: dict[str, Any], task: str) -> dict[str, Any]:
     source_root = (ROOT / str(system["source_root"])).resolve()
     source_root.relative_to(ROOT.resolve())
     files = SOURCE_FILES[str(system["name"])][task]
+    if system["name"] == "Robin" and system["commit"] == "4a5cce310f3bc7663a67117db88af43b84733ffe":
+        # 该版本的两个检索任务共用原始请求中的资源记录。
+        path = clean_runner.SOURCE_ROOT / "robin-resources.json"
+        bundle = json.loads(path.read_text(encoding="utf-8"))
+        if (
+            bundle["repository"] != system["repository"]
+            or bundle["commit"] != system["commit"]
+            or [entry["path"] for entry in bundle["files"]] != files
+        ):
+            raise ValueError("Robin resources do not match the requested protocol")
+        return bundle
     records = []
     remaining = 24000
     for relative in files:

@@ -1,0 +1,131 @@
+{
+  "case_scores": [
+    {
+      "case_index": 1,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 2,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 3,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 4,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 5,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 6,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 7,
+      "hits_at_5": 2,
+      "returned_ids": 5,
+      "score": 0.4
+    },
+    {
+      "case_index": 8,
+      "hits_at_5": 4,
+      "returned_ids": 5,
+      "score": 0.8
+    },
+    {
+      "case_index": 9,
+      "hits_at_5": 4,
+      "returned_ids": 5,
+      "score": 0.8
+    },
+    {
+      "case_index": 10,
+      "hits_at_5": 4,
+      "returned_ids": 5,
+      "score": 0.8
+    },
+    {
+      "case_index": 11,
+      "hits_at_5": 1,
+      "returned_ids": 1,
+      "score": 1.0
+    },
+    {
+      "case_index": 12,
+      "hits_at_5": 1,
+      "returned_ids": 1,
+      "score": 1.0
+    },
+    {
+      "case_index": 13,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 14,
+      "hits_at_5": 4,
+      "returned_ids": 5,
+      "score": 0.8
+    },
+    {
+      "case_index": 15,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    },
+    {
+      "case_index": 16,
+      "hits_at_5": 1,
+      "returned_ids": 1,
+      "score": 1.0
+    },
+    {
+      "case_index": 17,
+      "hits_at_5": 4,
+      "returned_ids": 4,
+      "score": 1.0
+    },
+    {
+      "case_index": 18,
+      "hits_at_5": 1,
+      "returned_ids": 1,
+      "score": 1.0
+    },
+    {
+      "case_index": 19,
+      "hits_at_5": 1,
+      "returned_ids": 1,
+      "score": 1.0
+    },
+    {
+      "case_index": 20,
+      "hits_at_5": 5,
+      "returned_ids": 5,
+      "score": 1.0
+    }
+  ],
+  "claim_boundary": "UniProtKB cross-references are typed annotations and do not constitute direct DrugBank execution or exhaustive DrugBank coverage.",
+  "measured_cases": 20,
+  "model_calls": 0,
+  "schema_version": "frogent-structured-binding-analysis-v1",
+  "score": 0.93,
+  "status": "complete",
+  "task": "retrieve_known_drugs"
+}

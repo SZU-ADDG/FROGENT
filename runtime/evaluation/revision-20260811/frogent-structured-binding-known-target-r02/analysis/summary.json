@@ -1,0 +1,131 @@
+{
+  "case_scores": [
+    {
+      "case_index": 1,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 2,
+      "gold_count": 2,
+      "predicted_count": 2,
+      "score": 1.0
+    },
+    {
+      "case_index": 3,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "case_index": 4,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 5,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 6,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "case_index": 7,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 8,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.3333333333333333
+    },
+    {
+      "case_index": 9,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 10,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 11,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "case_index": 12,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 13,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.3333333333333333
+    },
+    {
+      "case_index": 14,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 15,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "case_index": 16,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 17,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.3333333333333333
+    },
+    {
+      "case_index": 18,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    },
+    {
+      "case_index": 19,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 0.3333333333333333
+    },
+    {
+      "case_index": 20,
+      "gold_count": 3,
+      "predicted_count": 3,
+      "score": 1.0
+    }
+  ],
+  "claim_boundary": "Typed provider-order binding tests lookup reliability. Open Targets scores are association rankings, not causal validation.",
+  "measured_cases": 20,
+  "model_calls": 0,
+  "schema_version": "frogent-structured-binding-analysis-v1",
+  "score": 0.8,
+  "status": "complete",
+  "task": "retrieve_known_targets"
+}
