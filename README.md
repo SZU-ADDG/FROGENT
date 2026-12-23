@@ -164,7 +164,7 @@ FROGENT/
 └── runtime/            # Local environments/caches (gitignored) + curated benchmark & long-horizon audit artifacts
 ```
 
-Plugin manifests reside at the repository root (`.codex-plugin/`, `.mcp.json`, and `.app.json`). The Git tree excludes credentials, licensed binaries, model weights, runtime databases, bulky third-party downloads, and generated user data. The [ADMET-AI 2.0.1 release](https://github.com/SZU-ADDG/FROGENT/releases/tag/admet-ai-2.0.1) provides the property prediction weights separately.
+Plugin manifests reside at the repository root (`.codex-plugin/`, `.mcp.json`, and `.app.json`). The Git tree excludes credentials, licensed binaries, model weights, runtime databases, bulky third-party downloads, and generated user data. The [December 2026 Communications Biology revision](https://github.com/SZU-ADDG/FROGENT/releases/tag/commsbio-revision-20261219) includes the property prediction weights as a release asset.
 
 ---
 
@@ -214,7 +214,7 @@ python3 -m unittest discover -s tests -p 'test_networked_three_seed_comparison.p
 
 These checks use the published model inputs and recorded aggregate results. Rescoring new predictions requires the separate reference answers.
 
-The ADMET metric tests run independently of model inference. The exposed 20-case property rerun used **ADMET-AI 2.0.1**. To reproduce that version, download the [official wheel mirrored on GitHub](https://github.com/SZU-ADDG/FROGENT/releases/download/admet-ai-2.0.1/admet_ai-2.0.1-py3-none-any.whl) and run `python3 -m pip install ./admet_ai-2.0.1-py3-none-any.whl`. It includes five classification and five regression checkpoints. The wheel matches the [PyPI distribution](https://pypi.org/project/admet-ai/2.0.1/#files) and retains the [upstream MIT license](https://github.com/SZU-ADDG/FROGENT/releases/download/admet-ai-2.0.1/ADMET-AI-LICENSE.txt). Other providers may require separate access or credentials.
+The ADMET metric tests run independently of model inference. The exposed 20-case property rerun used **ADMET-AI 2.0.1**. To reproduce that version, download the [official wheel mirrored on GitHub](https://github.com/SZU-ADDG/FROGENT/releases/download/commsbio-revision-20261219/admet_ai-2.0.1-py3-none-any.whl) and run `python3 -m pip install ./admet_ai-2.0.1-py3-none-any.whl`. It includes five classification and five regression checkpoints. The wheel matches the [PyPI distribution](https://pypi.org/project/admet-ai/2.0.1/#files) and retains the [upstream MIT license](https://github.com/SZU-ADDG/FROGENT/releases/download/commsbio-revision-20261219/ADMET-AI-LICENSE.txt). Other providers may require separate access or credentials.
 
 The two rigid-cofactor integration tests use AutoDock Vina 1.2.7 at `runtime/tools/vina/1.2.7/vina` and the Meeko executables `mk_prepare_ligand.py` and `mk_prepare_receptor.py` under `runtime/long_horizon/brd4-bd1-20261214/venv/bin/`. These local tools are excluded from Git. The adapter import test runs with Python site packages disabled.
 
