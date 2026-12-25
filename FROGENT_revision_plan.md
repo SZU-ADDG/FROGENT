@@ -12,7 +12,7 @@ This document summarizes the manuscript revision structure and points to the ver
 ## Key Revision Workstreams
 
 1. **Novelty & Long-Horizon Endurance:**
-   - Added a six-dimension architectural comparison against OriGene, ChatDrug, ChemCrow, CLADD, Robin, and Prompt-to-Pill (Supplementary Table 9).
+   - Added a five-dimension architectural comparison against OriGene, ChatDrug, ChemCrow, CLADD, Robin, and Prompt-to-Pill (Supplementary Table 9).
    - Added two fully instrumented multi-hour prospective discovery campaigns in [`docs/case-studies/README.md`](docs/case-studies/README.md):
      - `cartilage-wish-20261215` (22 stages, 2.51 h, 451 outer / 852 total tool events across 52 tool interfaces);
      - `brd4-bd1-20261214` (18 stages, 5.53 h, 1,574 outer tool events across 51 tool interfaces + 4,485 reconciled remote `qvina` backend calls).

@@ -36,7 +36,7 @@
       "task": "retrieve_known_targets"
     }
   ],
-  "claim_boundary": "Post-hoc exposed task-aligned comparison under one Sol/max model boundary. Descriptor evidence supports triage only and does not establish activity or affinity.",
+  "claim_boundary": "Post-hoc exposed task-aligned comparison under one Sol/high model boundary. Descriptor evidence supports triage only and does not establish activity or affinity.",
   "schema_version": "frogent-sol-max-chemistry-mcp-analysis-v1",
   "status": "complete"
 }
