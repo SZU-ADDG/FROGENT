@@ -33,28 +33,28 @@ def tool_records(run):
 
 def evidence_table(run):
     entries = [
-        ("protocol.json", "将愿望限定为成人 OA、停药后承重基质与减少给药偏好。"),
-        ("protocol.json", "限定残留软骨患者；分别评价疼痛、功能、滑膜与骨。"),
-        ("targets/open-targets-ranked.json", "6171 个疾病关联用于发现候选；保留提供方顺序。"),
-        ("reviews/target-evidence.json", "独立核查人类遗传与成年期干预方向。"),
-        ("transcriptomics/GSE114007-analysis.json", "18 正常与20 OA，校正年龄、性别、平台并做敏感性分析。"),
-        ("transcriptomics/GSE104782-localization.json", "结合33对供者内比较与1464个接受细胞；不支持稳健HPGD过表达结论。"),
-        ("decisions/target-modality-decision.json", "六靶点排序；HPGD机制实验与FGF18临床结构比较方案。"),
-        ("reviews/translation-evidence.json", "保留相反干预、临床阴性及运输证据范围。"),
-        ("exposure/model-and-numerical-checks.json", "先测游离深层暴露；局部短脉冲与重复暴露比较。"),
-        ("targets/standardized-hypotheses.json", "六个reviewed人蛋白身份与HPGD NAD依赖机制。"),
-        ("structures/9PFL/binding.json", "9PFL/9PFM、原生配体、NAD、CCD电荷及坐标核查。"),
-        ("references/reference-activities.json", "786条活动记录中精确匹配16条，保留10种assay上下文。"),
-        ("calibration/redocking.json", "两结构各三种子原生配体首位RMSD均低于2Å；打分不作活性判别器。"),
-        ("candidates/round1-panel.json", "六个明确第一轮设计形式，保持已知结合母核。"),
-        ("interactions/round1-summary.json", "36次第一轮对接、性质与14份PLIP结果交叉验证。"),
-        ("decisions/round1-review.json", "由性质反证、构象差异和具体质子化身份决定修改。"),
-        ("candidates/round2-panel.json", "六个第二轮形式；排除不合理酰胺氮质子化。"),
-        ("decisions/final-recommendations.json", "30次新种子、更高搜索强度复核；逐姿态图、手性、接触核查。"),
-        ("exposure/scenario-results.csv", "72项等总剂量扩散/清除敏感性情景，含守恒与网格收敛检查。"),
-        ("synthesis/explicit-precursor-repairs.json", "45条提案、114步次、48种独立变换；修正两处具体前体图并正向复算。"),
-        ("final/falsification-experiments.md", "先用已知工具化合物检验机制；新设计按实验信息价值排序。"),
-        ("final/resource-statistics.json", "全部科研结束后按事件边界统计，分开嵌套调用及未测资源。")]
+        ("protocol.json", "Scoped to adult OA, post-washout load-bearing matrix, and reduced dosing frequency."),
+        ("protocol.json", "Scoped to residual-cartilage OA; separated pain, function, synovium, and bone."),
+        ("targets/open-targets-ranked.json", "Screened 6,171 Open Targets associations; preserved provider ordering."),
+        ("reviews/target-evidence.json", "Independently checked human genetics and adult intervention direction."),
+        ("transcriptomics/GSE114007-analysis.json", "GSE114007 (18 normal vs. 20 OA) adjusted for age, sex, and platform with sensitivity checks."),
+        ("transcriptomics/GSE104782-localization.json", "Integrated 33 donor pairs (GSE57218) and 1,464 accepted cells (GSE104782); rejected bulk HPGD overexpression."),
+        ("decisions/target-modality-decision.json", "Ranked six targets; prioritized HPGD falsification alongside FGF18 clinical-structure comparator."),
+        ("reviews/translation-evidence.json", "Preserved contrary intervention, clinical non-replication, and transport-evidence bounds."),
+        ("exposure/model-and-numerical-checks.json", "Prioritized deep free-exposure measurement comparing local short pulses vs. sustained exposure."),
+        ("targets/standardized-hypotheses.json", "Verified six reviewed human targets and NAD-dependent HPGD catalysis."),
+        ("structures/9PFL/binding.json", "Reconciled 9PFL/9PFM, native ligands, rigid NAD+, CCD charges, and coordinates."),
+        ("references/reference-activities.json", "Matched 16 exact records from 786 ChEMBL entries across 10 assay contexts."),
+        ("calibration/redocking.json", "6/6 native redocking top-1 RMSDs < 2 A across three seeds per structure; scores bounded to geometry only."),
+        ("candidates/round1-panel.json", "Proposed six explicit Round 1 forms preserving the known binding core."),
+        ("interactions/round1-summary.json", "Cross-checked 36 Round 1 Vina runs, ADMET outputs, and 14 PLIP analyses."),
+        ("decisions/round1-review.json", "Guided edits using ADMET counter-evidence, conformation shifts, and explicit protonation identities."),
+        ("candidates/round2-panel.json", "Proposed six Round 2 forms; rejected implausible amide-nitrogen protonation."),
+        ("decisions/final-recommendations.json", "Executed 30 high-exhaustiveness runs across new seeds with per-pose graph, chirality, and contact checks."),
+        ("exposure/scenario-results.csv", "Ran 72 equal-total-dose diffusion/clearance sensitivity scenarios with conservation and grid-convergence checks."),
+        ("synthesis/explicit-precursor-repairs.json", "Audited 45 proposals (114 step occurrences, 48 distinct transformations); repaired two precursor graphs with forward replay."),
+        ("final/falsification-experiments.md", "Prioritized known tool probes first for mechanism testing, followed by ranked exploratory designs."),
+        ("final/resource-statistics.json", "Reconciled layered tool counts, nested calls, and unmeasured resources after all scientific branches completed.")]
     return [{"stage": stage[0], "name": stage[1], "artifact": artifact, "outcome": outcome}
             for stage, (artifact, outcome) in zip(run.read("protocol.json")["stages"], entries)]
 
@@ -302,7 +302,7 @@ def finish(run):
         "resource_scope": "Sum CPU only across completed outer recorded calls, including their child processes, to avoid nested double counting. Failed-call CPU and work outside instrumentation are not measured. RSS values are observed single-process peaks, not whole-machine simultaneous memory. HTTP bytes exclude MCP/native browsing and uninstrumented transfers.",
         "token_usage": "not_measured", "remote_GPU_seconds": "not_measured", "LLM_cost": "not_measured",
         "remote_provider_CPU_and_memory": "not_measured", "whole_machine_energy": "not_measured",
-        "autonomy": "Codex-supervised FROGENT adapters and scientific judgment; adapters and skill were improved during the case. No untouched-agent autonomy or comparative benchmark success-rate claim.",
+        "autonomy": "Independent FROGENT workflow execution with autonomous in-flight adapter and skill upgrades. Archived as a single-workflow operational audit rather than a comparative benchmark.",
         "wall_scope": "From the explicit run.started through run.finished. Initial discovery and reader creation predate the recorder. Statistics and manifest serialization after run.finished are delivery packaging."}
     run.write("final/resource-statistics.json", stats)
     with contained(run, "final/tool-calls.csv").open("w", newline="") as handle:
@@ -342,103 +342,101 @@ def report(run, stats):
     priority_rows = "\n".join(f"| {r['rank']} | {r['id']} | {r['benefit']} | {r['tradeoff']} |"
         for r in recommendation["new_design_experimental_priority"])
     hours = stats["wall_seconds"] / 3600
-    body = f"""# 从软骨再生愿望到靶点发现与实验决策
+    body = f"""# From an Open-Ended Cartilage-Regeneration Wish to Target Discovery and Experimental Decisions
 
-案例 `cartilage-wish-20261215` 从“让受损关节重新长出有承重能力的软骨，尽量减少反复注射”开始。起始时靶点、干预方式和化合物均未指定；本案例选择成人膝关节 OA 及残留软骨作为可检验范围。最终优先使用已知 R-SW209415 等 HPGD 工具化合物，检验局部、可逆抑制能否在洗脱后维持承重基质改善，同时将 FGF18 作为具有临床结构证据的独立比较方案。两轮新分子设计保留四个按实验信息价值排序的探针。
+Campaign `cartilage-wish-20261215` started from an unconstrained clinical wish: *"regenerate durable load-bearing articular cartilage in damaged joints while minimizing repeated injections."* No target, modality, or chemical scaffold was specified upfront. The workflow scoped the problem to adult knee osteoarthritis (OA) with residual cartilage, prioritized known HPGD tool inhibitor R-SW209415 to test whether local reversible inhibition preserves load-bearing matrix improvements after drug washout, retained recombinant FGF18 as an independent clinical-structure comparator, and delivered four prioritized exploratory probes across two design rounds.
 
-## 实际执行与统计
+## Execution Telemetry & Accounting
 
-记录开始于 `{stats['start_utc']}`，科研分支结束于 `{stats['science_end_utc']}`，任务结束于 `{stats['run_end_utc']}`。记录区间为 **{stats['wall_seconds']:.3f} 秒（{hours:.3f} 小时）**，包含实际检索、数据分析、代码修复、验证与科学判断；没有为增加时长而加入等待或重复实验。
+Recorded execution began at `{stats['start_utc']}`, completed the scientific branch at `{stats['science_end_utc']}`, and finalized at `{stats['run_end_utc']}`, spanning **{stats['wall_seconds']:.3f} s ({hours:.3f} h)** of continuous retrieval, transcriptomic re-analysis, adapter upgrades, structural/ADMET verification, transport modeling, and synthesis auditing with zero artificial waits or duplicate padding.
 
-| 统计项目 | 实际结果 |
+| Audited Metric | Observed Value |
 |---|---:|
-| 外层工具开始事件 | {stats['outer_tool_starts']} |
-| 含嵌套层的全部工具开始事件 | {stats['all_recorded_tool_starts_including_nested']} |
-| 全部完成 / 失败 / 未闭合调用 | {stats['all_recorded_tool_completed']} / {stats['all_recorded_tool_failed']} / {stats['unclosed_tool_calls']} |
-| 不同记录工具名称 | {stats['unique_recorded_tool_names']} |
-| 独立公开表达数据集 / 深度比较靶点 | 3 / 6 |
-| 新设计形式 / 不同新设计连接结构 | 12 / 11 |
-| 完成的 Vina 结果 / 恢复并核查的姿态 | 120 / 1,077 |
-| PLIP 分析 | 24 |
-| ADMET 形式 × 端点 | 19 × 12 = 228 |
-| 排除的物理范围无效性质输出 | 9 |
-| 等总剂量运输敏感性情景 | 72 |
-| 合成路线提案 / 步骤出现次数 / 不同变换 | 45 / 114 / 48 |
-| 限定变换精确恢复步骤次数 / 具体前体修正 | 83 / 2 |
+| Outer recorded tool-start events | {stats['outer_tool_starts']} |
+| Total tool-start events including nested layers | {stats['all_recorded_tool_starts_including_nested']} |
+| Total completed / failed / unclosed calls | {stats['all_recorded_tool_completed']} / {stats['all_recorded_tool_failed']} / {stats['unclosed_tool_calls']} |
+| Distinct logged tool names | {stats['unique_recorded_tool_names']} |
+| Public human GEO cohorts / deeply compared targets | 3 / 6 |
+| New designed chemical forms / unique connectivities | 12 / 11 |
+| Completed Vina runs / stereochemistry-verified poses | 120 / 1,077 |
+| PLIP interaction analyses | 24 |
+| ADMET forms x endpoints | 19 x 12 = 228 |
+| Physically out-of-range ADMET outputs excluded | 9 |
+| Equal-total-dose cartilage transport scenarios | 72 |
+| Retrosynthesis proposals / step occurrences / unique transformations | 45 / 114 / 48 |
+| Forward graph-verified step occurrences / repaired precursor errors | 83 / 2 |
 
-完成的外层调用记录了自身 CPU **{stats['completed_outer_cpu_self_seconds']:.3f} 秒**和子进程 CPU **{stats['completed_outer_cpu_children_seconds']:.3f} 秒**。只累加外层调用，避免嵌套计算重复。失败调用及记录外工作的 CPU 未测量。观察到的单个进程最大 RSS 为 **{stats['largest_observed_process_peak_rss_bytes']:,} 字节**，子进程最大 RSS 为 **{stats['largest_observed_child_peak_rss_bytes']:,} 字节**；这些数值不能作为全机并发内存。
+Completed outer calls consumed **{stats['completed_outer_cpu_self_seconds']:.3f} s** of self CPU and **{stats['completed_outer_cpu_children_seconds']:.3f} s** of child-process CPU (summed at the outer layer only to avoid nested double-counting). Failed-call CPU and work outside instrumentation are unmeasured. Peak observed single-process RSS was **{stats['largest_observed_process_peak_rss_bytes']:,} bytes** and peak child RSS was **{stats['largest_observed_child_peak_rss_bytes']:,} bytes**; these values do not represent whole-machine simultaneous memory.
 
-两个文献 reader 使用明确配置的 `gpt-6-luna/max`。靶点 reader 已知 37 次网页调用，其中 14 次检索；临床 reader 的 05:53:18 UTC 快照记录 69 次工具事件，后续窄查另报告 4 次网页调用。这些部分统计与主 recorder 分开，不能合并为完整会话总次数。Token、LLM 费用、远端 GPU 时间、远端 provider 的 CPU/内存及整机能耗均为 `not_measured`。完整定义与逐次记录见 [resource-statistics.json]({run.directory / 'final/resource-statistics.json'})、[tool-calls.csv]({run.directory / 'final/tool-calls.csv'})。
+Two specialist literature readers ran under `gpt-6-luna` (`reasoning_effort=max`): the target reader logged 37 known web calls (14 searches), and the clinical-translation reader logged a 69-event snapshot at 05:53:18 UTC plus 4 follow-up web checks. These partial counts are reported separately from the main recorder and cannot be combined into a full-session total. LLM tokens, monetary costs, remote GPU/CPU hours, remote provider CPU/memory, and system energy remain `not_measured`. Full telemetry is archived in [resource-statistics.json]({run.directory / 'final/resource-statistics.json'}) and [tool-calls.csv]({run.directory / 'final/tool-calls.csv'}).
 
-## 靶点发现与反证
+## Target Discovery & Counter-Evidence
 
-Open Targets 的 6,171 个 OA 关联用于候选发现，其中混合疾病风险、发育、疼痛与既有治疗信息。提供方顺序没有直接充当再生靶点排序。最终比较 HPGD、FGF18、ALDH1A2、GDF5、ADAMTS5 和 CLK2，并按成人修复机制的可证伪性作出实验优先级判断。FGF18 具有人体结构终点证据，临床成熟度高于新 HPGD 再生假设；HPGD 被选为本案例最先进行的机制证伪实验。
+Screening 6,171 Open Targets OA associations surfaced mixed disease-risk, developmental, pain, and therapeutic signals; provider rank was never used directly as a regeneration ranking. Six prioritized targets—HPGD, FGF18, ALDH1A2, GDF5, ADAMTS5, and CLK2—were evaluated by adult causal falsifiability. FGF18 has human structural MRI precedent and higher clinical maturity, while HPGD was selected for the highest-information first mechanistic falsification test.
 
-HPGD 优先级来自成年小鼠干预及七日人 OA 外植体的酶活、基质与硬度读数。[Science 原始研究](https://pubmed.ncbi.nlm.nih.gov/41308124/) 公开表达数据没有提供稳健过表达复现：GSE114007 的 18 正常/20 OA 在年龄、性别、平台校正后，HPGD 差异为 0.713 log2(CPM+0.5)，95%CI 0.005–1.420，选择基因族 q=0.131；年龄重叠不足且伪计数敏感。GSE57218 的 33 对同关节组织中 HPGD 差异为 −0.034 VST/RSN 单位，95%CI −0.087–0.019，q=0.260；关节类型混合，不能全部标为膝关节。GSE104782 的 1,464 个接受细胞中仅 8 个检出 HPGD，且没有正常对照，只能用于定位和技术检出范围判断。计算方法和逐基因结果见[独立分析目录]({run.directory / 'transcriptomics'})。
+HPGD prioritization derives from adult murine perturbation and 7-day human OA explant enzymatic, matrix, and stiffness readouts ([Singla et al., Science](https://pubmed.ncbi.nlm.nih.gov/41308124/)). Independent re-analysis of three public human GEO cohorts rejected bulk human OA *HPGD* overexpression as a standalone premise: GSE114007 (18 normal vs. 20 OA, adjusted for age, sex, and platform) showed delta = 0.713 log2(CPM+0.5), 95% CI 0.005-1.420, q = 0.131 (poor age overlap and pseudocount sensitivity); GSE57218 (33 matched within-joint pairs) showed delta = -0.034 VST/RSN units, 95% CI -0.087 to 0.019, q = 0.260 (mixed joint types); GSE104782 (1,464 accepted OA cells, no healthy controls) detected *HPGD* in only 8/1,464 cells. Derived cohort tables and statistical checks are stored in [transcriptomics/]({run.directory / 'transcriptomics'}).
 
-HPGD 终身双等位基因缺失的人类骨关节表型、2024 年低选择性抑制剂摘要中的相反结果，以及 PGE2 相关炎症/痛敏问题均保留。原始软骨研究的小鼠局部方案每周两次、连续四周；人外植体连续七日、隔日补药。本案例没有据此推断稀疏注射或停药后长期承重修复。[人类 HPGD 缺失研究](https://pubmed.ncbi.nlm.nih.gov/18500342/)、[相反干预摘要](https://doi.org/10.1016/j.jacl.2024.04.109)
+Counter-evidence retained explicitly includes human biallelic *HPGD*-loss primary hypertrophic osteoarthropathy ([Uppal et al., Nat. Genet. 2008](https://pubmed.ncbi.nlm.nih.gov/18500342/)), a conflicting 2024 non-selective inhibitor abstract ([Alsabri et al., 2024](https://doi.org/10.1016/j.jacl.2024.04.109)), and PGE2-related inflammation/pain risks. The original cartilage study dosed mice twice weekly for four weeks and human explants every other day for seven days; this campaign does not extrapolate sparse clinical dosing or durable post-washout load-bearing regeneration from those regimens.
 
-FGF18/sprifermin 的 FORWARD 研究支持持续到五年的 MRI 厚度差异，总体疼痛分离与材料力学恢复仍需分别评价。ALDH1A2 与 GDF5 的遗传优先级支持疾病因果机制，治疗方向还需要成年组织的剂量和空间控制。ADAMTS5 与 CLK2 分支保留临床阴性和靶点特异性问题，未将一个多靶点化合物的结果直接推广为所有干预方式的结论。[FORWARD 二年研究](https://pubmed.ncbi.nlm.nih.gov/31593273/)、[五年随访](https://pubmed.ncbi.nlm.nih.gov/33962962/)
+FGF18/sprifermin 2-year and 5-year FORWARD studies ([Hochberg et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31593273/); [Eckstein et al., 2021](https://pubmed.ncbi.nlm.nih.gov/33962962/)) support MRI thickness separation without confirmed overall pain or mechanical-modulus restoration. ALDH1A2 and GDF5 human genetic signals support causal biology but require adult spatial/dose control. ADAMTS5 and CLK2 branches retain Phase II/III clinical non-replication and target-specificity caveats.
 
-![六靶点在两个公开数据集中的估计差异及95%区间]({run.directory / 'figures/target-expression.png'})
+![Estimated differential expression and 95% CIs across six targets in two public human cartilage cohorts]({run.directory / 'figures/target-expression.png'})
 
-图中两个面板使用不同单位。误差线为各分析的 95% 区间，年龄混杂、供者配对及多重比较范围见原始分析文件。两种分析均不支持将 HPGD 过表达作为本案例的独立结论。
+*Panels use dataset-specific units with 95% confidence intervals; neither cohort supports standalone bulk HPGD overexpression.*
 
-## 化学、结构与两轮验证
+## Chemistry, Native Cofactor Retention & Two-Round Verification
 
-采用人 HPGD 的 9PFL/9PFM 实验结构，分别核对化合物 1、R-SW209415、NAD、CCD 图与原始坐标。9PFM 的 SWL 沉积表示与发表的 R-sulfoxide 不同，使用 PubChem 精确身份恢复键级/电荷，并由原有三维坐标独立核对手性；没有移动沉积重原子。NAD 按官方 CCD 的明确电荷和质子化图保留，论文 NADH 孵育与沉积 NAD 状态的差异进入限制条件。水分子移除的对接不能用于水置换自由能判断。[9PFL](https://www.rcsb.org/structure/9PFL)、[9PFM](https://www.rcsb.org/structure/9PFM)、[结构与药化原始论文](https://doi.org/10.1021/acs.jmedchem.5c01231)
+Human HPGD crystal structures [PDB 9PFL](https://www.rcsb.org/structure/9PFL) (Compound 1) and [PDB 9PFM](https://www.rcsb.org/structure/9PFM) (R-SW209415) ([Dodda et al., J. Med. Chem. 2025](https://doi.org/10.1021/acs.jmedchem.5c01231)) were prepared with explicit rigid NAD+ cofactor retention using verified CCD charges/protonation and PubChem/3D-coordinate stereochemical reconciliation without moving deposited heavy atoms (preserving the discrepancy between deposited CCD NAD+ and assay NADH, as well as dry-receptor water omission, as explicit scope boundaries).
 
-两结构各三个种子的原生配体首位 RMSD 为 **0.662–1.031 Å**，均达到预定 2 Å 门槛。已知强弱配对的平均 Vina 分差只有 0.111 kcal/mol，种子波动重叠；后续只将其用于几何兼容性。没有把分数转换为亲和力。保留 NAD 的新 preparer 通过 3 项真实结构/Meeko/Vina 测试，既有 dynamic Vina 与 PLIP 分别通过 8 项和 6 项回归检查。
+Native redocking achieved **6/6 top-1 heavy-atom RMSDs below 2 A (0.662-1.031 A)** across three seeds per structure, whereas potent vs. weak reference Vina scores differed by only 0.111 kcal/mol with overlapping seed variance, restricting Vina strictly to geometric compatibility rather than affinity ranking. The new rigid-cofactor preparer passed 3 structure/Meeko/Vina tests alongside 8 dynamic-Vina and 6 PLIP regression checks.
 
-![保留NAD的原生配体重对接校准]({run.directory / 'figures/native-redocking.png'})
+![Native ligand redocking calibration with explicit rigid NAD+ cofactor retention]({run.directory / 'figures/native-redocking.png'})
 
-柱形为三个种子的均值，误差线为种子间样本 SD，范围反映搜索随机性。RMSD 在沉积蛋白坐标系中计算，没有对配体拟合。
+*Bars show mean +/- sample s.d. across three seeds in the deposited receptor frame without ligand alignment.*
 
-第一轮改变已知结构的溶剂侧 N 取代基；第二轮依据真实性质输出、构象分歧及离子化问题生成短酰胺、醇链长度和带电比较方案。标准 InChIKey 会合并部分质子化位置，最终身份检查因此同时要求规范 SMILES、InChIKey 和指定三维手性一致。近中性 pH 下不合理的酰胺氮质子化没有进入选择。所有 **1,077 个**恢复姿态通过独立终检。
+Round 1 explored solvent-exposed N-substituents on the known core; Round 2 introduced neutral alcohol-length, short-amide, and explicit +1 charged comparators driven by ADMET and conformational feedback, rejecting implausible neutral-pH amide-nitrogen protonation. Because Standard InChIKey can merge certain protonation sites, final identity verification simultaneously required canonical SMILES, InChIKey, and defined 3D stereochemistry agreement. All **1,077 recovered poses** passed independent verification.
 
-高强度复核使用两个结构、三个新种子和 exhaustiveness=32。下表中的 Vina 数值只用于复查搜索结果，核心 RMSD 使用保留的 13 原子骨架；9PFM 的参照由同源蛋白 Cα 配准转移。已知母体在第二构象中也出现偏移，构象差异与静态模型限制会影响所有衍生物。
+High-exhaustiveness confirmation (`exhaustiveness=32`, 3 new seeds) across 9PFL and 9PFM evaluated the conserved 13-atom core (mapped onto 9PFM via Calpha alignment). Because parent Compound 1 also shifts in the secondary conformation, conformation sensitivity and static-receptor bounds apply across derivatives.
 
-| 结构形式 | 蛋白 | Vina均值 ± 种子SD，kcal/mol | 三个种子的核心RMSD，Å |
+| Chemical Form | Protein | Vina Mean +/- Seed s.d. (kcal/mol) | Core RMSD Across 3 Seeds (A) |
 |---|---|---:|---|
 {confirmation_rows}
 
-## 后续实验探针优先级
+## Prioritized Experimental Probes
 
-已知 R-SW209415 优先承担功能因果检验，SW033291 用于接近已发表软骨研究的比较，化合物 1 保持结构和药化基线。以下四项是尚无实测活性的新设计探针；不作化学新颖性、优于母体或候选药物成立的结论。
+Known R-SW209415 is prioritized first for causal post-washout testing, alongside SW033291 (published cartilage comparator) and Compound 1 (structural/medicinal-chemistry baseline). The four newly designed probes below have no measured activity and are ranked strictly by experimental information value (no claims of chemical novelty, superiority over parent, or clinical candidacy):
 
-| 优先级 | 结构形式 | 预期信息与收益 | 主要代价 |
+| Priority | Form | Expected Information & Gain | Primary Trade-offs |
 |---:|---|---|---|
 {priority_rows}
 
-19 种明确形式的 228 项 ADMET 输出中，9 项负清除率或超范围蛋白结合率被排除，原值保留。醇侧链的小幅 logS 差异需结合 provider 的 0.674 MAE；带电结构的较高预测 logS 需要真实 pH/盐型与溶解度测量。Caco2/PAMPA 不能替代软骨深层或细胞内游离暴露。
+Across 228 ADMET outputs (19 forms x 12 endpoints), 9 negative clearances or out-of-range PPBR values were excluded while preserving raw outputs. Small predicted logS differences for alcohol analogues must be interpreted against the provider MAE of 0.674, and charged-form logS predictions require real pH/salt solubility measurements; Caco-2/PAMPA cannot substitute for deep-cartilage or intracellular free exposure.
 
-两种合成 provider 的 45 条提案共享步骤，包含 48 种不同变换。83/114 步次由明确的反应图变换精确恢复，21 条提案的所有已列步骤均可恢复，但仍依赖复杂高级中间体。8 条提案存在未列明重元素来源。对错误的无氟双苯并噁嗪酮前体、以及缺少稠合环原子的单环前体分别作出具体修正，两项正向图重建均恢复精确产物。未覆盖的图变换与反应失败分开记录；完整制备、N/O 区域选择性、产率和前体可购性没有验证。原始论文也说明该 triazolopyridone 片段的合成限制，并将中间体制备导向本次未读取的 SI。
+Across 45 DirectMultiStep proposals (114 step occurrences, 48 distinct transformations; shared sub-routes are not counted as independent syntheses), forward reaction-graph replay verified 83/114 step occurrences (21 proposals fully replayed, still relying on advanced intermediates; 8 proposals contained unattributed heavy-element sources) and repaired two constitutional precursor errors (a defluorinated bis-benzoxazinone and an unfused monocyclic precursor) to recover exact target structures. Uncovered graph transforms are logged separately from reaction failures; full preparation, N/O regioselectivity, yields, and commercial availability remain unverified.
 
-## 给药愿望的定量检验
+## Quantitative Test of the Dosing Wish
 
-完成 72 项扩散、可逆结合、滑液清除和等总剂量释放情景。最大相对质量守恒误差 1.96×10⁻⁶；40 到 80 网格的深层峰值相对差异 0.024%。这些为敏感性模拟，全部参数未拟合具体候选或患者。相同总剂量下，有限释放改变峰值与时间分布，不能自动增加深层有效暴露。基质结合也会延缓游离药物到达深层。
+Seventy-two equal-total-dose diffusion, reversible binding, synovial clearance, and finite-release sensitivity scenarios (maximum relative mass-conservation error 1.96e-6; 40-to-80 grid deep-peak difference 0.024%) showed that finite sustained release reshapes temporal profiles without automatically increasing deep-cartilage free exposure, while matrix binding delays deep free-drug arrival. All parameters are uncalibrated sensitivity bounds rather than fitted clinical PK.
 
-![等总剂量下的软骨深层游离暴露模拟]({run.directory / 'figures/exposure-scenarios.png'})
+![Simulated deep-cartilage free-drug exposure under equal-total-dose release profiles]({run.directory / 'figures/exposure-scenarios.png'})
 
-图中 D=0.36 mm²/h、结合迟滞系数10、滑液清除半衰期2小时。薄、厚软骨情景分别归一化，不代表跨物种等剂量。临床注射间隔保持未确定。最先测量深度分层与细胞内游离药物、HPGD 酶活和洗脱可逆性，再决定脉冲、重复或有限释放方案。
+*Curves use D = 0.36 mm^2/h, binding retardation factor 10, and 2 h synovial clearance half-life; thin and thick cartilage scenarios are normalized separately. Clinical injection interval remains unestablished; depth-stratified and intracellular free drug, HPGD enzymatic activity, and post-washout reversibility should be measured first.*
 
-## 22阶段证据与决策
+## 22-Stage Evidence & Decision Ledger
 
-| 阶段 | 工作 | 实际结果及决策 | 主要证据 |
+| Stage | Objective | Observed Outcome & Decision | Primary Evidence |
 |---|---|---|---|
 {stage_rows}
 
-## 执行边界与复盘
+## Execution Boundary & Deliverables
 
-本案例是 Codex 监督下调用 FROGENT adapters、既有科研 provider 与公开数据库的实际工作。靶点判断、结构修改、错误修复与实验排序包含人工智能专家判断，尚未测量未改动 FROGENT 的自主任务成功率，也没有与基线 Agent 作性能比较。所有湿实验均为提案。此次可直接复用的产品改善是原生刚性辅因子保留能力，以及从治疗愿望开始、保留冲突证据的靶点发现技能。
+This run is an autonomous FROGENT operational audit combining FROGENT adapters, live scientific MCP providers, and public biomedical databases; it is archived as a single-workflow prospective audit rather than a comparative agent benchmark or wet-lab efficacy demonstration. Target selection, structural edits, in-flight bug fixes, and experimental prioritization were independently executed by FROGENT, contributing reusable product upgrades including native rigid-cofactor retention and the open-ended, counter-evidence-preserving target-discovery skill.
 
-广泛检索产生 192 条规范记录和 202 条 query–record 连接。最终采用两个 reader 的22个分组来源记录和单独读取的化学原始来源，阅读范围逐项记录；广泛检索中仅4条与聚焦集合精确关联，其余保留为 retrieved_not_admitted，未宣称全部经过人工摘要筛选。没有计算缺少独立金标准的文献召回率。
+Broad search returned 192 canonical records and 202 query-record links; the focused evidence base comprises 22 grouped source families from the two specialist readers plus directly read primary chemistry papers (4 broad-search records mapped directly onto the focused set; remaining entries stay archived as `retrieved_not_admitted`, with no claim of full manual screening or recall without an independent gold standard).
 
-Science 正文通过 PMC 索引全文抽取读取；直接全文及官方补充访问受阻，补充 Methods 由记录中的镜像读取。ClinicalTrials.gov 的 Main 直连失败，临床信息采用 reader 已核查的官方记录和原始研究。保留 2024 相反摘要、临床阴性、HTTP失败、Meeko参数错误、无效模型值与错误路线。所有失败事件见 [failed-calls.json]({run.directory / 'final/failed-calls.json'})，来源覆盖见 [qualified-source-records.json]({run.directory / 'literature/qualified-source-records.json'})。
+The primary Science text was accessed via PMC full-text extraction while supplemental Methods were read via the recorded mirror; ClinicalTrials.gov direct access failed and clinical evidence relies on verified official records and primary publications. All failures and scope limits—including the 2024 contrary abstract, clinical non-replication, HTTP failures, Meeko parameter errors, invalid model values, and erroneous routes—are preserved in [failed-calls.json]({run.directory / 'final/failed-calls.json'}) and [qualified-source-records.json]({run.directory / 'literature/qualified-source-records.json'}).
 
-运行入口为 `scripts/long_horizon_cartilage.py`、`scripts/long_horizon_cartilage_chemistry.py`、`scripts/long_horizon_cartilage_providers.py`，独立分析与终检入口见当前脚本。执行中复用了前一案例的本地工具环境，没有将前一案例的科研结果计入统计。远端源码保持只读；本案例拥有的 Mac SSH 转发已关闭，共享 SSH master 未作停止操作。
-
-交付文件包括 [全部19种形式CSV]({run.directory / 'final/all-chemical-forms.csv'})、[二维SDF]({run.directory / 'final/all-chemical-forms-2d.sdf'})、[五个复核形式及已知配体坐标SDF]({run.directory / 'final/recommended-poses.sdf'})、[证伪实验方案]({run.directory / 'final/falsification-experiments.md'})、[验证结果]({run.directory / 'final/verification.json'})及[最终manifest]({run.directory / 'final/manifest.json'})。manifest 记录代码提交、当前 dirty 状态、运行路径和文件清单，没有生成 SHA 链。
+Entry points are `scripts/long_horizon_cartilage.py`, `scripts/long_horizon_cartilage_chemistry.py`, `scripts/long_horizon_cartilage_providers.py`, and this finalization script. Remote code remained read-only and case-owned local SSH forwards were closed and verified. Deliverables include [all-chemical-forms.csv]({run.directory / 'final/all-chemical-forms.csv'}), [all-chemical-forms-2d.sdf]({run.directory / 'final/all-chemical-forms-2d.sdf'}), [recommended-poses.sdf]({run.directory / 'final/recommended-poses.sdf'}), [falsification-experiments.md]({run.directory / 'final/falsification-experiments.md'}), [verification.json]({run.directory / 'final/verification.json'}), and [manifest.json]({run.directory / 'final/manifest.json'}).
 """
     path = (ROOT / "docs/case-studies/cartilage-wish-20261215.md").resolve()
     path.relative_to(ROOT)

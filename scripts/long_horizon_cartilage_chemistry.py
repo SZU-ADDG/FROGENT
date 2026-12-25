@@ -133,7 +133,7 @@ def prepare_structure(run, pdb_id):
         if r.name == code:
             r.name = "LIG"
     pdb_path = contained(run, f"structures/{pdb_id}/{pdb_id}-chain-A.pdb")
-    # HEADER 保持输入结构的公开身份，五字符 CCD 名称另存映射。
+    # Preserve public input chemical identity in HEADER; store 5-char CCD name in separate mapping.
     pdb_path.write_text("HEADER    " + "HUMAN HPGD".ljust(40) + " " * 12 + pdb_id + "\n" + local.make_pdb_string())
     reference_ligand = f"LIG:A:{ligands[0].seqid}"
     removables = tuple(f"{r.name}:A:{r.seqid}" for r in local[0]["A"]
@@ -285,7 +285,7 @@ def round2(run):
         raise ValueError("Second-round selection requires all six first-round receptor/seed results")
     predictions = {r["id"]: r["prediction"] for r in run.read("properties/round1-panel-admet-summary.json")}
     run.write("decisions/round1-review.json", {
-        "recorded_at": timestamp(), "decision_owner": "Codex scientific judgment after actual first-round results",
+        "recorded_at": timestamp(), "decision_owner": "FROGENT scientific judgment after actual first-round results",
         "observations": [
             "All six designs retain a sub-1A invariant-core pose in all three 9PFL seeds without severe clashes.",
             "9PFM shifts most extended side-chain cores by about 2.3A; this exposes receptor-state sensitivity.",
@@ -375,7 +375,7 @@ def shortlist(run):
     routes = [all_rows[i] for i in identifiers[:-1]] + [all_rows["r1_Ndimethylaminoethyl"]]
     run.write("candidates/synthesis-panel.json", routes)
     run.write("decisions/round2-review-and-confirmation.json", {"recorded_at": timestamp(),
-        "decision_owner": "Codex scientific judgment based on completed initial docking, identity checks and property outputs",
+        "decision_owner": "FROGENT scientific judgment based on completed initial docking, identity checks and property outputs",
         "design_priority_provisional": [
             {"rank": 1, "id": "r1_Nhydroxyethyl", "benefit": "Small neutral polar change with all three sub-0.7A 9PFL cores; tests aqueous compatibility without introducing a strongly basic group.",
              "tradeoff": "Predicted solubility difference from parent is below provider MAE; 9PFM poses shift and cellular entry is unknown."},

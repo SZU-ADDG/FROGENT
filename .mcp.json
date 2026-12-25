@@ -36,6 +36,10 @@
       "type": "http",
       "url": "http://127.0.0.1:9006/mcp"
     },
+    "rdock": {
+      "type": "http",
+      "url": "http://127.0.0.1:9007/mcp"
+    },
     "chemistry": {
       "command": "python3",
       "args": [

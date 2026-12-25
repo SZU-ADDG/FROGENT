@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_TRACKED_BYTES = 10 * 1024 * 1024
-ALLOWED_OVERSIZE = {"docs/manuscript/Arxiv_FROGENT_20251217.zip"}
+ALLOWED_OVERSIZE: set[str] = set()
 PRODUCT_DIRECTORIES = {
     "agent", "app", "docs", "evaluation", "mcp", "runtime", "scripts", "skills", "tests"
 }

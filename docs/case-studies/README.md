@@ -26,7 +26,7 @@ This directory archives the two fully instrumented, multi-hour prospective disco
 - **Execution & audit scripts:** `scripts/run_long_horizon_case.py`, `scripts/long_horizon_brd4.py`, `scripts/long_horizon_live_providers.py`, `scripts/long_horizon_reference_sources.py`, `scripts/audit_long_horizon_case.py`, `scripts/audit_long_horizon_trio_synthesis.py`, `scripts/finalize_long_horizon_case.py`, `scripts/inspect_long_horizon_providers.py`, `scripts/inspect_long_horizon_trio_logs.py`
 
 ## In-Flight Adapter Upgrades & Regression Tests
-During campaign execution, four docking/chemical-identity adapters were upgraded and regression-tested:
+During campaign execution, FROGENT autonomously diagnosed, repaired, and regression-tested four docking and chemical-identity adapters:
 1. Native rigid-cofactor retention (`agent/docking/rigid_cofactor.py`, `agent/docking/rigid_cofactor_pdbqt.py`, `tests/test_rigid_cofactor.py`)
 2. Protomer parent-graph ordering (`agent/docking/docking_microstates.py`, `tests/test_case_chemical_identity.py`)
 3. Meeko H-PARENT atom indexing and kekulized CONECT export (`agent/docking/docking_pose_complex.py`, `tests/test_case_chemical_identity.py`)

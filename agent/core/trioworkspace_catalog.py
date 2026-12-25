@@ -48,8 +48,20 @@ TRIOWORKSPACE_CAPABILITIES = (
     ),
 )
 
+def _rdock_capability(id: str, tool: str, summary: str) -> Capability:
+    return Capability(id=id, server="rdock", tool=tool, summary=summary)
+
+
+RDOCK_CAPABILITIES = (
+    _rdock_capability("rdock.environment", "rdock_environment", "Inspect rDock runtime paths and binaries."),
+    _rdock_capability("rdock.cavity", "rdock_generate_cavity", "Generate an rDock binding cavity (.as) file."),
+    _rdock_capability("rdock.dock", "rdock_dock", "Run rDock molecular docking inside workspace bounds."),
+    _rdock_capability("rdock.results", "rdock_read_results", "Parse rDock SD scores and pose coordinates."),
+    _rdock_capability("rdock.benchmark", "rdock_run_benchmark", "Run the built-in 1YET rDock reference check."),
+)
+
 TRIOWORKSPACE_SERVER_NAMES = frozenset({"trio-workspace"})
-CURRENT_CAPABILITIES = (*CAPABILITIES, *TRIOWORKSPACE_CAPABILITIES)
+CURRENT_CAPABILITIES = (*CAPABILITIES, *TRIOWORKSPACE_CAPABILITIES, *RDOCK_CAPABILITIES)
 CURRENT_SERVER_NAMES = frozenset(capability.server for capability in CURRENT_CAPABILITIES)
 
 

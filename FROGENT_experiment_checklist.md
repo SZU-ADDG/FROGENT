@@ -5,13 +5,14 @@ This checklist indexes the completed computational experiments, component audits
 ## 1. Eight-Task Benchmark Suite (Protocol A & Protocol B)
 
 - [x] **Protocol A — 12-Model Paired Frozen One-Pass Panel:** 12 diverse base language models evaluated across all 8 benchmarks (96 model–task cells, 159 equal-task case units); mean macro gain `+0.0946` (95% cluster-bootstrap CI `0.0678–0.1201`), positive on 12/12 models.
-- [x] **Protocol B — Task-Selected Endpoint Comparison vs. External Adaptations:** Frozen public commits of CLADD (`a7ee2e5`), Prompt-to-Pill (`817e177`), and Robin (`4a5cce3`) adapted to GPT-5.6 Sol (`high`) and compared against documented task-selected FROGENT endpoints (`r02` deterministic provider-record binding for T2–T3; `Sol/max` chemistry-MCP runs with RDKit/frozen evidence for T4, T5, T7; paired Protocol A carried for T1, T6, T8).
+- [x] **Protocol B — Task-Selected Endpoint Comparison vs. External Adaptations:** Frozen public commits of CLADD (`a7ee2e5`), Prompt-to-Pill (`817e177`), and Robin (`4a5cce3`) adapted to GPT-5.6 Sol (`high`) and compared against documented task-selected FROGENT endpoints (`r02` deterministic provider-record binding for T2–T3; `Sol/high` chemistry-MCP runs with RDKit/frozen evidence for T4, T5, T7; paired Protocol A carried for T1, T6, T8).
 - [x] **Component-Level Provider Validations:**
   - RDKit v2026.03.3 QED exact parity (`20/20`) and standalone ADMET-AI v2.0.1 native regression/classification metrics;
   - Independent 10-ligand ABL1 AutoDock Vina MCP invocation parity (`10/10`) and DAVIS affinity rank correlation ($\rho=0.115, p=0.751$);
   - Independent 12-complex PLIP XML MCP adapter audit (`12/12` raw parity, `8/12` typed end-to-end with fail-closed rejection on unsupported metal/water identity classes);
   - Independent ABL1–imatinib (PDB: 1IEP/STI) seven-pose Vina relaxation and redocking sensitivity audit (explicitly separated from Case Study 3 / CAII 3K34);
-  - DirectMultiStep *flash*/*explorer* retrosynthesis audit (`40/40` non-empty, target-rooted, parse-valid trees).
+  - DirectMultiStep *flash*/*explorer* retrosynthesis audit (`40/40` non-empty, target-rooted, parse-valid trees);
+  - rDock v24.03.192 MCP integration (`mcp/rdock_mcp_server.py`) implemented and verified on the built-in `1YET` reference check (quantitative RNA–ligand benchmark accuracy remains outside current scope).
 
 ## 2. Structure-Based 3D Generation, Allocation & Peptide Verification
 

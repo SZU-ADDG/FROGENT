@@ -54,8 +54,11 @@ def max_control_flow_nesting(node: ast.AST, depth: int = 0) -> int:
 class ArchitectureTests(unittest.TestCase):
     def test_connector_manifests_match_catalog(self) -> None:
         servers = load_connector_inventory(PROJECT_ROOT / ".mcp.json")
-        self.assertEqual(12, len(servers))
+        self.assertEqual(13, len(servers))
         self.assertEqual(CURRENT_SERVER_NAMES, {server.name for server in servers})
+        rdock = next(server for server in servers if server.name == "rdock")
+        self.assertEqual("http", rdock.transport)
+        self.assertEqual("http://127.0.0.1:9007/mcp", rdock.url)
         trio = next(server for server in servers if server.name == "trio-workspace")
         self.assertEqual("stdio", trio.transport)
         self.assertEqual("python3", trio.command)
@@ -75,7 +78,7 @@ class ArchitectureTests(unittest.TestCase):
         registry.require_servers(SERVER_NAMES)
         current = build_current_registry()
         tool_pairs = {(item.server, item.tool) for item in CURRENT_CAPABILITIES}
-        self.assertEqual(35, len(current))
+        self.assertEqual(40, len(current))
         self.assertEqual(len(CURRENT_CAPABILITIES), len(tool_pairs))
         current.require_servers(CURRENT_SERVER_NAMES)
 

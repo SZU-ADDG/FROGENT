@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run one preregistered Sol/max structured-retrieval optimization arm."""
+"""Run one preregistered Sol/high structured-retrieval optimization arm."""
 
 from __future__ import annotations
 
@@ -44,8 +44,8 @@ def _protocol(run_root: Path, task: str) -> dict[str, Any]:
     value = json.loads((run_root / "protocol/protocol.json").read_text(encoding="utf-8"))
     if value.get("status") != "preregistered_before_outputs" or value.get("task") != task:
         raise ValueError("run protocol is invalid")
-    if (value.get("base_model"), value.get("reasoning_effort")) != ("gpt-5.6-sol", "max"):
-        raise ValueError("model boundary must be gpt-5.6-sol/max")
+    if (value.get("base_model"), value.get("reasoning_effort")) != ("gpt-5.6-sol", "high"):
+        raise ValueError("model boundary must be gpt-5.6-sol/high")
     return value
 
 

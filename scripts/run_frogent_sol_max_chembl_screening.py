@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run and score the preregistered Sol/max target-aware screening arm."""
+"""Run and score the preregistered Sol/high target-aware screening arm."""
 
 from __future__ import annotations
 

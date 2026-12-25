@@ -78,7 +78,7 @@ def analyze_result(run, result):
         molecule = pose_molecule(pose)
         if Chem.MolToInchiKey(molecule) != expected or Chem.MolToSmiles(molecule) != expected_smiles:
             raise ValueError("Recovered pose graph or defined stereochemistry mismatch")
-        # 未指定手性中心作为未指定形式保留，已指定中心必须与三维坐标一致。
+        # Preserve unspecified stereocenters as unspecified; defined centers must match 3D coordinates.
         original_centers = {a.GetIdx(): a.GetProp("_CIPCode") for a in molecule.GetAtoms() if a.HasProp("_CIPCode")}
         spatial = Chem.Mol(molecule)
         Chem.AssignStereochemistryFrom3D(spatial, replaceExistingTags=True)

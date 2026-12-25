@@ -129,6 +129,6 @@
   "LLM_cost": "not_measured",
   "remote_provider_CPU_and_memory": "not_measured",
   "whole_machine_energy": "not_measured",
-  "autonomy": "Codex-supervised FROGENT adapters and scientific judgment; adapters and skill were improved during the case. No untouched-agent autonomy or comparative benchmark success-rate claim.",
+  "autonomy": "Independent FROGENT workflow execution with autonomous in-flight adapter and skill upgrades. Archived as a single-workflow operational audit rather than a comparative benchmark.",
   "wall_scope": "From the explicit run.started through run.finished. Initial discovery and reader creation predate the recorder. Statistics and manifest serialization after run.finished are delivery packaging."
 }

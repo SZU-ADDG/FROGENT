@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the preregistered Sol/max FROGENT chemistry-MCP comparison arm."""
+"""Run the preregistered Sol/high FROGENT chemistry-MCP comparison arm."""
 
 from __future__ import annotations
 
@@ -32,8 +32,8 @@ def _load_protocol(run_root: Path) -> dict[str, Any]:
     protocol = json.loads((run_root / "protocol/protocol.json").read_text(encoding="utf-8"))
     if protocol.get("status") != "preregistered_before_outputs":
         raise ValueError("protocol is not preregistered")
-    if (protocol.get("base_model"), protocol.get("reasoning_effort")) != ("gpt-5.6-sol", "max"):
-        raise ValueError("model boundary must be gpt-5.6-sol/max")
+    if (protocol.get("base_model"), protocol.get("reasoning_effort")) != ("gpt-5.6-sol", "high"):
+        raise ValueError("model boundary must be gpt-5.6-sol/high")
     if len(protocol.get("tasks", ())) != 5:
         raise ValueError("protocol must freeze five unique aligned tasks")
     return protocol

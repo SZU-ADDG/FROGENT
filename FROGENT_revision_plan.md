@@ -1,4 +1,4 @@
-# FROGENT Manuscript Revision Plan & Evidence Index (`COMMSBIO-26-4686-T`)
+# FROGENT Manuscript Revision Plan & Evidence Index (`COMMSBIO-26-4686A`)
 
 This document summarizes the manuscript revision structure and points to the versioned evidence ledgers tracked in this repository. All detailed reviewer responses, claim-to-provider mappings, and reproducible evaluation protocols are maintained under [`docs/manuscript/`](docs/manuscript/) and [`docs/case-studies/`](docs/case-studies/).
 
@@ -32,6 +32,5 @@ This document summarizes the manuscript revision structure and points to the ver
 - [`docs/manuscript/provider-claim-matrix.md`](docs/manuscript/provider-claim-matrix.md)
 - [`docs/manuscript/paired-model-frogent-benchmark-protocol.md`](docs/manuscript/paired-model-frogent-benchmark-protocol.md)
 - [`docs/manuscript/clean-ten-model-benchmark-protocol.md`](docs/manuscript/clean-ten-model-benchmark-protocol.md)
-- [`docs/manuscript/response-to-reviewers.md`](docs/manuscript/response-to-reviewers.md)
-- [`docs/manuscript/submission-checklist.md`](docs/manuscript/submission-checklist.md)
+- [`docs/manuscript/eight-task-source-intake.md`](docs/manuscript/eight-task-source-intake.md)
 - [`docs/case-studies/README.md`](docs/case-studies/README.md)

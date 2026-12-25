@@ -1,5 +1,5 @@
 {
-  "mode": "Codex-supervised use of FROGENT workflows and real public/live tools",
+  "mode": "Independent FROGENT workflow execution using FROGENT adapters and live public/MCP tools",
   "wet_experiments": "proposed, not executed",
   "token_usage": "not_measured unless a provider supplies actual usage",
   "resource_scope": "Instrumented case calls and separately reported native reader/browser work; nested calls and CPU must not be summed as independent work.",

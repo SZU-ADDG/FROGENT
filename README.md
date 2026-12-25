@@ -54,8 +54,8 @@
 | :---: | :--- | :--- | :--- |
 | **O**<br />`Orchestrate` | Constrained SOP planning, delegation, budget control, and synthesis | Typed **Global Context**, schema/provenance Evidence Gate, retry/fallback & closed-loop feedback control | Task graph, delegated specs, conflict/revocation log, cited final synthesis |
 | **R**<br />`Retrieve` | Literature, database, and building-block evidence reconciliation | **10 resources:** PubMed/Europe PMC, bioRxiv, arXiv, UniProt, Open Targets, RCSB PDB, operational DrugBank, E-TSN, Enamine Building Blocks, configured Tavily search | Source-bound evidence records, normalized IDs, quoted passages, preprint tags |
-| **F**<br />`Forge` | Binding-site detection, candidate generation/editing, and retrosynthesis | **6 executable tools:** P2Rank, SAFE, TargetDiff, DiffSBDD, Pocket2Mol, DirectMultiStep *(plus RDKit/PLIP inspection)* | Coordinate-bearing small molecules, peptide variants, candidate synthesis trees |
-| **G**<br />`Gauge` | Quantitative scoring, docking, interaction profiling, and validation | **9 executable tools:** RDKit, ADMET-AI, QVina/Vina *(with native rigid-cofactor retention)*, rDock v24.03.192 (MCP), PLIP, ADCP, licensed MDockPeP2, ESMFold, AlphaFold 3 *(plus sandboxed Python)* | Descriptors, ADMET range audits, docked poses, typed PLIP contacts, reallocation feedback |
+| **F**<br />`Forge` | Binding-site detection, candidate generation/editing, interaction profiling, and retrosynthesis | **7 executable tools:** P2Rank, SAFE, TargetDiff, DiffSBDD, Pocket2Mol, DirectMultiStep, PLIP *(plus RDKit inspection)* | Coordinate-bearing small molecules, peptide variants, typed PLIP contacts, candidate synthesis trees |
+| **G**<br />`Gauge` | Quantitative scoring, docking, and structural validation | **8 executable tools:** RDKit, ADMET-AI, QVina/Vina *(with native rigid-cofactor retention)*, rDock v24.03.192 (MCP), ADCP, licensed MDockPeP2, ESMFold, AlphaFold 3 *(plus sandboxed Python)* | Descriptors, ADMET range audits, docked poses, structural comparisons, reallocation feedback |
 
 ### Evidence-Gated Coordination Loop
 
@@ -63,8 +63,8 @@
 flowchart LR
     U(["User Therapeutic Goal"]) --> O["Orchestrate Agent (O)<br/>SOP &amp; Task Graph"]
     O --> R["Retrieve Agent (R)<br/>10 Bio-Data &amp; Web Sources"]
-    O --> F["Forge Agent (F)<br/>6 Gen. &amp; Retro. Tools"]
-    O --> G["Gauge Agent (G)<br/>9 Eval. &amp; Struct. Tools"]
+    O --> F["Forge Agent (F)<br/>7 Gen., Interaction &amp; Retro. Tools"]
+    O --> G["Gauge Agent (G)<br/>8 Eval. &amp; Struct. Tools"]
 
     R & F & G --> GATE{"Schema &amp; Provenance<br/>Evidence Gate"}
     GATE -->|"Malformed / Missing Artifact"| RETRY["Bounded Retry (<=1)<br/>or Fail-Closed Reject"]
@@ -87,7 +87,7 @@ flowchart LR
 <br />
 
 - **Protocol A (Controlled 12-Model Paired Frozen Panel, panels a–c):** FROGENT increased the equal-task macro mean from **0.3714** to **0.4660** (**+0.0946** absolute gain on the 0–1 scale; 95% cluster-bootstrap CI `0.0678–0.1201`), improving **12/12** evaluated models (`+0.0467` to `+0.1895`).
-- **Protocol B (Task-Selected Endpoint Comparison, panels d–f):** FROGENT is the only evaluated system covering **8/8** pipeline tasks, with cell-by-cell provenance transparently disclosed (`r02` deterministic structured-record binding for T2–T3; `GPT-5.6 Sol / max` chemistry-MCP runs using RDKit/frozen evidence for T4, T5, T7 vs. `Sol / high` external adaptations; paired Protocol A carried for T1, T6, T8). Live ADMET-AI, AutoDock Vina, PLIP XML, DirectMultiStep, and 3D generator executions are audited separately in component-level panels.
+- **Protocol B (Task-Selected Endpoint Comparison, panels d–f):** FROGENT is the only evaluated system covering **8/8** pipeline tasks, with cell-by-cell provenance transparently disclosed (`r02` deterministic structured-record binding for T2–T3; `GPT-5.6 Sol / high` chemistry-MCP runs using RDKit/frozen evidence for T4, T5, T7 alongside `Sol / high` external adaptations; paired Protocol A carried for T1, T6, T8). Live ADMET-AI, AutoDock Vina, PLIP XML, DirectMultiStep, rDock (MCP), and 3D generator executions are audited separately in component-level panels.
 - **Closed-Loop Forge–Gauge Budget Allocation:** Under a strictly matched budget of 1,500 generation attempts across 15 pocket–seed cells, one Forge–Gauge feedback reallocation round improved valid rate by **+0.260** (`15/15` positive; Wilcoxon *p* = `6.10e-5`) and top-50 score by **+0.066** (*p* = `0.0020`) over uniform single-pass allocation.
 
 <details>
@@ -155,7 +155,7 @@ FROGENT/
 ├── agent/              # Core agent runtime (app, core, research, design, molecular, docking, llm, evaluation)
 │   └── docking/        # Dynamic Vina/PLIP adapters, microstates, pose validation & native rigid-cofactor retention
 ├── skills/             # Executable research skills (including open-ended target discovery)
-├── mcp/                # Standardized MCP servers (chemistry_mcp, structured_retrieval_mcp, TrioWorkspace)
+├── mcp/                # Standardized MCP servers (chemistry_mcp, structured_retrieval_mcp, TrioWorkspace, rdock_mcp_server)
 ├── app/                # Flask web platform, 3D viewer, SSE streaming & Markdown/PDF/OOXML Word export
 ├── evaluation/         # Eight-task benchmark suite, exposed case packs & long-horizon campaign protocols
 ├── scripts/            # Web launcher, regression checks, repository audit & long-horizon execution/audit scripts
